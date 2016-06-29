@@ -5,20 +5,18 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 1. The GitHub way:
 
   * Create a new ssh key, using the provided email as a label
-```
-    ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-    Generating public/private rsa key pair.
-```
+
+    `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` \\
+    `Generating public/private rsa key pair.`
 
   * When you're prompted to `Enter a file in which to save the key`, press Enter. This accepts the default file location.
 
   * At the `Enter passphrase (empty for no passphrase)` prompt, type a secure passphrase. A passphrase is a long word to identify your rsa key. It is okay to leave it blank and hit Enter.
 
   * Before adding a new SSH key to the ssh-agent, you should have checked for existing SSH keys and generated a new SSH key. 
-```
-    # start the ssh-agent in the background
-    eval "$(ssh-agent -s)"
-```
+
+    `# start the ssh-agent in the background`
+    `eval "$(ssh-agent -s)"`
 
   * Add your SSH key to the ssh-agent.
 ```
