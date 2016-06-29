@@ -6,7 +6,7 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 
   * Create a new ssh key, using the provided email as a label
 ```
-    ssh-keygen -t rsa -b 4096 -C "your_email@example.com" \\
+    ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
     Generating public/private rsa key pair.
 ```
 
