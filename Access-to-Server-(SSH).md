@@ -5,8 +5,8 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 1. The GitHub way:
 
 * Create a new ssh key, using the provided email as a label
-    ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-    Generating public/private rsa key pair.
+    ｀ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+    Generating public/private rsa key pair.｀
 
 * When you're prompted to "Enter a file in which to save the key," press Enter. This accepts the default file location.
 
