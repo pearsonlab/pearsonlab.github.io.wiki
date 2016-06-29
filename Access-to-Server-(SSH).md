@@ -67,7 +67,7 @@ ssh -1 -v username@hostIP
 
 2. When asked, type `yes`.
 ```
-
+```
 
 #### Useful links
 
