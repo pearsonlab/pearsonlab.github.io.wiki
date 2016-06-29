@@ -1,4 +1,4 @@
-## On client, generate rsa key and add to ssh-agent
+#### On client, generate rsa key and add to ssh-agent
 
 There are several ways to generate an rsa key pair, or you can use an existing one.
 
@@ -31,7 +31,7 @@ ssh-add ~/.ssh/id_rsa
 
 * Keep the private key untouched, and copy the public key as a file to your Server. 
 
-## On Server, save public key and change user authorization
+#### On Server, save public key and change user authorization
 
 1. Copy your public key and rename it to `authorized_keys' under hidden folder `.ssh`. 
 ```
@@ -58,7 +58,7 @@ rm identity.pub    # remove identity.pub
     sudo service sshd restart
 ```
 
-## Now connect your client machine to the server via SSH!
+#### Now connect your client machine to the server via SSH!
 
 1. On Client, go to Terminal:
 ```
