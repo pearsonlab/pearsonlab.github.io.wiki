@@ -14,5 +14,6 @@ Welcome to the P[&lambda;]ab wiki!
 | 6/2 | Athelia |research orientation | senior thesis presentation|
 | 6/9 | Andrew | Research/Task Update- Biological motion and ToM| |
 | 6/16 | John | [Jonas and Kording](http://biorxiv.org/content/early/2016/05/26/055624) | Could a neuroscientist understand a microprocessor?|
+| 7/7 | Athelia |Avanzini, 2016 | [Four-dimensional maps of the human somatosensory system](https://doc-04-4k-docs.googleusercontent.com/docs/securesc/5skoidnlr0atcmkv06d3u89seaaeqtra/vvgj3c04sbq1un12eeq2cjg98fequb6n/1467309600000/17852745287135294933/13820912826311566030/0BzugeOI-nn2iQzJSSXF0Q211clk)|
 
 Suggested papers for future lab meetings can be found [here](https://paperpile.com/shared/JaziUc).
