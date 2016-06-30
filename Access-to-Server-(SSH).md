@@ -6,7 +6,8 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 
   * Create a new ssh key, using the provided email as a label
 
-    `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` \\
+    `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"` 
+
     `Generating public/private rsa key pair.`
 
   * When you're prompted to `Enter a file in which to save the key`, press Enter. This accepts the default file location.
@@ -16,12 +17,12 @@ There are several ways to generate an rsa key pair, or you can use an existing o
   * Before adding a new SSH key to the ssh-agent, you should have checked for existing SSH keys and generated a new SSH key. 
 
     `# start the ssh-agent in the background`
+
     `eval "$(ssh-agent -s)"`
 
   * Add your SSH key to the ssh-agent.
-```
-    ssh-add ~/.ssh/id_rsa
-```
+
+    `ssh-add ~/.ssh/id_rsa`
 
 2. Use an Existing Key Pair
 
@@ -32,36 +33,39 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 #### On Server, save public key and change user authorization
 
 1. Copy your public key and rename it to `authorized_keys' under hidden folder `.ssh`. 
-```
-    chmod 700 .ssh    # change the permission of folder .ssh
-    cd .ssh
-    touch authorized_keys
-    chmod 600 authorized_keys    # change the permission of file
-    cat id_rsa.pub >> authorized_keys    # concatenate id_rsa.pub to authorized_keys 
-    rm identity.pub    # remove identity.pub
-```
+
+    `chmod 700 .ssh    # change the permission of folder .ssh`
+
+    `cd .ssh`
+
+    `touch authorized_keys`
+
+    `chmod 600 authorized_keys    # change the permission of file`
+
+    `cat id_rsa.pub >> authorized_keys    # concatenate id_rsa.pub to authorized_keys`
+
+    `rm identity.pub    # remove identity.pub`
 
 2. Change user authorization
 
   * Go to Terminal:
-```
-    cd /etc/ssh/
-    sudo vim sshd_config
-```
+
+    `cd /etc/ssh/`
+
+    `sudo vim sshd_config`
 
   * On Line 90, add user to Allowusers
 
   * Restart ssh to make changes valid
-```
-    sudo service sshd restart
-```
+
+    `sudo service sshd restart`
 
 #### Now connect your client machine to the server via SSH!
 
 1. On Client, go to Terminal:
-```
-    ssh -1 -v username@hostIP
-```
+
+    `ssh -1 -v username@hostIP`
+
 Or `ssh -v -i ~/.ssh/id_rsa username@hostIP` to indicate the location of key.
 
 2. The next screen you will be on the Server!
