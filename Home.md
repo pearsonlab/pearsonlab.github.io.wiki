@@ -17,5 +17,6 @@ Welcome to the P[&lambda;]ab wiki!
 | 7/7 | Athelia |Avanzini, 2016 | [Four-dimensional maps of the human somatosensory system](https://doc-04-4k-docs.googleusercontent.com/docs/securesc/5skoidnlr0atcmkv06d3u89seaaeqtra/vvgj3c04sbq1un12eeq2cjg98fequb6n/1467309600000/17852745287135294933/13820912826311566030/0BzugeOI-nn2iQzJSSXF0Q211clk)|
 | 7/14 | Shariq | | |
 | 7/21 | Abhishek | | |
+| 7/28 | Xin | Yuwei Cui et al. | [Inferring Cortical Variability from Local Field Potentials] (https://doc-08-84-docs.googleusercontent.com/docs/securesc/ngvb388qkmfeegi8q85e0s2p8avifvtj/4qrhce4co8bkbiic4l1pljck87iustnf/1467309600000/17852745287135294933/10861047049303394854/0BzugeOI-nn2iM0ZUazF3Qkp5dWc) |
 
 Suggested papers for future lab meetings can be found [here](https://paperpile.com/shared/JaziUc).
