@@ -7,7 +7,7 @@ There are several ways to generate an rsa key pair, or you can use an existing o
   * Create a new ssh key, using the provided email as a label
     ```
     ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-    Generating public/private rsa key pair.
+    # generating public/private rsa key pair.
     ```
 
   * When you're prompted to `Enter a file in which to save the key`, press Enter. This accepts the default file location.
@@ -16,8 +16,8 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 
   * Before adding a new SSH key to the ssh-agent, you should have checked for existing SSH keys and generated a new SSH key. 
     ```
-    # start the ssh-agent in the background
     eval "$(ssh-agent -s)"
+    # start the ssh-agent in the background
     ```
 
   * Add your SSH key to the ssh-agent.
@@ -35,12 +35,19 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 
 1. Copy your public key and rename it to `authorized_keys' under hidden folder `.ssh`. 
     ```
-    chmod 700 .ssh    # change the permission of folder .ssh
+    chmod 700 .ssh
+    # change the permission of folder .ssh
+
     cd .ssh
     touch authorized_keys
-    chmod 600 authorized_keys    # change the permission of file
-    cat id_rsa.pub >> authorized_keys    # concatenate id_rsa.pub to authorized_keys
-    rm identity.pub    # remove identity.pub
+    chmod 600 authorized_keys
+    # change the permission of file
+
+    cat id_rsa.pub >> authorized_keys
+    # concatenate id_rsa.pub to authorized_keys
+
+    rm identity.pub
+    # remove identity.pub
     ```
 
 2. Change user authorization
