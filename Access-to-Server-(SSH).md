@@ -61,12 +61,11 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 #### Now connect your client machine to the server via SSH!
 
 1. On Client, go to Terminal:
-
     ```
     ssh -1 -v username@hostIP
     ```
 
-Or `ssh -v -i ~/.ssh/id_rsa username@hostIP` to indicate the location of key.
+  Or `ssh -v -i ~/.ssh/id_rsa username@hostIP` to indicate the location of key.
 
 2. The next screen you will be on the Server!
 
@@ -74,9 +73,9 @@ Or `ssh -v -i ~/.ssh/id_rsa username@hostIP` to indicate the location of key.
 
 * GitHub: Generate a New SSH Key: 
 
-[https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/])
+  [https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/])
 
 * Ubuntu help: SSH/OpenSSH/Keys: 
 
-[https://help.ubuntu.com/community/SSH/OpenSSH/Keys]
+  [https://help.ubuntu.com/community/SSH/OpenSSH/Keys]
 
