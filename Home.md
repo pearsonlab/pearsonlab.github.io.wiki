@@ -14,10 +14,10 @@ Welcome to the P[&lambda;]ab wiki!
 | 6/2 | Athelia |research orientation | senior thesis presentation|
 | 6/9 | Andrew | Research/Task Update- Biological motion and ToM| |
 | 6/16 | John | [Jonas and Kording](http://biorxiv.org/content/early/2016/05/26/055624) | Could a neuroscientist understand a microprocessor?|
-| 7/7 | Athelia |Avanzini, 2016 | [Four-dimensional maps of the human somatosensory system](https://doc-04-4k-docs.googleusercontent.com/docs/securesc/5skoidnlr0atcmkv06d3u89seaaeqtra/vvgj3c04sbq1un12eeq2cjg98fequb6n/1467309600000/17852745287135294933/13820912826311566030/0BzugeOI-nn2iQzJSSXF0Q211clk)|
+| 7/7 | Athelia |Avanzini, 2016 | [Four-dimensional maps of the human somatosensory system](http://www.pnas.org/content/113/13/E1936.abstract)|
 | 7/14 | Shariq | | |
 | 7/21 | Abhishek | | |
-| 7/28 | Xin | Yuwei Cui et al. | [Inferring Cortical Variability from Local Field Potentials] (https://doc-08-84-docs.googleusercontent.com/docs/securesc/ngvb388qkmfeegi8q85e0s2p8avifvtj/4qrhce4co8bkbiic4l1pljck87iustnf/1467309600000/17852745287135294933/10861047049303394854/0BzugeOI-nn2iM0ZUazF3Qkp5dWc) |
+| 7/28 | Xin | Yuwei Cui et al. | [Inferring Cortical Variability from Local Field Potentials] (http://www.jneurosci.org/content/36/14/4121.short) |
 | 8/4 | John | | |
 | 8/11 | ? | | |
 | 8/18 | ? | | |
