@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 6/9 | Andrew | Research/Task Update- Biological motion and ToM| |
 | 6/16 | John | [Jonas and Kording](http://biorxiv.org/content/early/2016/05/26/055624) | Could a neuroscientist understand a microprocessor?|
 | 7/7 | Athelia |Avanzini, 2016 | [Four-dimensional maps of the human somatosensory system](http://www.pnas.org/content/113/13/E1936.abstract)|
-| 7/14 | Shariq | | |
+| 7/14 | Shariq | [Joshi et al.](http://www.cell.com/neuron/abstract/S0896-6273(15)01034-X) | Locus Coeruleus Activity reflects changes in pupil size. |
 | 7/21 | Abhishek | | |
 | 7/28 | Xin | Yuwei Cui et al. | [Inferring Cortical Variability from Local Field Potentials] (http://www.jneurosci.org/content/36/14/4121.short) |
 | 8/4 | John | | |
