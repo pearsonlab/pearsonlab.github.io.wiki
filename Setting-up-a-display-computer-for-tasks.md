@@ -19,6 +19,8 @@ This was an unexpected pain.
 1. At some point in this sequence, I had to go into settings and change the audio library from `['pyo', 'pygame']` to `['pygame', 'pyo']`. Something about a server not booted error.
 
 ## Getting the joystick to work with PsychoPy
+**This issue should be fixed in the next release of PsychoPy (1.84.0)**
+
 1. I kept getting a funky error about not being able to import `pyglet.base.input`. I think this is because the `pyglet` installed by NeuroDebian is too new, and that submodule no longer exists.
 1. So I had to go in and comment out [this line](https://github.com/psychopy/psychopy/blob/1.83.04/psychopy/hardware/joystick/__init__.py#L36)
   - comments say that the window and joystick backend should match, but I had no problem using a pyglet window
