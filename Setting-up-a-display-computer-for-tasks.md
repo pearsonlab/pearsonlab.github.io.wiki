@@ -1,0 +1,24 @@
+# Setting up a display computer
+
+Notes on what I did to get the new display computer up and running:
+
+1. [Installed Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows)
+1. Set up Git
+  - required `apt-get install git`
+  - I generated an ssh key for [Pearsonlab-Bot](https://github.com/pearsonlab-bot)
+1. Use git to clone task repositories
+
+## Installing PsychoPy:
+This was an unexpected pain.
+
+1. I followed the [directions](http://www.psychopy.org/installation.html#linux) for Ubunut
+1. But the NeuroDebian package did not instal MoviePy so...
+  1. `pip install moviepy`
+1. But the stim movies didn't play so...
+  1. open said movies from default movie player, which prompted me to install gstreamer plugin
+1. At some point in this sequence, I had to go into settings and change the audio library from `['pyo', 'pygame']` to `['pygame', 'pyo']`. Something about a server not booted error.
+
+## Getting the joystick to work with PsychoPy
+1. I kept getting a funky error about not being able to import `pyglet.base.input`. I think this is because the `pyglet` installed by NeuroDebian is too new, and that submodule no longer exists.
+1. So I had to go in and comment out [this line](https://github.com/psychopy/psychopy/blob/1.83.04/psychopy/hardware/joystick/__init__.py#L36)
+  - comments say that the window and joystick backend should match, but I had no problem using a pyglet window
