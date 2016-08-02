@@ -11,7 +11,7 @@ Notes on what I did to get the new display computer up and running:
 ## Installing PsychoPy:
 This was an unexpected pain.
 
-1. I followed the [directions](http://www.psychopy.org/installation.html#linux) for Ubunut
+1. I followed the [directions](http://www.psychopy.org/installation.html#linux) for Ubuntu
 1. But the NeuroDebian package did not instal MoviePy so...
   1. `pip install moviepy`
 1. But the stim movies didn't play so...
