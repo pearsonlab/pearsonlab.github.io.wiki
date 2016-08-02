@@ -7,6 +7,7 @@ Notes on what I did to get the new display computer up and running:
   - required `apt-get install git`
   - I generated an ssh key for [Pearsonlab-Bot](https://github.com/pearsonlab-bot)
 1. Use git to clone task repositories
+  - **Note**: be sure to clean up any hidden files in the `movies` subdirectory of the tasks. Files like `._some_movie_name.mp4` are not real movie files, but some tasks try to read these and will crash.
 
 ## Installing PsychoPy:
 This was an unexpected pain.
