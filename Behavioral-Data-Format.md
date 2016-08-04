@@ -5,6 +5,7 @@ Behavioral data can be saved in any reasonable format, though human-readable for
 However, each member of the lab is responsible for converting his or her behavioral data to the following json format for storage on AWS:
 
 The final data file:
+
 1. Should be a single json object (i.e., not one object per trial)
 1. Should contain an object `meta` with fields
   1. `subject`: unique subject number
@@ -16,5 +17,9 @@ The final data file:
   1. `day`: day within experiment (for multi-day experiments)
     - = 0 for single-day experiments or day of surgery
     - = days post surgery for surgical cases
+  1. Other suggested `meta` fields:
+    - PsychoPy start and stop times from global clock
+    - time dilation factor if task is slowed/sped up
+    - task version number
 1. Should contain an object `data` containing all other experimental data
   - It is strongly suggested that this be a list of objects, one per trial
