@@ -2,7 +2,7 @@
 
 Notes on what I did to get the new display computer up and running:
 
-1. Disable fast startup on Windows (link?)
+1. **Disable** fast startup on Windows ([link](http://lifehacker.com/enable-this-setting-to-make-windows-10-boot-up-faster-1743697169))
 1. [Installed Ubuntu from a flash drive](http://www.ubuntu.com/download/desktop/create-a-usb-stick-on-windows)
 1. Under Settings > Appearance, make sure screen never switches off, sleeps, or goes to lock mode automatically.
 1. Set up Git
