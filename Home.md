@@ -27,7 +27,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 9/15 | no meeting | PyData | |
 | 9/22 | | | |
 | 9/29 | | | |
-| 10/6 | | | |
+| 10/6 | [Andrew Gelman](https://biostat.duke.edu/seminars/statistical-crisis-science) | Hock Plaza Auditorium | |
 | 10/13 | | | |
 | 10/20 | | | |
 | 10/27 | | | |
