@@ -19,9 +19,6 @@ Welcome to the P[&lambda;]ab wiki!
 | 7/21 | Abhishek |[Friedrich and Lengyel](http://www.jneurosci.org/content/36/5/1529) | Goal-Directed Decision Making with Spiking Neurons |
 | 7/28 | Xin | Yuwei Cui et al. | [Inferring Cortical Variability from Local Field Potentials] (http://www.jneurosci.org/content/36/14/4121.short) |
 | 8/4 | John | | |
-| 8/11 | ? | | |
-| 8/18 | ? | | |
-| 8/25 | Andrew | | |
 | 9/1 | business only | | |
 | 9/8 | | | |
 | 9/15 | no meeting | PyData | |
