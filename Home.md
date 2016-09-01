@@ -22,5 +22,17 @@ Welcome to the P[&lambda;]ab wiki!
 | 8/11 | ? | | |
 | 8/18 | ? | | |
 | 8/25 | Andrew | | |
-
-Suggested papers for future lab meetings can be found [here](https://paperpile.com/shared/JaziUc).
+| 9/1 | business only | | |
+| 9/8 | | | |
+| 9/15 | no meeting | PyData | |
+| 9/22 | | | |
+| 9/29 | | | |
+| 10/6 | | | |
+| 10/13 | | | |
+| 10/20 | | | |
+| 10/27 | | | |
+| 11/3 | | | |
+| 11/10 | | | |
+| 11/17 | | | |
+| 11/24 | | | |
+Suggested papers for future lab meetings can be found [here](https://paperpile.com/shared/oBd2W2).
