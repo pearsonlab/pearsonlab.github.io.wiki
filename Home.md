@@ -22,7 +22,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 9/1 | business only | | |
 | 9/8 | | | |
 | 9/15 | no meeting | PyData | |
-| 9/22 | | | |
+| 9/22 | Xin | Meder D et al. | [Tuning the Brake While Raising the Stake: Network Dynamics during Sequential Decision-Making] (http://www.ncbi.nlm.nih.gov/pubmed/27170137) |
 | 9/29 | | | |
 | 10/6 | [Andrew Gelman](https://biostat.duke.edu/seminars/statistical-crisis-science) | Hock Plaza Auditorium | |
 | 10/13 | | | |
