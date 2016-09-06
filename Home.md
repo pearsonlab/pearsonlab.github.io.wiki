@@ -23,7 +23,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 9/8 | | | |
 | 9/15 | no meeting | PyData | |
 | 9/22 | Xin | Meder D et al. | [Tuning the Brake While Raising the Stake: Network Dynamics during Sequential Decision-Making] (http://www.ncbi.nlm.nih.gov/pubmed/27170137) |
-| 9/29 | | | |
+| 9/29 | Abhishek | Srinivasan et al. | [A Neural Basis of Facial Action Recognition in Humans] (http://www.jneurosci.org/content/36/16/4434)|
 | 10/6 | [Andrew Gelman](https://biostat.duke.edu/seminars/statistical-crisis-science) | Hock Plaza Auditorium | |
 | 10/13 | | | |
 | 10/20 | | | |
