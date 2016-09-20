@@ -26,7 +26,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 9/29 | Abhishek | Srinivasan et al. | [A Neural Basis of Facial Action Recognition in Humans] (http://www.jneurosci.org/content/36/16/4434)|
 | 10/6 | [Andrew Gelman](https://biostat.duke.edu/seminars/statistical-crisis-science) | Hock Plaza Auditorium | |
 | 10/13| Athelia | Buzsáki et al. | [The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes] (https://www.researchgate.net/publication/224977668_The_origin_of_extracellular_fields_and_currents-EEG_ECoG_LFP_and_spikes) |
-| 10/20 |Andrew| [Wagner et al.](https://doc-14-0g-docs.googleusercontent.com/docs/securesc/qfhnkh3u482s55ahmnv3k6eogq1ef530/j7cmfs60rvo9hbmg49ojglp87vb0gc06/1473184800000/17852745287135294933/01152562950412098630/0BzugeOI-nn2iZVhOX09PUGF5Zkk?nonce=k7divi0nk1650&user=01152562950412098630&hash=njhqg1hr9820ng0lf4k34hekeqgg9fu7) |dmPFC and Social Interactions during Natural Viewing |
+| 10/20 |Andrew| [Wagner et al.](http://www.jneurosci.org/content/36/26/6917.short) |dmPFC and Social Interactions during Natural Viewing |
 | 10/27 |Shariq|[Tavor et al.](http://science.sciencemag.org/content/352/6282/216)|Resting state fMRI predicts individual differences in brain activity during task performance|
 | 11/3 | | | |
 | 11/10 | | | |
