@@ -27,7 +27,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 10/6 | [Andrew Gelman](https://biostat.duke.edu/seminars/statistical-crisis-science) | Hock Plaza Auditorium | |
 | 10/13| Athelia | Buzsáki et al. | [The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes] (https://www.researchgate.net/publication/224977668_The_origin_of_extracellular_fields_and_currents-EEG_ECoG_LFP_and_spikes) |
 | 10/20 |Andrew| [Wagner et al.](http://www.jneurosci.org/content/36/26/6917.short) |dmPFC and Social Interactions during Natural Viewing |
-| 10/27 |Shariq|[Tavor et al.](http://science.sciencemag.org/content/352/6282/216)|Resting state fMRI predicts individual differences in brain activity during task performance|
+| 10/27 |Shariq|[Graves et al.](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature20101.html)|Hybrid computing using a neural network with dynamic external memory|
 | 11/3 | | | |
 | 11/10 | | | |
 | 11/17 | | | |
