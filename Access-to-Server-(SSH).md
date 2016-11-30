@@ -4,7 +4,7 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 
 1. The GitHub way:
 
-  * Create a new ssh key, using the provided email as a label
+  * Create a new ssh key, using your email as a label
     ```
     ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
     # generating public/private rsa key pair.
@@ -27,13 +27,13 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 
 2. Use an Existing Key Pair
 
-  * Go to Terminal, type `cd ~/.ssh` and look for the pair of files that have the same name name but different extensions, eg. `id_rsa` and `id_rsa.pub'. They are your private key and public key. 
+  * Go to Terminal, type `cd ~/.ssh` and look for the pair of files that have the same name name but different extensions, eg. `id_rsa` and `id_rsa.pub`. They are your private key and public key. 
 
   * Keep the private key untouched, and copy the public key as a file to your Server. 
 
 #### On Server, save public key and change user authorization
 
-1. Copy your public key and rename it to `authorized_keys' under hidden folder `.ssh`. 
+1. Copy your public key and rename it to `authorized_keys` under hidden folder `.ssh`. 
     ```
     chmod 700 .ssh
     # change the permission of folder .ssh
@@ -46,8 +46,6 @@ There are several ways to generate an rsa key pair, or you can use an existing o
     cat id_rsa.pub >> authorized_keys
     # concatenate id_rsa.pub to authorized_keys
 
-    rm identity.pub
-    # remove identity.pub
     ```
 
 2. Change user authorization
