@@ -34,4 +34,6 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/24 | Thanksgiving | | |
 | 12/01 | | | |
 | 12/08 | | | |
+| 12/15 | John | | NIPS recap |
+
 Suggested papers for future lab meetings can be found [here](https://paperpile.com/shared/oBd2W2).
