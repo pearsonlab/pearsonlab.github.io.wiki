@@ -1,0 +1,21 @@
+Welcome to the P[&lambda;]ab wiki!
+
+# Lab Meeting Presentation Schedule 2017
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+| 01/16 | Example1 | Wierda et al. | [Modeling pupil responses] (http://www.pnas.org/content/109/22/8456.short) |
+| 01/23 | | | |
+| 01/30 | | | |
+| 02/06 | | | |
+| 02/13 | | | |
+| 02/20 | | | |
+| 02/27 | | | |
+| 03/06 | | | |
+| 03/13 | | | |
+| 03/20 | | | |
+| 03/27 | | | |
+|  | | | |
+|  | | | |
+
+Suggested papers for future lab meetings can be found [here](https://paperpile.com/shared/oBd2W2).
