@@ -1,6 +1,6 @@
 Welcome to the P[&lambda;]ab wiki!
 
-# Lab Meeting Presentation Schedule
+# Lab Meeting Presentation Schedule 2016
 
 | Date | Presenter | Paper | Blurb |
 | ---- | --------- | ----- | ----- |
