@@ -9,7 +9,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 01/30 | Xin Chen | | |
 | 02/06 | | | |
 | 02/13 | Shariq Iqbal | | PK stuff |
-| 02/20 | | | |
+| 02/20 | Andrew, Theelz, Bobby| | Ecog Data Prez|
 | 02/27 | | | |
 | 03/06 | | | |
 | 03/13 | | | |
