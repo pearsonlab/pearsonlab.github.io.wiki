@@ -7,7 +7,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 01/16 | Example1 | Wierda et al. | [Modeling pupil responses] (http://www.pnas.org/content/109/22/8456.short) |
 | 01/23 | | | |
 | 01/30 | Xin Chen | | |
-| 02/06 | | Kelsey McDonald| Kumaran et al.|Social Hierarchy Learning (http://www.sciencedirect.com/science/article/pii/S0896627316308029) || | |
+| 02/06 | Kelsey McDonald| Kumaran et al.|Social Hierarchy Learning (http://www.sciencedirect.com/science/article/pii/S0896627316308029) || | |
 | 02/13 | Shariq Iqbal | | PK stuff |
 | 02/20 | Andrew, Theelz, Bobby| | Ecog Data Prez|
 | 02/27 |Bobby | | |
