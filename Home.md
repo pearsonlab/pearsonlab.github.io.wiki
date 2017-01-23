@@ -10,8 +10,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 02/06 | | | |
 | 02/13 | Shariq Iqbal | | PK stuff |
 | 02/20 | Andrew, Theelz, Bobby| | Ecog Data Prez|
-| 02/27 | | | |
-| 03/06 | | | |
+| 02/27 |Bobby | | |
+| 03/06 | Andrew | |Thesis Update|
 | 03/13 | | | |
 | 03/20 | | | |
 | 03/27 | | | |
