@@ -14,7 +14,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 03/06 | Andrew | |Thesis Update|
 | 03/13 | Abhishek| | AWS/Ecog update|
 | 03/20 | Kelsey McDonald| |PK stuff | |
-| 03/27 | Athelia | Deffains et al. | (https://elifesciences.org/content/5/e16443)|
+| 03/27 | Athelia | Deffains et al. | [Subthalamic, not striatal, activity correlates with basal ganglia downstream activity in normal and parkinsonian monkeys] (https://elifesciences.org/content/5/e16443)|
 |  | | | |
 |  | | | |
 
