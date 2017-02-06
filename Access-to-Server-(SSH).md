@@ -31,6 +31,8 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 
   * Keep the private key untouched, and copy the public key as a file to your Server. 
 
+  * NOTE: Be sure to use the original .pub file instead of doing copy-paste keys!!
+
 #### On Server, save public key and change user authorization
 
 1. Copy your public key and rename it to `authorized_keys` under hidden folder `.ssh`. 
