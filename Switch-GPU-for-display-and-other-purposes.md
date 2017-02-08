@@ -1,4 +1,4 @@
-### Two GPUs were installed on server Blacksword-Yoru in Socket 1 and 3 (the only two high-speed 16x sockets).
+#### Two GPUs were installed on server Blacksword-Yoru in Socket 1 and 3 (the only two high-speed 16x sockets).
 
 
 1. Before you make changes, check the GPU status and usage by command line:
@@ -42,9 +42,9 @@
 
   Write down the BusID for both GPUs, e.g. 01:00.0 for TITAN and 02:00.0 for 980.
 
-2. Suppose we want to switch the X server and display to GPU 1 (GeForce GTX 980).
+2. Suppose we want to switch the X server to GPU 1 (GeForce GTX 980).
 
-  First try creating an xorg config using the following command:
+  First try creating a new xorg config using the following command:
 
          sudo nvidia-xconfig
 
