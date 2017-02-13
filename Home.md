@@ -6,13 +6,13 @@ Welcome to the P[&lambda;]ab wiki!
 | ---- | --------- | ----- | ----- |
 | 01/30 | Xin Chen | Chen, Beck, Pearson | [Neuron's Eye View: Inferring Features of Complex Stimuli from Neural Responses](https://arxiv.org/abs/1512.01408) |
 | 02/06 | Kelsey McDonald| Kumaran et al.|[Social Hierarchy Learning](http://www.sciencedirect.com/science/article/pii/S0896627316308029) || | |
-| 02/13 | Shariq Iqbal | | PK stuff |
-| 02/20 | Andrew, Theelz, Bobby| | Ecog Data Prez|
-| 02/27 |Bobby | | |
-| 03/06 | Andrew | |Thesis Update|
-| 03/13 | Abhishek| | AWS/Ecog update|
-| 03/20 | Kelsey McDonald| |PK stuff | |
-| 03/27 | Athelia | Deffains et al. | [Subthalamic, not striatal, activity correlates with basal ganglia downstream activity in normal and parkinsonian monkeys] (https://elifesciences.org/content/5/e16443)|
+| 02/20 | Shariq Iqbal | | PK stuff |
+| 02/27 | Andrew, Theelz, Bobby| | Ecog Data Prez|
+| 03/06 |Bobby | | |
+| 03/13 | Andrew | |Thesis Update|
+| 03/20 | Abhishek| | AWS/Ecog update|
+| 03/27 | Kelsey McDonald| |PK stuff | |
+| 04/03 | Athelia | Deffains et al. | [Subthalamic, not striatal, activity correlates with basal ganglia downstream activity in normal and parkinsonian monkeys] (https://elifesciences.org/content/5/e16443)|
 |  | | | |
 |  | | | |
 
