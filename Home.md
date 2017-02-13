@@ -8,8 +8,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 02/06 | Kelsey McDonald| Kumaran et al.|[Social Hierarchy Learning](http://www.sciencedirect.com/science/article/pii/S0896627316308029) || | |
 | 02/20 | Shariq Iqbal | | PK stuff |
 | 02/27 | Andrew, Theelz, Bobby| | Ecog Data Prez|
-| 03/06 |Bobby | | |
-| 03/13 | Andrew | |Thesis Update|
+| 03/06 |Bobby, Andrew | | , Thesis Update |
+| 03/13 | ? | |?|
 | 03/20 | Abhishek| | AWS/Ecog update|
 | 03/27 | Kelsey McDonald| |PK stuff | |
 | 04/03 | Athelia | Deffains et al. | [Subthalamic, not striatal, activity correlates with basal ganglia downstream activity in normal and parkinsonian monkeys] (https://elifesciences.org/content/5/e16443)|
