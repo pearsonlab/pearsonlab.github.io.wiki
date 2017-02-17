@@ -26,3 +26,4 @@ We'll use [Neo](http://neo.readthedocs.io/en/0.4.1/index.html). More specificall
    ```bash
    export PYTHONPATH="$HOME/code/python-neo:$PYTHONPATH"
    ```
+1. With the data in `<current directory>/data`, you should then be able to run something like [this gist](https://gist.github.com/jmxpearson/bbe560d6c9e153c80f2808530d41b91e).
