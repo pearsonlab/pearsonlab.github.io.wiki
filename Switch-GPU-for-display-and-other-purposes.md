@@ -48,7 +48,9 @@
 
          sudo nvidia-xconfig
 
-  which will create a new xorg config at /etc/X11/xorg.conf. Then let's change the device section starting Line 39 of xorg.conf to look something like below:
+  which will create a new xorg config at `/etc/X11/xorg.conf`. There might be some warning messages but xorg.conf will be created in `/etc/X11/`. Locate the file and change the mode using `sudo chmod 757 xorg.conf` in order to make the following changes to it. Remember to revert to mode 600 when done.
+
+After you change the file mode to 757, let's change the device section starting Line 39 of xorg.conf to look something like below:
 
          Section "Device"
              Identifier     "Device1"
