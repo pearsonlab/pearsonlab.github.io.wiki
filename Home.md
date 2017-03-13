@@ -9,7 +9,9 @@ Welcome to the P[&lambda;]ab wiki!
 | 02/20 | Shariq Iqbal | | PK stuff |
 | 02/27 | Andrew, Theelz, Bobby| | Ecog Data Prez|
 | 03/06 |Bobby, Andrew | | , Thesis Update |
-| 03/13 | ? | |?|
+| 03/13 | Kelsey McDonald | Tavor et al 2016|Task-free MRI predicts individual
+differences in brain activity during
+task performance|
 | 03/20 | Abhishek| | AWS/Ecog update|
 | 03/27 | | | | |
 | 04/03 | Athelia | Deffains et al. | [Subthalamic, not striatal, activity correlates with basal ganglia downstream activity in normal and parkinsonian monkeys] (https://elifesciences.org/content/5/e16443)|
