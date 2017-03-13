@@ -13,7 +13,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 03/20 | Abhishek| | AWS/Ecog update|
 | 03/27 | Kelsey McDonald | Tavor et al 2016|[Task-free MRI predicts individual differences in brain activity during task performance] |
 | 04/03 | Athelia | Deffains et al. | [Subthalamic, not striatal, activity correlates with basal ganglia downstream activity in normal and parkinsonian monkeys] (https://elifesciences.org/content/5/e16443)|
-| 04/10 | | | |
+| 04/10 | Shariq | Firoiu et al. | [Beating the World's Best at Super Smash Bros. with Deep Reinforcement Learning](https://arxiv.org/abs/1702.06230)|
 | 04/17 | | | |
 | 04/24 | | | |
 | 5/1 | | | |
