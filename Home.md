@@ -18,8 +18,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 04/24 | | | |
 | 5/1 | | | |
 |5/8  | | | |
-|5/15  |Kelsey McDonald |PK Data | |
-| 5/22 | | | |
+|5/15  | | | |
+|5/22  |Kelsey McDonald |PK Data | |
 | 5/29 | | | |
 |  | | | |
 
