@@ -5,7 +5,7 @@ In python 2, execute the following commands in terminal (see this webpage for th
 * sudo apt-key adv --recv-keys --keyserver hkp://pool.sks-keyservers.net:80 0xA5D32F012649A5A9
 
 Then, type:  
-
+  
 *sudo apt-get update  
 
 *sudo apt-get install psychopy
