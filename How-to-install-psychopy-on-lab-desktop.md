@@ -6,9 +6,9 @@ In python 2, execute the following commands in terminal (see this webpage for th
 
 Then, type:  
   
-*sudo apt-get update  
+* sudo apt-get update  
 
-*sudo apt-get install psychopy
+* sudo apt-get install psychopy
 
 Using this technique, there is a typo in the following file: **'/usr/lib/python2.7/dist-packages/psychopy/hardware/joystick/__init__.py'** that was not corrected by neurodebian/psychopy.
 
