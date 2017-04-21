@@ -24,7 +24,9 @@
 ## How to transfer ECoG data?
 - All the codes related to data pipeline system are in [DataPipeline-upload](https://github.com/pearsonlab/DataPipeline-upload) and [DataPipeline-download](https://github.com/pearsonlab/DataPipeline-download) github repositories.
 - Download or clone both the repositories.
-- Before uploading the data, make sure the EC2 instance related to RDS is running and the RDS snapshot is restored. To do so, `cd` into the `DataPipeline-download` folder and run the following command on the terminal:
+- Before uploading the data, make sure the EC2 instance related to RDS is running and the RDS snapshot is restored. To do so, `cd` into the `DataPipeline-download` folder.
+- Copy `properties.py` file from `Code/aws-properties-files/download` folder and paste it in `DataPipeline-download` folder in your local machine. The file contains configurations specific to EC2 instance and RDS instance.
+- Now, run the following command on the terminal:
   - `python3 run.py`
   - This will start the EC2 instance linked with RDS instance and restore the snapshot.
   - While restoring the snapshot, the program will prompt to enter the date for which you would like to restore the snapshot. Enter the date in the format YYYY-MM-DD
@@ -93,7 +95,7 @@
 - However, there are python scripts in DataPipeline-download repository, which you can run locally to filter the files and download them based on start and stop time as well as patient ID and task name
 - Make sure the EC2 instance for RDS instance is running as well as the RDS snapshot is restored.
 - Access into the `web` folder of DataPipeline-download folder
-- Copy `rds_config.py` and `dynamo_config.py` files from `Code/aws-properties-files/download` folder stored in back-end server and paste them in `web` folder
+- Copy `rds_config.py` and `dynamo_config.py` files from `Code/aws-properties-files/download` folder stored in back-end server and paste them in `web` folder. These files contain configurations specific to our RDS and DynamoDB system.
 - Run `python3 hello.py` on terminal
 - Open your web browser and enter `http://localhost:5000/`
   - It should open a page with options to download the files based on `patient ID`, `start time` and `stop time` as well as `task name`, although the script to download files based on `task name` is not fully functional
