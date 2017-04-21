@@ -38,11 +38,11 @@
 - Upload files to `behavioral-data-all` bucket in S3. This will act as a trigger for lambda function which will then update the DynamoDB table with relevant information.
 
 ## EC2 instances:
-- EC2 machine for RDS instance: this instance needs to be running while RDS snapshot is restored
+- **EC2 machine for RDS instance**: this instance needs to be running while RDS snapshot is restored
    - `t2.micro`
    - `us-east-1` availability zone
    - very basic EC2 compute resource as it doesn't require compute power
-- EC2 machine for lambda config: this instance is used to create zip file with python scripts that extract header information from chunk files in S3 buckets and install the dependencies for those python scripts to work. The zip file is then uploaded to lambda server less architecture.
+- **EC2 machine for lambda config**: this instance is used to create zip file with python scripts that extract header information from chunk files in S3 buckets and install the dependencies for those python scripts to work. The zip file is then uploaded to lambda server less architecture.
    - `t2.micro`
    - `us-east-1` availability zone
    - very basic EC2 compute resource as it doesn't require compute power
