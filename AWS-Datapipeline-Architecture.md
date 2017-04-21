@@ -92,7 +92,8 @@
 - The basic way to download the data is directly through the AWS website.
 - However, there are python scripts in DataPipeline-download repository, which you can run locally to filter the files and download them based on start and stop time as well as patient ID and task name
 - Make sure the EC2 instance for RDS instance is running as well as the RDS snapshot is restored.
-- Access into the web folder of DataPipeline-download folder
+- Access into the `web` folder of DataPipeline-download folder
+- Copy `rds_config.py` and `dynamo_config.py` files from `Code/aws-properties-files/download` folder stored in back-end server and paste them in `web` folder
 - Run `python3 hello.py` on terminal
 - Open your web browser and enter `http://localhost:5000/`
   - It should open a page with options to download the files based on `patient ID`, `start time` and `stop time` as well as `task name`, although the script to download files based on `task name` is not fully functional
