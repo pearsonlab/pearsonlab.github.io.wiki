@@ -95,7 +95,7 @@
 - Access into the web folder of DataPipeline-download folder
 - Run `python3 hello.py` on terminal
 - Open your web browser and enter `http://localhost:5000/`
-  - It should open a page with options to download the files based on `patient ID`, `start time` and `stop time` as well as task name
+  - It should open a page with options to download the files based on `patient ID`, `start time` and `stop time` as well as `task name`, although the script to download files based on `task name` is not fully functional
   - Select the option to use and proceed to download the files.
   - The files will be downloaded in the web folder of DataPipeline-download directory in your local machine. The script will create `s3_download` folder where the chunks files will be downloaded and a `behavioral_data` folder inside the `s3_download` folder where the JSON files will be downloaded.
 ![localhost web app](https://web.duke.edu/mind/level2/faculty/pearson/assets/images/aws-images/localhost-main.png)
