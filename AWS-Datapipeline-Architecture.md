@@ -32,7 +32,7 @@
   - While restoring the snapshot, the program will prompt to enter the date for which you would like to restore the snapshot. Enter the date in the format YYYY-MM-DD
   - The program will print `The snapshot is completely restored. Now, trying to modify it for easy access.` to indicate that the snapshot has been restored.
 - Then, `cd` into `DataPipeline-upload` folder and run the following script:
-  - `python3 edfSplitUpdated.py [edf file location] --s3 s3://edf-chunks-patientID –subject [patient ID] –day [day of the surgery]`. For example, if the surgery happened on January 1st, then day = 1
+  - `python3 edfSplitUpdated.py [edf file location] --s3 s3://edf-chunks-patientID –subject [patient ID] –day [day of the surgery]`. For example, if the surgery happened on January 14th, then day = 14
   - This will upload the chunks file to the respective S3 bucket while the header information will be stored in RDS MySQL database.
 
 ## How to transfer behavioral (JSON) data?
