@@ -37,16 +37,15 @@
 - Log into AWS website
 - Upload files to `behavioral-data-all` bucket in S3. This will act as a trigger for lambda function which will then update the DynamoDB table with relevant information.
 
-## Technical description of AWS components
--	EC2 instances:
-  - EC2 machine for RDS instance: this instance needs to be running while RDS snapshot is restored
-      - `t2.micro`
-      -	`us-east-1` availability zone
-      -	very basic EC2 compute resource as it doesn't require compute power
-	- EC2 machine for lambda config: this instance is used to create zip file with python scripts that extract header information from chunk files in S3 buckets and install the dependencies for those python scripts to work. The zip file is then uploaded to lambda server less architecture.
-      -	`t2.micro`
-      -	`us-east-1` availability zone
-      -	very basic EC2 compute resource as it doesn't require compute power
+## EC2 instances:
+- EC2 machine for RDS instance: this instance needs to be running while RDS snapshot is restored
+   - `t2.micro`
+   - `us-east-1` availability zone
+   - very basic EC2 compute resource as it doesn't require compute power
+- EC2 machine for lambda config: this instance is used to create zip file with python scripts that extract header information from chunk files in S3 buckets and install the dependencies for those python scripts to work. The zip file is then uploaded to lambda server less architecture.
+   - `t2.micro`
+   - `us-east-1` availability zone
+   - very basic EC2 compute resource as it doesn't require compute power
 
 ### File Storage - S3
 - Data for each patient is stored in a separate S3 bucket. Buckets are named as `edf-chunks-patientID`. To add data for new patient, first create a S3 bucket with the same naming convention and link that bucket as a trigger to `s3_rds_` lambda function. While adding the bucket as a trigger, select `Object Create All` and for suffix use `.chn`.
