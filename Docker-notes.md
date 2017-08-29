@@ -22,3 +22,4 @@ John followed the directions [here](https://github.com/floydhub/dl-docker). What
    **Edit**: OpenCV build failed when I tried to run this. Alternatives below.
 
 1. For Theano/Lasagne, there's a [docker image](http://lasagne.readthedocs.io/en/latest/user/installation.html#docker) 
+   -   Because of an error with an outdated version of the Python `six` package ([see here](https://stackoverflow.com/questions/38644575/import-error-on-from-six-import-raise-from)) needed to upgrade that.
