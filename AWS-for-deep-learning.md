@@ -15,6 +15,16 @@ ssh -i ~/.ssh/penaltykick.pem ubuntu@{DNS address}
 ```
 You're in!
 
+# Starting a new type of instance
+- Please google Amazon EC2 Instance types to see the various types of instances Amazon provides and what they mean (i.e. m = memory optimize, c = compute optimize, etc.).
+- For our experiments, run a P3.2xlarge for a gpu-type experiment and run a c5.2xlarge for a cpu-type experiment.
+- Launch Instance --> AWS Marketplace
+- Search for "Amazon Deep Learning", then select "Deep learning AMI (Ubuntu)", then hit Continue.
+- Choose your desired instance type, then Configure Instance Details.
+- Keep all defaults or change as desired, then add "penaltykick" as a tag. Then configure security group.
+- Select existing security group, then select Deep Learning AMI ubuntu.
+- Point to your existing key pair, then launch.
+
 # Mounting Data Drive
 - Amazon --> Storage --> EFS
 - click on penalty kick data, then copy the "DNS name"
