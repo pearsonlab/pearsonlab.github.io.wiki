@@ -46,3 +46,7 @@ source activate tensorflow_p36
 - Navigate to ~/code/tf_gbds
 - export PYTHONPATH=$PYTHONPATH:~/code
 - run whatever commands you want as you would in a normal terminal.
+- if needed, install Edward with
+```
+pip install edward
+```
