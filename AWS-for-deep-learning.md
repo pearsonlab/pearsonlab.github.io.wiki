@@ -31,7 +31,7 @@ You're in!
 - go back to terminal. ls ~/data to see if this directory exists, if not make one with mkdir.
 - execute the following, with changing DNR with the string saved from clipboard.
 ```
-mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2 <DNS>:/ /data
+mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2 <DNS>:/ ~/data
 ```
 
 # Cloning Code
