@@ -65,4 +65,4 @@ The default port in use is 6006. You could also specify another port.
 ssh -i ~/.ssh/penaltykick.pem -N -f -L localhost:<target port on your machine>:localhost:6006 ubuntu@<public DNS>
 ```
 You should be able to see tensorboard forwarded to the target port.
-- If the target port is already is in use, the forwarding will fail. You could either try forwarding to another port or find out the processes running in that part by `sudo lsof -i :xxxx` and end all processes by `kill <PID>`.
+- If the target port is already is in use, the forwarding will fail. You could either try forwarding to another port or find out the processes running in that port by `sudo lsof -i :<target port>` and end all processes by `kill <PID>`.
