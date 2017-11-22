@@ -43,11 +43,11 @@ sudo chown ubuntu:ubuntu data
 source activate tensorflow_p36
 
 # Running Code
-- Add the directory of git repository to python path with
+- Add the directory of git repository to python path
 ```
 export PYTHONPATH=$PYTHONPATH:~/code
 ```
-- install Edward with
+- install Edward if needed
 ```
 pip install edward
 ```
@@ -55,7 +55,7 @@ pip install edward
 - Run whatever commands you want as you would in a normal terminal (save all results to ~/data).
 
 # Launching Tensorboard and Forwarding Port
-- After you mount data drive and activate tensorflow environment, launch tensorboard on ubuntu with
+- After you mount data drive and activate tensorflow environment, launch tensorboard on ubuntu
 ```
 tensorboard --logdir='/home/ubuntu/data'
 ```
