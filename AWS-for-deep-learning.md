@@ -55,11 +55,11 @@ pip install edward
 - Run whatever commands you want as you would in a normal terminal (save all results to ~/data).
 
 # Launching Tensorboard and Forwarding Port
-- Launch tensorboard on ubuntu with
+- After you mount data drive and activate tensorflow environment, launch tensorboard on ubuntu with
 ```
 tensorboard --logdir='/home/ubuntu/data'
 ```
-The default port in use is 6006. You could also specify another port.
+The default port for tensorboard is 6006. You could also specify another port to use.
 - Forward the port where tensorboard is running to your local machine
 ```
 ssh -i ~/.ssh/penaltykick.pem -N -f -L localhost:<target port on your machine>:localhost:6006 ubuntu@<public DNS>
