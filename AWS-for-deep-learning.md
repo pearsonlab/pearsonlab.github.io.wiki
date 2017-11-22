@@ -29,7 +29,7 @@ You're in!
 - Amazon --> Storage --> EFS
 - click on penalty kick data, then copy the "DNS name"
 - go back to terminal. ls ~/data to see if this directory exists, if not make one with mkdir.
-- execute the following, with changing DNR with the string saved from clipboard.
+- execute the following, with changing DNS with the string saved from clipboard.
 ```
 sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2 <DNS>:/ ~/data
 sudo chown ubuntu:ubuntu data
@@ -43,10 +43,26 @@ sudo chown ubuntu:ubuntu data
 source activate tensorflow_p36
 
 # Running Code
-- Navigate to ~/code/tf_gbds
-- export PYTHONPATH=$PYTHONPATH:~/code
-- if needed, install Edward with
+- Add the directory of git repository to python path with
+```
+export PYTHONPATH=$PYTHONPATH:~/code
+```
+- install Edward with
 ```
 pip install edward
 ```
-- run whatever commands you want as you would in a normal terminal.
+- Navigate to ~/code/tf_gbds
+- Run whatever commands you want as you would in a normal terminal (save all results to ~/data).
+
+# Launching Tensorboard and Forwarding Port
+- Launch tensorboard on ubuntu with
+```
+tensorboard --logdir='/home/ubuntu/data'
+```
+The default port in use is 6006. You could also specify another port.
+- Forward the port where tensorboard is running to your local machine
+```
+ssh -i ~/.ssh/penaltykick.pem -N -f -L localhost:<target port on your machine>:localhost:6006 ubuntu@<public DNS>
+```
+You should be able to see tensorboard forwarded to the target port.
+- If the target port is already is in use, the forwarding will fail. You could either try forwarding to another port or find out the processes running in that part by `sudo lsof -i :xxxx` and end all processes by `kill <PID>`.
