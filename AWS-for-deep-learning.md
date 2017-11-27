@@ -32,6 +32,9 @@ You're in!
 - execute the following, with changing DNS with the string saved from clipboard.
 ```
 sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2 <DNS>:/ ~/data
+```
+This should be enough. If you `ls -al` inside the home directory and find that `data/` is not owned by `ubuntu`, you may also need to run
+```
 sudo chown ubuntu:ubuntu data
 ```
 
