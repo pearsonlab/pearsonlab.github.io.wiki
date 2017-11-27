@@ -1,7 +1,7 @@
 # Setting up Key (for 1st time):
 - Get penaltykick.pem file from John.
-- Copy to ~/.ssh folder in your own directory.
-- chmod 400 penaltykick.pem.
+- Copy to `~/.ssh` folder in your own directory.
+- `chmod 400 penaltykick.pem`.
 
 Log in to Amazon Console for the lab with MFA. Navigate to EC2 > {X} Running Instances
 
@@ -39,11 +39,19 @@ sudo chown ubuntu:ubuntu data
 ```
 
 # Cloning Code
-- cd ~/code (mkdir if not exist)
-- git clone git://github.com/pearsonlab/tf_gbds.git
-- git checkout to whatever branch you want
-
-source activate tensorflow_p36
+You'll have to add to the instance whatever code you need that isn't available as part of one of the installed frameworks. If this is github code (i.e., ours), you'll need to (using the `code` directory as an example):
+- `mkdir ~/code` (if it doesn't exist)
+- `cd ~/code`
+- Clone the repo:
+  ```
+  git clone git://github.com/<user>/<repo>.git
+  ```
+  This syntax allows us to clone any public repo without the need for authentication (so no need to set up ssh keys for GitHub, etc.).
+- `git checkout` to whatever branch you want
+- Activate the Anaconda environment corresponding to your desired framework. E.g., for Tensorflow on Python 3.6:
+  ```
+  source activate tensorflow_p36
+  ```
 
 # Running Code
 - Add the directory of git repository to python path
