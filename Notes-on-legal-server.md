@@ -23,4 +23,13 @@ sudo initctl start nodeserver
 ```
 
 # Mapping ports
-The node script listens on an internal port that is different than the default http port for web traffic.
+The node script listens on an internal port that is different than the default http port for web traffic. This port forwarding can be done with the `iptables` command. The relevant rule is
+
+```
+$ sudo iptables -L -t nat
+
+Chain PREROUTING (policy ACCEPT)
+target     prot opt source               destination
+REDIRECT   tcp  --  anywhere             anywhere             tcp dpt:http redir ports <internal port>
+```
+where `<internal port>` is the port the server is listening on. There are plenty of instructions online for setting up this mapping.
