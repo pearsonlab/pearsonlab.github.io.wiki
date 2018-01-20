@@ -1,0 +1,26 @@
+# Keeping the server running
+In order to keep the server up and running at all times, we added a file, `/etc/init/nodeserver.conf`, that looks like
+```
+start on net-device-up
+stop on shutdown
+
+respawn
+
+setuid casereveal
+chdir /home/casereveal/casereveal
+
+exec nodejs server.js
+```
+If for some reason the server process dies, this will automatically respawn it. 
+
+However, there are times when you don't want this behavior (e.g., when testing from a different user account), so it can be stopped by
+```
+sudo initctl stop nodeserver
+```
+and resumed by 
+```
+sudo initctl start nodeserver
+```
+
+# Mapping ports
+The node script listens on an internal port that is different than the default http port for web traffic.
