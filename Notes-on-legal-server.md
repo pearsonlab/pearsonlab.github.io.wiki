@@ -14,12 +14,12 @@ exec nodejs server.js
 If for some reason the server process dies, this will automatically respawn it. 
 
 However, there are times when you don't want this behavior (e.g., when testing from a different user account), so it can be stopped by
-```
-sudo initctl stop nodeserver
+```bash
+$ sudo initctl stop nodeserver
 ```
 and resumed by 
-```
-sudo initctl start nodeserver
+```bash
+$ sudo initctl start nodeserver
 ```
 
 # Mapping ports
