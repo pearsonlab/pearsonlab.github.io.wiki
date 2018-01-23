@@ -33,3 +33,9 @@ target     prot opt source               destination
 REDIRECT   tcp  --  anywhere             anywhere             tcp dpt:http redir ports <internal port>
 ```
 where `<internal port>` is the port the server is listening on. There are plenty of instructions online for setting up this mapping.
+
+# Solution to BSON error
+Error: `Cannot find module '../build/Release/bson'`
+change line in `node_modules\mongodb\node_modules\bson\ext\index.js`
+Change: `bson = require(‘../build/Release/bson’);`
+To: `bson = require(‘../browser_build/bson’);`
