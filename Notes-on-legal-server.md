@@ -36,7 +36,7 @@ where `<internal port>` is the port the server is listening on. There are plenty
 
 # Solution to BSON error running on local machine
 Error: `Cannot find module '../build/Release/bson'`
-change line in `node_modules\mongodb\node_modules\bson\ext\index.js`
+change line in the catch block of `node_modules\mongodb\node_modules\bson\ext\index.js`
 Change: `bson = require(‘../build/Release/bson’);`
 To: `bson = require(‘../browser_build/bson’);`
 
