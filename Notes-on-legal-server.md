@@ -34,8 +34,11 @@ REDIRECT   tcp  --  anywhere             anywhere             tcp dpt:http redir
 ```
 where `<internal port>` is the port the server is listening on. There are plenty of instructions online for setting up this mapping.
 
-# Solution to BSON error
+# Solution to BSON error running on local machine
 Error: `Cannot find module '../build/Release/bson'`
 change line in `node_modules\mongodb\node_modules\bson\ext\index.js`
 Change: `bson = require(‘../build/Release/bson’);`
 To: `bson = require(‘../browser_build/bson’);`
+
+# Solution to "zmq not installed" error running on local machine
+Use homebrew to install zmq: `brew install zmq`
