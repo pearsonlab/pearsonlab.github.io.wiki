@@ -3,7 +3,7 @@ Please add the link to paper under corresponding topic with a brief comment.
 Create a new topic/subtopic of interest if not listed.
 
 # Gaussian Processes
-* 
+* [Gaussian process for machine learning] (http://www.gaussianprocess.org/gpml/chapters/RW.pdf) by Carl Rasmussen and Christopher Williams: great textbook covering gaussian process regression and classification.
 
 # Neural Networks
 * 
