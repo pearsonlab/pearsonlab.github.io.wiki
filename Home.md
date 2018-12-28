@@ -1,10 +1,8 @@
 Welcome to the P[&lambda;]ab wiki!
 
-# Lab Meeting Presentation Schedule 2018
-
-(**Coming Soon**: Below is a template for how to add papers.)
+# Lab Meeting Presentation Schedule 2019
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-| 01/30 | Xin Chen | Chen, Beck, Pearson | [Neuron's Eye View: Inferring Features of Complex Stimuli from Neural Responses](https://arxiv.org/abs/1512.01408) |
+| 01/4 | Kelsey McDonald | Kane, Bornstein, Shenhav, Wilson, Daw, Cohen | [Rats exhibit similar biases in foraging and intertemporal choice tasks](https://www.biorxiv.org/content/biorxiv/early/2018/12/17/497321.full.pdf) |
 
