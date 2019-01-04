@@ -5,7 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |  01/4 | Kelsey McDonald | Kane, Bornstein, Shenhav, Wilson, Daw, Cohen | [Rats exhibit similar biases in foraging and intertemporal choice tasks](https://www.biorxiv.org/content/biorxiv/early/2018/12/17/497321.full.pdf) |
-| 01/11 | | | |
+| 01/11 | Jack Goffinet | | Animal Vocalization Research Update |
 | 01/18 | | | |
 | 01/25 | | | |
 | 02/1 | | | |
