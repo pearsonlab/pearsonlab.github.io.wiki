@@ -7,7 +7,7 @@ Welcome to the P[&lambda;]ab wiki!
 |  01/4 | Kelsey McDonald | Kane, Bornstein, Shenhav, Wilson, Daw, Cohen | [Rats exhibit similar biases in foraging and intertemporal choice tasks](https://www.biorxiv.org/content/biorxiv/early/2018/12/17/497321.full.pdf) |
 | 01/11 | Jack Goffinet | | Animal Vocalization Research Update |
 | 01/18 | Sam Yin | Garnelo et al. | [Neural Processes](https://arxiv.org/abs/1807.01622) |
-| 01/25 | | | |
-| 02/1 | | | |
+| 01/25 | Anne Draelos |  | NIPS papers |
+| 02/1 | Nayoung Jun | | Efficient Coding of the Retina Research Update |
 | 02/8 | Kelsey McDonald |  | Practice talk for MAP |
 
