@@ -9,5 +9,4 @@ Welcome to the P[&lambda;]ab wiki!
 | 01/18 | Sam Yin | Garnelo et al. | [Neural Processes](https://arxiv.org/abs/1807.01622) ([Slides](https://docs.google.com/presentation/d/1yWRDpq6Isysmp5dqpNDD1ycmc5RLh-trqTFzKVTTUxo/edit?usp=sharing)) |
 | 01/25 | Anne Draelos | Lee et al. | [A compressed sensing framework for efficient dissection of neural circuits](https://www.nature.com/articles/s41592-018-0233-6) |
 | 02/07 | Nayoung Jun | | Efficient Coding of the Retina Research Update |
-| TBD | Kelsey McDonald |  | Practice talk for MAP |
-
+| 02/07 | Kelsey McDonald |  | Practice talk for MAP |
