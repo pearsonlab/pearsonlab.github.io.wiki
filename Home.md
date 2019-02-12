@@ -10,5 +10,6 @@ Welcome to the P[&lambda;]ab wiki!
 | 01/25 | Anne Draelos | Lee et al. | [A compressed sensing framework for efficient dissection of neural circuits](https://www.nature.com/articles/s41592-018-0233-6) |
 | 02/07 | Kelsey McDonald |  | Practice talk for MAP |
 | 02/14 | Nayoung Jun | | Efficient Coding of the Retina Research Update |
-| 02/21 | | | |
-| 02/28 | | | |
+| 02/21 | Jack Goffinet | | |
+| 02/28 | Anne Draelos | Gal Mishne, Adam S. Charles | [Learning spatially-correlated temporal dictionaries for calcium imaging](https://arxiv.org/abs/1902.03132) |
+| 03/07 | Sam Yin | | |
