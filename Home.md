@@ -10,7 +10,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 01/25 | Anne Draelos | Lee et al. | [A compressed sensing framework for efficient dissection of neural circuits](https://www.nature.com/articles/s41592-018-0233-6) |
 | 02/07 | Kelsey McDonald |  | Practice talk for MAP |
 | 02/14 | Nayoung Jun | | Efficient Coding of the Retina Research Update |
-| 02/21 | Jack Goffinet | | |
+| 02/21 | Jack Goffinet | Brunel & Nadal 1998 | [Mutual information, fisher information, and population coding](https://www.mitpressjournals.org/doi/pdfplus/10.1162/089976698300017115) |
+| | | Ganguli & Simoncelli 2010 | [Implicit encoding of prior probabilities in optimal neural populations](http://papers.nips.cc/paper/4130-implicit-encoding-of-prior-probabilities-in-optimal-neural-populations.pdf) |
 | 02/28 | Anne Draelos | Gal Mishne, Adam S. Charles | [Learning spatially-correlated temporal dictionaries for calcium imaging](https://arxiv.org/abs/1902.03132) |
 | 03/07 | Sam Yin | | |
 | 03/14 | | | |
