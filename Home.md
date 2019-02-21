@@ -13,5 +13,5 @@ Welcome to the P[&lambda;]ab wiki!
 | 02/21 | Jack Goffinet | Brunel & Nadal 1998 | [Mutual information, fisher information, and population coding](https://www.mitpressjournals.org/doi/pdfplus/10.1162/089976698300017115) |
 | | | Ganguli & Simoncelli 2010 | [Implicit encoding of prior probabilities in optimal neural populations](http://papers.nips.cc/paper/4130-implicit-encoding-of-prior-probabilities-in-optimal-neural-populations.pdf) |
 | 02/28 | Kelsey McDonald |  | Practice talk for 3rd year talk |
-| 03/07 | Sam Yin | | |
-| 3/14 | Anne Draelos | Gal Mishne, Adam S. Charles | [Learning spatially-correlated temporal dictionaries for calcium imaging](https://arxiv.org/abs/1902.03132) |
+| 03/07 | Sam Yin | Ricky T. Q. Chen, Yulia Rubanova, Jesse Bettencourt, David Duvenaud | [Neural Ordinary Differential Equations](https://arxiv.org/abs/1806.07366) |
+| 03/14 | Anne Draelos | Gal Mishne, Adam S. Charles | [Learning spatially-correlated temporal dictionaries for calcium imaging](https://arxiv.org/abs/1902.03132) |
