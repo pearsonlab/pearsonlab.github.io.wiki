@@ -15,3 +15,6 @@ Welcome to the P[&lambda;]ab wiki!
 | 02/28 | Kelsey McDonald |  | Practice talk for 3rd year talk |
 | 03/07 | Sam Yin | Ricky T. Q. Chen, Yulia Rubanova, Jesse Bettencourt, David Duvenaud | [Neural Ordinary Differential Equations](https://arxiv.org/abs/1806.07366) |
 | 03/14 | Anne Draelos | Gal Mishne, Adam S. Charles | [Learning spatially-correlated temporal dictionaries for calcium imaging](https://arxiv.org/abs/1902.03132) |
+| 03/21 | | | |
+| 03/28 | | | |
+| 04/04 | Anne Draelos | | Practice talk | 
