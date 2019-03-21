@@ -20,5 +20,5 @@ Welcome to the P[&lambda;]ab wiki!
 | 04/04 | Anne Draelos | | Practice talk for Neurobio student seminar|
 | 04/11 | | | |
 | 04/18 | | | |
-| 04/25 | | | |
+| 04/25 | John Pearson | | How to give a 15 min talk |
 | 05/02 | | | | 
