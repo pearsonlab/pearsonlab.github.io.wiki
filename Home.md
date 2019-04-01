@@ -18,7 +18,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 03/21 |Kelsey McDonald | | Practice talk for Duke Machine Learning Day|
 | 03/28 | Nayoung Jun | | [Superposition of many models into one](https://arxiv.org/abs/1902.05522) |
 | 04/04 | Anne Draelos | | Practice talk for Neurobio student seminar|
-| 04/11 | | | |
+| 04/11 | Jack Goffinet | | TBD |
 | 04/18 | | | |
 | 04/25 | John Pearson | | How to give a 15 min talk |
 | 05/02 | | | | 
