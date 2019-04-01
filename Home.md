@@ -17,7 +17,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 03/14 | Anne Draelos | Gal Mishne, Adam S. Charles | [Learning spatially-correlated temporal dictionaries for calcium imaging](https://arxiv.org/abs/1902.03132) |
 | 03/21 |Kelsey McDonald | | Practice talk for Duke Machine Learning Day|
 | 03/28 | Nayoung Jun | | [Superposition of many models into one](https://arxiv.org/abs/1902.05522) |
-| 04/04 | Anne Draelos | | Practice talk for Neurobio student seminar|
+| 04/04 | Anne Draelos, Sam Yin | | Practice talk for Neurobio student seminar & theory journal club|
 | 04/11 | Jack Goffinet | | TBD |
 | 04/18 | | | |
 | 04/25 | John Pearson | | How to give a 15 min talk |
