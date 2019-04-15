@@ -22,3 +22,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 04/18 | Anne Draelos | David Hocker & Il Memming Park | [Myopic control of neural dynamics](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1006854&type=printable) |
 | 04/25 | John Pearson | | TBD |
 | 05/02 | | | | 
+| 05/09 | | | | 
+| 05/16 | | | | 
+| 05/23 | | | | 
+| 05/30 | | | | 
