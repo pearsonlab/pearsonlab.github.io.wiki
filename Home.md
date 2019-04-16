@@ -22,7 +22,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 04/18 | Anne Draelos | Soltanian-Zadeh et. al. (Duke University) | [Fast and robust active neuron segmentation in two photon calcium imaging using spatiotemporal deep learning](https://www.pnas.org/content/pnas/early/2019/04/10/1812995116.full.pdf) |
 | 04/25 | John Pearson | | TBD |
 | 05/02 |Kelsey McDonald |Causal Inference About Good and
-Bad Outcomes, Sam Gershman | | 
+Bad Outcomes (Sam Gershman) | | 
 | 05/09 | | | | 
 | 05/16 | | | | 
 | 05/23 | | | | 
