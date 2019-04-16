@@ -19,7 +19,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 03/28 | Nayoung Jun | | [Superposition of many models into one](https://arxiv.org/abs/1902.05522) |
 | 04/04 | Anne Draelos, Sam Yin | | Practice talk for Neurobio student seminar & theory journal club|
 | 04/11 | Jack Goffinet | Knoblauch, Jewson, & Damoulas 2019 | [Generalized Variational Inference](https://arxiv.org/pdf/1904.02063.pdf) |
-| 04/18 | Anne Draelos | David Hocker & Il Memming Park | [Myopic control of neural dynamics](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1006854&type=printable) |
+| 04/18 | Anne Draelos | Soltanian-Zadeh et. al. (Duke University) | [Fast and robust active neuron segmentation in twophoton calcium imaging using spatiotemporal
+deep learning](https://www.pnas.org/content/pnas/early/2019/04/10/1812995116.full.pdf) |
 | 04/25 | John Pearson | | TBD |
 | 05/02 | | | | 
 | 05/09 | | | | 
