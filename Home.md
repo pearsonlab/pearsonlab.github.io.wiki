@@ -23,6 +23,6 @@ Welcome to the P[&lambda;]ab wiki!
 | 04/25 | John Pearson | | TBD |
 | 05/02 |Kelsey McDonald |Causal Inference About Good and Bad Outcomes (Sam Gershman) | | 
 | 05/09 | | | | 
-| 05/16 | | | | 
+| 05/16 | --- | CCN Retreat! | --- |
 | 05/23 | | | | 
 | 05/30 | | | | 
