@@ -24,5 +24,5 @@ Welcome to the P[&lambda;]ab wiki!
 | 05/02 |Kelsey McDonald |Causal Inference About Good and Bad Outcomes (Sam Gershman) | | 
 | 05/09 |Jack Goffinet | TBD | | 
 | 05/16 | --- | CCN Retreat! | --- |
-| 05/23 | | | | 
+| 05/23 | Pranjal Gupta | TBD | | 
 | 05/30 | | | | 
