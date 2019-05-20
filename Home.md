@@ -1,6 +1,14 @@
 Welcome to the P[&lambda;]ab wiki!
 
-# Lab Meeting Presentation Schedule 2019
+# Lab Meeting Presentation Schedule Summer 2019
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+| 05/23 | Pranjal Gupta | | TBD | 
+| 05/30 | | | | 
+| 06/06 | | | |
+
+# Lab Meeting Presentation Schedule Spring 2019
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
@@ -24,5 +32,3 @@ Welcome to the P[&lambda;]ab wiki!
 | 05/02 |Kelsey McDonald |Causal Inference About Good and Bad Outcomes (Sam Gershman) | | 
 | 05/09 |Jack Goffinet | | Research Update | 
 | 05/16 | --- | CCN Retreat! | --- |
-| 05/23 | Pranjal Gupta | | TBD | 
-| 05/30 | | | | 
