@@ -6,7 +6,7 @@ Welcome to the P[&lambda;]ab wiki!
 | ---- | --------- | ----- | ----- |
 | 05/23 | Pranjal Gupta | | TBD | 
 | 05/30 | | | | 
-| 06/06 | | | |
+| 06/06 | Meredith Schmehl | | Research experience and future work |
 | 06/13 | | | |
 | 06/20 | | | |
 | 06/27 | | | |
