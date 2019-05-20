@@ -4,7 +4,7 @@ Welcome to the P[&lambda;]ab wiki!
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-| 05/23 | Pranjal Gupta | | TBD | 
+| 05/23 | Pranjal Gupta | Cunningham and Yu (2014); Kobak et al. (2016)| [Dimensionality reduction for large-scale neural recordings](https://www.nature.com/articles/nn.3776); [Demixed PCA](https://elifesciences.org/articles/10989)| 
 | 05/30 | Wenxi Xiao| | Thesis Work |
 | 06/06 | Meredith Schmehl | | Perception, Experience, and Behavior (research history and future work) |
 | 06/13 | Kevin O'Neill | | Research background & directions |
