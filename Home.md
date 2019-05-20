@@ -7,6 +7,11 @@ Welcome to the P[&lambda;]ab wiki!
 | 05/23 | Pranjal Gupta | | TBD | 
 | 05/30 | | | | 
 | 06/06 | | | |
+| 06/13 | | | |
+| 06/20 | | | |
+| 06/27 | | | |
+
+
 
 # Lab Meeting Presentation Schedule Spring 2019
 
