@@ -5,7 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 | 05/23 | Pranjal Gupta | | TBD | 
-| 05/30 | | | | 
+| 05/30 | Wenxi Xiao| |  | Thesis Work |
 | 06/06 | Meredith Schmehl | | Perception, Experience, and Behavior (research history and future work) |
 | 06/13 | Kevin O'Neill | | Research background & directions |
 | 06/20 | | | |
