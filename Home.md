@@ -10,7 +10,13 @@ Welcome to the P[&lambda;]ab wiki!
 | 06/13 | Kevin O'Neill | | Research background & directions |
 | 06/20 | Sam Yin | | TBD |
 | 06/27 | Rachael Wright | | Research background & future work |
-
+| 07/04 | --- | Holiday! | --- |
+| 07/11 | | | |
+| 07/18 | | | |
+| 07/25 | | | |
+| 08/01 | | | |
+| 08/08 | | | |
+| 08/15 | | | |
 
 
 # Lab Meeting Presentation Schedule Spring 2019
