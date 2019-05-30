@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 05/30 | Wenxi Xiao| | Thesis Work |
 | 06/06 | Meredith Schmehl | | Perception, Experience, and Behavior (research history and future work) |
 | 06/13 | Kevin O'Neill | | Research background & directions |
-| 06/20 | | | |
+| 06/20 | Sam Yin | | TBD |
 | 06/27 | Rachael Wright | | Research background & future work |
 
 
