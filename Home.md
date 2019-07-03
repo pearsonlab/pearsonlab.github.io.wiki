@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 06/20 | Seth Madlon-Kay | | Research background / practice talk |
 | 06/27 | Rachael Wright | | Research background & future work |
 | 07/04 | --- | Holiday! | --- |
-| 07/11 | Kelsey McDonald | |Structured, uncertainty-driven exploration in real-world consumer choice |
+| 07/11 | Kelsey McDonald |Eric Schultz et al & Sam Gershman, 2019 |Structured, uncertainty-driven exploration in real-world consumer choice |
 | 07/18 | | | |
 | 07/25 | | | |
 | 08/01 | | | |
