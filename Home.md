@@ -11,8 +11,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 06/20 | Seth Madlon-Kay | | Research background / practice talk |
 | 06/27 | Rachael Wright | | Research background & future work |
 | 07/04 | --- | Holiday! | --- |
-| 07/11 | Kelsey McDonald |Eric Schultz et al & Sam Gershman, 2019 |Structured, uncertainty-driven exploration in real-world consumer choice |
-| 07/18 | | | |
+| 07/11 | Kelsey McDonald |Eric Schultz et al & Sam Gershman, 2019 | [Structured, uncertainty-driven exploration in real-world consumer choice](https://www.pnas.org/content/early/2019/06/21/1821028116) |
+| 07/18 | Anne Draelos | A. Degleris, B. Antin, S. Ganguli, A. H. Williams | [Fast Convolutive Nonnegative Matrix Factorization Through Coordinate and Block Coordinate Updates](https://arxiv.org/pdf/1907.00139.pdf) |
 | 07/25 | | | |
 | 08/01 | | | |
 | 08/08 | | | |
