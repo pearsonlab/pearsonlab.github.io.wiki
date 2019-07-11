@@ -16,7 +16,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 07/25 | | | |
 | 08/01 | | | |
 | 08/08 | | | |
-| 08/15 | Na Young Jun | Atick & Redlich (1990), Atick & Redlich (1992)| [Towards a Theory of Early Visual Processing](https://www.mitpressjournals.org/doi/pdf/10.1162/neco.1990.2.3.308); [What Does the Retina Know about Natural Scenes?](https://www.mitpressjournals.org/doi/pdf/10.1162/neco.1992.4.2.196) |
+| 08/15 | Na Young Jun | Atick & Redlich (1990); Atick & Redlich (1992)| [Towards a Theory of Early Visual Processing](https://www.mitpressjournals.org/doi/pdf/10.1162/neco.1990.2.3.308); [What Does the Retina Know about Natural Scenes?](https://www.mitpressjournals.org/doi/pdf/10.1162/neco.1992.4.2.196) |
 
 
 # Lab Meeting Presentation Schedule Spring 2019
