@@ -5,7 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 | 05/23 | Pranjal Gupta | Cunningham and Yu (2014); Kobak et al. (2016)| [Dimensionality reduction for large-scale neural recordings](https://www.nature.com/articles/nn.3776); [Demixed PCA](https://elifesciences.org/articles/10989)| 
-| 05/30 | Wenxi Xiao| | Thesis Work |
+| 05/30 | Wenxi Xiao | | Thesis Work |
 | 06/06 | Meredith Schmehl | | Perception, Experience, and Behavior (research history and future work) |
 | 06/13 | Kevin O'Neill | | Research background & directions |
 | 06/20 | Seth Madlon-Kay | | Research background / practice talk |
@@ -14,8 +14,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 07/11 | Kelsey McDonald |Eric Schultz et al & Sam Gershman, 2019 | [Structured, uncertainty-driven exploration in real-world consumer choice](https://www.pnas.org/content/early/2019/06/21/1821028116) |
 | 07/18 | --- | Canceled | --- |
 | 07/25 | Anne Draelos | A. Degleris, B. Antin, S. Ganguli, A. H. Williams | [Fast Convolutive Nonnegative Matrix Factorization Through Coordinate and Block Coordinate Updates](https://arxiv.org/pdf/1907.00139.pdf) |
-| 08/01 | Wenxi & Kevin | | Rotation Projects |
-| 08/08 | Rachael & Meredith | | Rotation Projects |
+| 08/01 | Wenxi Xiao & Kevin O'Neill | | Rotation Projects |
+| 08/08 | Rachael Wright & Meredith Schmehl | | Rotation Projects * Meredith: Inner Ear Auditory Response Modulation by McGurk Stimuli |
 | 08/15 | Na Young Jun | Atick & Redlich (1990); Atick & Redlich (1992)| [Towards a Theory of Early Visual Processing](https://www.mitpressjournals.org/doi/pdf/10.1162/neco.1990.2.3.308); [What Does the Retina Know about Natural Scenes?](https://www.mitpressjournals.org/doi/pdf/10.1162/neco.1992.4.2.196) |
 | 08/22 | Jack Goffinet | TBD | |
 
