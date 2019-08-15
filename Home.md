@@ -1,5 +1,12 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# Lab Meeting Presentation Schedule Fall 2019
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+| 08/22 | Jack Goffinet | TBD | |
+
+
 # Lab Meeting Presentation Schedule Summer 2019
 
 | Date | Presenter | Authors | Paper & Blurb |
@@ -17,7 +24,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 08/01 | Wenxi Xiao & Kevin O'Neill | | Rotation Projects. Kevin: Modeling Neural Populations with [SpikingNeuralNets.jl](https://github.com/pearsonlab/SpikingNeuralNets.jl); |
 | 08/08 | Rachael Wright & Meredith Schmehl | | Rotation Projects. Meredith: Probing the Auditory Periphery with McGurk Stimuli |
 | 08/15 | Na Young Jun | Atick & Redlich (1992)| [What Does the Retina Know about Natural Scenes?](https://www.mitpressjournals.org/doi/pdf/10.1162/neco.1992.4.2.196) |
-| 08/22 | Jack Goffinet | TBD | |
+
 
 # Lab Meeting Presentation Schedule Spring 2019
 
