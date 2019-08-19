@@ -9,7 +9,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 09/05 | | | NOTE: Time change! |
 | 09/12 | | | |
 | 09/19 | | | |
-| 09/26 | | | |
+| 09/26 |Kelsey McDonald|ECoG Data Presentation | |
 
 
 # Lab Meeting Presentation Schedule Summer 2019
