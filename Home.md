@@ -7,7 +7,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 08/22 | Jack Goffinet | TBD | |
 | 08/29 | | | |
 | 09/05 | | | NOTE: Time change! |
-| 09/12 | | | |
+| 09/12 | --- | Canceled? | --- |
 | 09/19 | | | |
 | 09/26 |Kelsey McDonald|ECoG Data Presentation | |
 
