@@ -5,6 +5,11 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 | 08/22 | Jack Goffinet | TBD | |
+| 08/29 | | | |
+| 09/05 | | | NOTE: Time change! |
+| 09/12 | | | |
+| 09/19 | | | |
+| 09/26 | | | |
 
 
 # Lab Meeting Presentation Schedule Summer 2019
