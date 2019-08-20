@@ -4,7 +4,7 @@ Welcome to the P[&lambda;]ab wiki!
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-| 08/22 | Jack Goffinet | TBD | |
+| 08/22 | Jack Goffinet | Sainburg et al. | [Parallels in the sequential organization of birdsong and human speech](https://www.nature.com/articles/s41467-019-11605-y) |
 | 08/29 | Pranjal Gupta | TBD | |
 | 09/05 | Sam Yin | TBD (Maybe VI related) | NOTE: Time change! |
 | 09/12 | --- | No lab meeting | --- |
