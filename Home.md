@@ -5,7 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 | 08/22 | Jack Goffinet | TBD | |
-| 08/29 | | | |
+| 08/29 | Pranjal Gupta | TBD | |
 | 09/05 | Sam Yin | TBD (Maybe VI related) | NOTE: Time change! |
 | 09/12 | --- | No lab meeting | --- |
 | 09/19 | | | |
