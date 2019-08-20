@@ -10,6 +10,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 09/12 | --- | No lab meeting | --- |
 | 09/19 | | | |
 | 09/26 |Kelsey McDonald|ECoG Data Presentation | |
+| 10/03 | | | |
+| 10/10 | | | |
 
 
 # Lab Meeting Presentation Schedule Summer 2019
