@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 08/29 | Pranjal Gupta | Maheswaranathan et al. | [Universality and individuality in neural dynamics across large populations of recurrent networks](https://arxiv.org/abs/1907.08549) |
 | 09/05 | Sam Yin | TBD (Maybe VI related) | NOTE: Time change! |
 | 09/12 | --- | No lab meeting | --- |
-| 09/19 | | | |
+| 09/19 | Anne Draelos | | TBD |
 | 09/26 |Kelsey McDonald|ECoG Data Presentation | |
 | 10/03 | | | |
 | 10/10 | | | |
