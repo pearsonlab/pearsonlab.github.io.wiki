@@ -8,8 +8,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 08/29 | Pranjal Gupta | Maheswaranathan et al. | [Universality and individuality in neural dynamics across large populations of recurrent networks](https://arxiv.org/abs/1907.08549) |
 | 09/05 | Sam Yin | Lee et al. & Zaheer et al. | [Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks](https://arxiv.org/abs/1810.00825) & [Deep Sets](https://arxiv.org/abs/1703.06114) |
 | 09/12 | --- | No lab meeting | --- |
-| 09/19 | | | |
-| 09/26 |Kelsey McDonald|ECoG Data Presentation | |
+| 09/19 | Everyone | NIPS 2019 Papers | |
+| 09/26 |Kelsey McDonald | ECoG Data Presentation | |
 | 10/03 | | | |
 | 10/10 | | | |
 
