@@ -6,7 +6,7 @@
 | Anne Draelos | S. Arnold, P.-A. Manzagol, R. Babanezhad, I. Mitliagkas, N. Le Roux | [Reducing the variance in online optimization by transporting past gradients](https://arxiv.org/abs/1906.03532) |
 | Jack Goffinet | Trevor Campbell, Boyan Beronov | [Sparse Variational Inference: Bayesian Coresets from Scratch](https://arxiv.org/abs/1906.03329)|
 | Chaichontat Sriworarat | C. Schröder, L. Lagnado, B. James, P. Berens |[Approximate Bayesian Inference for a Mechanistic Model of Vesicle Release at a Ribbon Synapse](https://www.biorxiv.org/content/10.1101/669218v2) |
-| | | |
+| Pranjal Gupta | David G. Clark, Jesse A. Livezey, Kristofer E. Bouchard | [Unsupervised Discovery of Temporal Structure in Noisy Data with Dynamical Components Analysis](https://arxiv.org/abs/1905.09944)|
 | | | |
 | | | |
 | | | |
