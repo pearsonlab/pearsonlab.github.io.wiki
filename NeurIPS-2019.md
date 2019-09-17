@@ -8,6 +8,6 @@
 | Chaichontat Sriworarat | C. Schröder, L. Lagnado, B. James, P. Berens |[Approximate Bayesian Inference for a Mechanistic Model of Vesicle Release at a Ribbon Synapse](https://www.biorxiv.org/content/10.1101/669218v2) |
 | Pranjal Gupta | David G. Clark, Jesse A. Livezey, Kristofer E. Bouchard | [Unsupervised Discovery of Temporal Structure in Noisy Data with Dynamical Components Analysis](https://arxiv.org/abs/1905.09944)|
 | Lan Luo | Mariya Toneva, Leila Wehbe | [Interpreting and improving natural-language processing (in machines) with natural language-processing (in the brain)](https://arxiv.org/abs/1905.11833) |
-| Seth MK | Rémy Degenne, Wouter M. Koolen | [Pure Exploration with Multiple Correct Answers](https://arxiv.org/abs/1902.03475) |
+| Seth MK | Amir Dezfouli, Hassan Ashtiani, Omar Ghattas, Richard Nock, Peter Dayan, Cheng Soon Ong | [Disentangled behavioral representations](https://www.biorxiv.org/content/10.1101/658252v1) |
 | | | |
 | | | |
