@@ -9,5 +9,5 @@
 | Pranjal Gupta | David G. Clark, Jesse A. Livezey, Kristofer E. Bouchard | [Unsupervised Discovery of Temporal Structure in Noisy Data with Dynamical Components Analysis](https://arxiv.org/abs/1905.09944)|
 | Lan Luo | Mariya Toneva, Leila Wehbe | [Interpreting and improving natural-language processing (in machines) with natural language-processing (in the brain)](https://arxiv.org/abs/1905.11833) |
 | Seth MK | Amir Dezfouli, Hassan Ashtiani, Omar Ghattas, Richard Nock, Peter Dayan, Cheng Soon Ong | [Disentangled behavioral representations](https://www.biorxiv.org/content/10.1101/658252v1) |
-| | | |
+| Kevin O'Neill | Mitchell Wortsman, Ali Farhadi, Mohammad Rastegari | [Discovering Neural Wirings](https://arxiv.org/abs/1906.00586) |
 | | | |
