@@ -12,6 +12,16 @@ Welcome to the P[&lambda;]ab wiki!
 | 09/26 | Seth Madlon-Kay| Hanh et al. x2 | [Regularization and confounding in linear regression for treatment effect estimation](https://projecteuclid.org/euclid.ba/1484103680) & [Bayesian regression tree models for causal inference: Regularization, confounding, and heterogeneous effects](http://arxiv.org/abs/1706.09523) |
 | 10/03 | Rotation students | | |
 | 10/10 |Kelsey McDonald | ECoG Data Presentation| |
+| 10/17 | | | |
+| 10/24 | Anne Draelos | practice talk | |
+| 10/31 | | | |
+| 11/07 | | | |
+| 11/14 | | | |
+| 11/21 | | | |
+| 11/28 | --- | Thanksgiving holiday, no meeting | --- |
+| 12/05 | | | |
+| 12/12 | | | |
+
 
 
 # Lab Meeting Presentation Schedule Summer 2019
