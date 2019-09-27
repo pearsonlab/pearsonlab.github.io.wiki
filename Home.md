@@ -9,10 +9,10 @@ Welcome to the P[&lambda;]ab wiki!
 | 09/05 | Sam Yin | Lee et al. & Zaheer et al. | [Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks](https://arxiv.org/abs/1810.00825) & [Deep Sets](https://arxiv.org/abs/1703.06114) |
 | 09/12 | --- | No lab meeting | --- |
 | 09/19 | Everyone | NIPS 2019 Papers | [Wiki to add papers](https://github.com/pearsonlab/pearsonlab.github.io/wiki/NeurIPS-2019)|
-| 09/26 | Seth Madlon-Kay| Hanh et al. x2 | [Regularization and confounding in linear regression for treatment effect estimation](https://projecteuclid.org/euclid.ba/1484103680) & [Bayesian regression tree models for causal inference: Regularization, confounding, and heterogeneous effects](http://arxiv.org/abs/1706.09523) |
+| 09/26 | --- | Canceled | --- |
 | 10/03 | Rotation students | | |
 | 10/10 |Kelsey McDonald | ECoG Data Presentation| |
-| 10/17 | | | |
+| 10/17 | Seth Madlon-Kay| Hanh et al. x2 | [Regularization and confounding in linear regression for treatment effect estimation](https://projecteuclid.org/euclid.ba/1484103680) & [Bayesian regression tree models for causal inference: Regularization, confounding, and heterogeneous effects](http://arxiv.org/abs/1706.09523) |
 | 10/24 | Anne Draelos | practice talk | |
 | 10/31 | | | |
 | 11/07 | | | |
