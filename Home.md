@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 10/17 | Seth Madlon-Kay| Hanh et al. x2 | [Regularization and confounding in linear regression for treatment effect estimation](https://projecteuclid.org/euclid.ba/1484103680) & [Bayesian regression tree models for causal inference: Regularization, confounding, and heterogeneous effects](http://arxiv.org/abs/1706.09523) |
 | 10/24 | Anne Draelos | practice talk | |
 | 10/31 | Kevin O'Neill | 2nd Year Practice Talk | |
-| 11/07 | | | |
+| 11/07 | Pranjal Gupta | Omid G. Sani, Bijan Pesaran, Maryam M. Shanechi | [Modeling behaviorally relevant neural dynamics enabled by preferential subspace identification (PSID)](https://www.biorxiv.org/content/10.1101/808154v1) |
 | 11/14 | | | |
 | 11/21 | Chaichontat Sriworarat | Amodio _et al._ | [Exploring single-cell data with deep multitasking neural networks](https://www.nature.com/articles/s41592-019-0576-7) |
 | 11/28 | --- | Thanksgiving holiday, no meeting | --- |
