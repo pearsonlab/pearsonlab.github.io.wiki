@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/21 | Chaichontat Sriworarat | Amodio _et al._ | [Exploring single-cell data with deep multitasking neural networks](https://www.nature.com/articles/s41592-019-0576-7) |
 | 11/28 | --- | Thanksgiving holiday, no meeting | --- |
 | 12/05 | Jack Goffinet | Research Update | |
-| 12/12 | | | |
+| 12/12 | Rotation Students | | |
 
 
 
