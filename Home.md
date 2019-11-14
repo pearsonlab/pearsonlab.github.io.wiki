@@ -18,7 +18,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/07 | ---- | CCN Social Hour | --- |
 | 11/14 | Sam Yin | Variational Inference & Sequential Monte Carlo | [Filtering Variational Objectives](https://papers.nips.cc/paper/7235-filtering-variational-objectives) & [Auto-Encoding Sequential Monte Carlo](https://arxiv.org/abs/1705.10306) & [Variational Sequential Monte Carlo](http://proceedings.mlr.press/v84/naesseth18a) |
 | 11/14 | Jack Goffinet | Jankowiak, Pleiss, Gardner | [Sparse Gaussian Process Regression Beyond Variational Inference](https://arxiv.org/pdf/1910.07123.pdf) |
-| 11/21 | Chaichontat Sriworarat | Amodio _et al._ | [Exploring single-cell data with deep multitasking neural networks](https://www.nature.com/articles/s41592-019-0576-7) |
+| 11/21 | Chaichontat Sriworarat | Stuart _et al._ | [Comprehensive Integration of Single-Cell Data ](https://www.cell.com/cell/fulltext/S0092-8674(19)30559-8) |
 | 11/28 | --- | Thanksgiving holiday, no meeting | --- |
 | 12/05 | Pranjal Gupta | 2nd year practice talk | |
 | 12/12 | Rotation Students | | |
