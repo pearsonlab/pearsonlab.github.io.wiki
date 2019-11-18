@@ -35,8 +35,11 @@ There are several ways to generate an rsa key pair, or you can use an existing o
 
 #### On Server, save public key and change user authorization
 
-1. Copy your public key and rename it to `authorized_keys` under hidden folder `.ssh`. 
+1. Copy your public key and rename it to `authorized_keys` under hidden folder `.ssh`.
     ```
+    mkdir .ssh
+    # skip this step if you already have it in your home directory
+
     chmod 700 .ssh
     # change the permission of folder .ssh
 
