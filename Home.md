@@ -21,7 +21,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/21 | Chaichontat Sriworarat | Stuart _et al._ | [Comprehensive Integration of Single-Cell Data ](https://www.cell.com/cell/fulltext/S0092-8674(19)30559-8) |
 | 11/28 | --- | Thanksgiving holiday, no meeting | --- |
 | 12/05 | Pranjal Gupta | 2nd year practice talk | |
-| 12/12 | Rotation Students | | |
+| 12/12 | Lan Luo | | |
 
 
 
