@@ -1,5 +1,19 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# Lab Meeting Presentation Schedule Spring 2020
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+|01/10| | | |
+|01/17| | | |
+|01/24| | | |
+|01/31| | | |
+|02/07| | | |
+|02/14| | | |
+|02/21| | | |
+|02/28| | | |
+
+
 # Lab Meeting Presentation Schedule Fall 2019
 
 | Date | Presenter | Authors | Paper & Blurb |
@@ -21,9 +35,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/21 | Chaichontat Sriworarat | Stuart _et al._ | [Comprehensive Integration of Single-Cell Data ](https://www.cell.com/cell/fulltext/S0092-8674(19)30559-8) |
 | 11/28 | --- | Thanksgiving holiday, no meeting | --- |
 | 12/05 | Pranjal Gupta | 2nd year practice talk | |
-| 12/12 | Lan Luo | | Rotation Projects. Lan: Seeking preference of prefrontal cortex neurons in strategic games |
-
-
+| 12/12 | Lan Luo | | Rotation Projects. Lan: Seeking preference of prefrontal cortex neurons in strategic games 
 
 # Lab Meeting Presentation Schedule Summer 2019
 
