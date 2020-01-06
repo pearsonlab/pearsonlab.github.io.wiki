@@ -4,7 +4,8 @@ Welcome to the P[&lambda;]ab wiki!
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-|01/10| Kelsey McDonald | | |
+|01/10| Kelsey McDonald | Greg Cogan et al., 2014|Sensory–motor transformations for speech occur
+bilaterally |
 |01/17| | | |
 |01/24| | | |
 |01/31| | | |
