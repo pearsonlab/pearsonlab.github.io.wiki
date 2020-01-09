@@ -5,7 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |01/10| Kelsey McDonald | Smith et al., 2019| [Widespread temporal coding of cognitive control in the human prefrontal cortex](https://www-nature-com.proxy.lib.duke.edu/articles/s41593-019-0494-0.pdf) |
-|01/17| | | |
+|01/17| Seth Madlon-Kay | | |
 |01/24| Rotating students | | |
 |01/31| | | |
 |02/07| | | |
