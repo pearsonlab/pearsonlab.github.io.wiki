@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/17| Seth Madlon-Kay | | |
 |01/24| Rotating students | | |
 |01/31| | | |
-|02/07| | | |
+|02/07| Anne Draelos | | Papers on voltage imaging |
 |02/14| | | |
 |02/21| | | |
 |02/28| | | |
