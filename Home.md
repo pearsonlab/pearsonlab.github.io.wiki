@@ -9,9 +9,9 @@ Welcome to the P[&lambda;]ab wiki!
 |01/24| Rotating students | | |
 |01/31| | | |
 |02/07| Anne Draelos | | Papers on voltage imaging |
-|02/14| | | |
+|02/14| Na Young Jun| | Student Seminar Practice Talk |  
 |02/21| | | |
-|02/28| | | |
+|02/28| Na Young Jun |  Latimer et al. | [Inferring synaptic inputs from spikes with a conductance-based neural encoding model](https://elifesciences.org/articles/47012?utm_source=content_alert&utm_medium=email&utm_content=fulltext&utm_campaign=23-December-19-elife-alert) |
 |03/06| | | |
 |03/13| | | |
 |03/20| | | |
