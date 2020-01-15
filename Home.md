@@ -7,7 +7,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/10| Kelsey McDonald | Smith et al., 2019| [Widespread temporal coding of cognitive control in the human prefrontal cortex](https://www-nature-com.proxy.lib.duke.edu/articles/s41593-019-0494-0.pdf) |
 |01/17| Seth Madlon-Kay | | |
 |01/24| Rotating students | | |
-|01/31| | | |
+|01/31| Jack Goffinet | | |
 |02/07| Anne Draelos | | Papers on voltage imaging |
 |02/14| Na Young Jun| | Student Seminar Practice Talk |  
 |02/21| Sam Yin | | Update on project; papers on variational inference |
