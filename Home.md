@@ -5,7 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |01/10| Kelsey McDonald | Smith et al., 2019| [Widespread temporal coding of cognitive control in the human prefrontal cortex](https://www-nature-com.proxy.lib.duke.edu/articles/s41593-019-0494-0.pdf) |
-|01/17| Seth Madlon-Kay | | |
+|01/17| Seth Madlon-Kay | Xiao-Li Meng, 2018 | [Statistical paradises and paradoxes in big data (I): Law of large populations, big data paradox, and the 2016 US presidential election](https://projecteuclid.org/euclid.aoas/1532743473)|
 |01/24| Rotating students | | |
 |01/31| Jack Goffinet | | |
 |02/07| Anne Draelos | | Papers on voltage imaging |
