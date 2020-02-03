@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/17| Seth Madlon-Kay | Xiao-Li Meng, 2018 | [Statistical paradises and paradoxes in big data (I): Law of large populations, big data paradox, and the 2016 US presidential election](https://projecteuclid.org/euclid.aoas/1532743473)|
 |01/24| Rotating students | | Presentations about previous research |
 |01/31| Jack Goffinet | Sani, Pesaran, Shanechi (2019)| [Modeling behaviorally relevant neural dynamics enabled by preferential subspace identification](https://www.biorxiv.org/content/biorxiv/early/2019/10/17/808154.full.pdf) |
-|02/07| Anne Draelos | | Papers on voltage imaging |
+|02/07| Anne Draelos | Papers on voltage imaging | [VolPy: automated and scalable analysis pipelines for voltage imaging datasets](https://www.biorxiv.org/content/10.1101/2020.01.02.892323v1) and [Bright and photostable chemigenetic indicators for extended in vivo voltage imaging](https://science.sciencemag.org/content/365/6454/699) |
 |02/14| Na Young Jun| | Student Seminar Practice Talk |  
 |02/21| Sam Yin | | Update on project; papers on variational inference |
 |02/28|  |  | |
