@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 |03/06| Na Young Jun | Latimer et al.| [Inferring synaptic inputs from spikes with a conductance-based neural encoding model](https://elifesciences.org/articles/47012?utm_source=content_alert&utm_medium=email&utm_content=fulltext&utm_campaign=23-December-19-elife-alert)  |
 |03/13| | | |
 |03/20| | | |
-|03/27| | | |
+|03/27|  Nicole Moiseyev | Minden, Pehlevan, and Chklovskii, 2018 | [Biologically Plausible Online Principal Component Analysis Without Recurrent Neural Dynamics](https://arxiv.org/pdf/1810.06966.pdf) |
 
 
 # Lab Meeting Presentation Schedule Fall 2019
