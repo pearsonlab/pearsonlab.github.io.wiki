@@ -9,9 +9,9 @@ Welcome to the P[&lambda;]ab wiki!
 |01/24| Rotating students | | Presentations about previous research |
 |01/31| Jack Goffinet | Sani, Pesaran, Shanechi (2019)| [Modeling behaviorally relevant neural dynamics enabled by preferential subspace identification](https://www.biorxiv.org/content/biorxiv/early/2019/10/17/808154.full.pdf) |
 |02/07| Anne Draelos | Papers on voltage imaging | [VolPy: automated and scalable analysis pipelines for voltage imaging datasets](https://www.biorxiv.org/content/10.1101/2020.01.02.892323v1) and [Bright and photostable chemigenetic indicators for extended in vivo voltage imaging](https://science.sciencemag.org/content/365/6454/699) |
-|02/14| Na Young Jun| | Student Seminar Practice Talk |  
-|02/21| Sam Yin | | Update on project; papers on variational inference |
-|02/28|  |  | |
+|02/14| Na Young Jun| | Student Seminar Practice Talk |
+|02/21|  |  |  |
+|02/28| Sam Yin | | Update on project; papers on variational inference |
 |03/06| Na Young Jun | Latimer et al.| [Inferring synaptic inputs from spikes with a conductance-based neural encoding model](https://elifesciences.org/articles/47012?utm_source=content_alert&utm_medium=email&utm_content=fulltext&utm_campaign=23-December-19-elife-alert)  |
 |03/13| | | |
 |03/20| | | |
