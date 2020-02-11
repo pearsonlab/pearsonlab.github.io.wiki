@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/31| Jack Goffinet | Sani, Pesaran, Shanechi (2019)| [Modeling behaviorally relevant neural dynamics enabled by preferential subspace identification](https://www.biorxiv.org/content/biorxiv/early/2019/10/17/808154.full.pdf) |
 |02/07| Anne Draelos | Papers on voltage imaging | [VolPy: automated and scalable analysis pipelines for voltage imaging datasets](https://www.biorxiv.org/content/10.1101/2020.01.02.892323v1) and [Bright and photostable chemigenetic indicators for extended in vivo voltage imaging](https://science.sciencemag.org/content/365/6454/699) |
 |02/14| Na Young Jun| | Student Seminar Practice Talk |
-|02/21|  |  |  |
+|02/21| Kevin O'Neill |  |  |
 |02/28| Sam Yin | | Update on project; papers on variational inference |
 |03/06| Na Young Jun | Latimer et al.| [Inferring synaptic inputs from spikes with a conductance-based neural encoding model](https://elifesciences.org/articles/47012?utm_source=content_alert&utm_medium=email&utm_content=fulltext&utm_campaign=23-December-19-elife-alert)  |
 |03/13| | | |
@@ -29,7 +29,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 09/19 | Everyone | NIPS 2019 Papers | [Wiki to add papers](https://github.com/pearsonlab/pearsonlab.github.io/wiki/NeurIPS-2019)|
 | 09/26 | --- | Canceled | --- |
 | 10/03 | Rotation students | | |
-| 10/10 |Kelsey McDonald | ECoG Data Presentation| |
+| 10/10 | Kelsey McDonald | ECoG Data Presentation| |
 | 10/17 | Seth Madlon-Kay| Hanh et al. x2 | [Regularization and confounding in linear regression for treatment effect estimation](https://projecteuclid.org/euclid.ba/1484103680) & [Bayesian regression tree models for causal inference: Regularization, confounding, and heterogeneous effects](http://arxiv.org/abs/1706.09523) |
 | 10/24 | Anne Draelos | practice talk | |
 | 10/31 | Kevin O'Neill | 2nd Year Practice Talk | |
