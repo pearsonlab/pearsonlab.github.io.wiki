@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |02/07| Anne Draelos | Papers on voltage imaging | [VolPy: automated and scalable analysis pipelines for voltage imaging datasets](https://www.biorxiv.org/content/10.1101/2020.01.02.892323v1) and [Bright and photostable chemigenetic indicators for extended in vivo voltage imaging](https://science.sciencemag.org/content/365/6454/699) |
 |02/14| Na Young Jun| | Student Seminar Practice Talk |
 |02/21| Kevin O'Neill | Lennart Wittkuhn and Nicolas W. Schucklklja | [Faster than thought: Detecting sub-second activation sequences with sequential fMRI pattern analysis](https://www.biorxiv.org/content/10.1101/2020.02.15.950667v1.full.pdf) |
-|02/28| Sam Yin | | Update on project; papers on variational inference |
+|02/28| Sam Yin | Wolinski et al.; Wenzel et al. | [Interpreting a Penalty as the Influence of a Bayesian Prior](https://arxiv.org/abs/2002.00178); [How Good is the Bayes Posterior in Deep Neural Networks Really?](https://arxiv.org/abs/2002.02919) |
 |03/06| Na Young Jun | Latimer et al.| [Inferring synaptic inputs from spikes with a conductance-based neural encoding model](https://elifesciences.org/articles/47012?utm_source=content_alert&utm_medium=email&utm_content=fulltext&utm_campaign=23-December-19-elife-alert)  |
 |03/13| | | |
 |03/20| | | |
