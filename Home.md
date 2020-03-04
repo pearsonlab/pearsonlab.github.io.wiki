@@ -16,6 +16,11 @@ Welcome to the P[&lambda;]ab wiki!
 |03/13| Sam Yin | Wolinski et al.; Wenzel et al. | [Interpreting a Penalty as the Influence of a Bayesian Prior](https://arxiv.org/abs/2002.00178); [How Good is the Bayes Posterior in Deep Neural Networks Really?](https://arxiv.org/abs/2002.02919) |
 |03/20| | | |
 |03/27|  Nicole Moiseyev | Minden, Pehlevan, and Chklovskii, 2018 | [Biologically Plausible Online Principal Component Analysis Without Recurrent Neural Dynamics](https://arxiv.org/pdf/1810.06966.pdf) |
+|04/03| | | |
+|04/10| | | |
+|04/17| | | |
+|04/24| | | |
+|05/01| | | |
 
 
 # Lab Meeting Presentation Schedule Fall 2019
