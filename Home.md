@@ -13,7 +13,7 @@ Welcome to the P[&lambda;]ab wiki!
 |02/21| Kevin O'Neill | Lennart Wittkuhn and Nicolas W. Schucklklja | [Faster than thought: Detecting sub-second activation sequences with sequential fMRI pattern analysis](https://www.biorxiv.org/content/10.1101/2020.02.15.950667v1.full.pdf) |
 |02/28|  cancelled | | |
 |03/06| Na Young Jun | Latimer et al.| [Inferring synaptic inputs from spikes with a conductance-based neural encoding model](https://elifesciences.org/articles/47012?utm_source=content_alert&utm_medium=email&utm_content=fulltext&utm_campaign=23-December-19-elife-alert)  |
-|03/13| Sam Yin | Wolinski et al.; Wenzel et al. | [Interpreting a Penalty as the Influence of a Bayesian Prior](https://arxiv.org/abs/2002.00178); [How Good is the Bayes Posterior in Deep Neural Networks Really?](https://arxiv.org/abs/2002.02919) |
+|03/13| Sam Yin | Wolinski et al.; Wenzel et al. | [Interpreting a Penalty as the Influence of a Bayesian Prior](https://arxiv.org/abs/2002.00178); [How Good is the Bayes Posterior in Deep Neural Networks Really?](https://arxiv.org/abs/2002.02405) |
 |03/20| Seth Madlon-Kay | | |
 |03/27| | | |
 |04/03|  Nicole Moiseyev | Minden, Pehlevan, and Chklovskii, 2018 | [Biologically Plausible Online Principal Component Analysis Without Recurrent Neural Dynamics](https://arxiv.org/pdf/1810.06966.pdf) |
