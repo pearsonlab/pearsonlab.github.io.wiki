@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 |03/06| Na Young Jun | Latimer et al.| [Inferring synaptic inputs from spikes with a conductance-based neural encoding model](https://elifesciences.org/articles/47012?utm_source=content_alert&utm_medium=email&utm_content=fulltext&utm_campaign=23-December-19-elife-alert)  |
 |03/13| Sam Yin | Wolinski et al.; Wenzel et al. | [Interpreting a Penalty as the Influence of a Bayesian Prior](https://arxiv.org/abs/2002.00178); [How Good is the Bayes Posterior in Deep Neural Networks Really?](https://arxiv.org/abs/2002.02405) |
 |03/20| --- | Canceled; virtual check-in | --- |
-|03/27| Seth Madlon-Kay | | |
+|03/26| Seth Madlon-Kay | | |
 |04/03|  Nicole Moiseyev | Minden, Pehlevan, and Chklovskii, 2018 | [Biologically Plausible Online Principal Component Analysis Without Recurrent Neural Dynamics](https://arxiv.org/pdf/1810.06966.pdf) |
 |04/10| | | |
 |04/17| | | |
