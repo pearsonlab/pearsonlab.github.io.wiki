@@ -23,6 +23,9 @@ Welcome to the P[&lambda;]ab wiki!
 |05/01| | | |
 
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
 |05/08| | | |
 |05/15| | | |
 |05/22| | | |
