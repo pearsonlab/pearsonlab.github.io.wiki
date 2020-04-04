@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 |04/10| Kelsey McDonald |Arjun Ramakrishnan , Benjamin Y. Hayden and Michael L. Platt | [Local field potentials in dorsal anterior cingulate sulcus reflect rewards but not travel time costs during foraging](https://journals.sagepub.com/doi/full/10.1177/2398212818817932)|
 |04/17| Anne Draelos | | |
 |04/24| | | |
-|05/01| | | |
+|05/01| Daniela de Albuquerque| | |
 
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
 
