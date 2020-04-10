@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 |04/03|  Nicole Moiseyev | Minden, Pehlevan, and Chklovskii, 2018 | [Biologically Plausible Online Principal Component Analysis Without Recurrent Neural Dynamics](https://arxiv.org/pdf/1810.06966.pdf) |
 |04/10| Kelsey McDonald |Arjun Ramakrishnan , Benjamin Y. Hayden and Michael L. Platt | [Local field potentials in dorsal anterior cingulate sulcus reflect rewards but not travel time costs during foraging](https://journals.sagepub.com/doi/full/10.1177/2398212818817932)|
 |04/17| Anne Draelos | | |
-|04/24| | | |
+|04/24| Jack Goffinet | TBD | |
 |05/01| Daniela de Albuquerque| | |
 
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
