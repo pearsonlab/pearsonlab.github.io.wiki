@@ -26,7 +26,7 @@ Welcome to the P[&lambda;]ab wiki!
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-|05/08| | | |
+|05/08| Sam Yin | | |
 |05/15| | | |
 |05/22| | | |
 |05/29| | | |
