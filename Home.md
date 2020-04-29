@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 |04/10| --- | Virtual Check-in | --- |
 |04/17| Kelsey McDonald | [Attention is All you Need](https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf)|
 |04/24| Jack Goffinet | [Markovian score climbing: VI with KL(p,q)](https://arxiv.org/abs/2003.10374) | Naesseth, Lindsten, Blei |
-|05/01| Daniela de Albuquerque| | |
+|05/01| Daniela de Albuquerque| [Variational Autoencoders with Normalizing Flow Decoders](https://arxiv.org/abs/2004.05617)|Morrow, Chiu |
 
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
 
