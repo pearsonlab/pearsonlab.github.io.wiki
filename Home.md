@@ -27,7 +27,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |05/08| Sam Yin | | |
-|05/15| | | |
+|05/15| Kevin O'Neill | Gerstenberg et al., 2020 | [A counterfactual simulation model of causal judgment](https://psyarxiv.com/7zj94/) |
 |05/22| | | |
 |05/29| | | |
 
