@@ -1,5 +1,20 @@
 Welcome to the P[&lambda;]ab wiki!
 
+
+# Lab Meeting Presentation Schedule Summer Quarantine 2020
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+|05/08| Sam Yin | Zhou, Gao, Paninski | [Disentangled sticky hierarchical Dirichlet process hidden Markov model](https://arxiv.org/abs/2004.03019) |
+|05/15| Kevin O'Neill | Gerstenberg et al., 2020 | [A counterfactual simulation model of causal judgment](https://psyarxiv.com/7zj94/) |
+|05/22| Anne Draelos | | Research update |
+|05/29| | | |
+|06/05| | | |
+|06/12| | | |
+|06/19| | | |
+|06/26| | | |
+
+
 # Lab Meeting Presentation Schedule Spring 2020
 
 | Date | Presenter | Authors | Paper & Blurb |
@@ -21,19 +36,6 @@ Welcome to the P[&lambda;]ab wiki!
 |04/17| Kelsey McDonald | [Attention is All you Need](https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf)|
 |04/24| Jack Goffinet | [Markovian score climbing: VI with KL(p,q)](https://arxiv.org/abs/2003.10374) | Naesseth, Lindsten, Blei |
 |05/01| Daniela de Albuquerque| [Variational Autoencoders with Normalizing Flow Decoders](https://arxiv.org/abs/2004.05617)|Morrow, Chiu |
-
-# Lab Meeting Presentation Schedule Summer Quarantine 2020
-
-| Date | Presenter | Authors | Paper & Blurb |
-| ---- | --------- | ----- | ----- |
-|05/08| Sam Yin | Zhou, Gao, Paninski | [Disentangled sticky hierarchical Dirichlet process hidden Markov model](https://arxiv.org/abs/2004.03019) |
-|05/15| Kevin O'Neill | Gerstenberg et al., 2020 | [A counterfactual simulation model of causal judgment](https://psyarxiv.com/7zj94/) |
-|05/22| Anne Draelos | | |
-|05/29| | | |
-|06/05| | | |
-|06/12| | | |
-|06/19| | | |
-|06/26| | | |
 
 
 # Lab Meeting Presentation Schedule Fall 2019
