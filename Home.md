@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/22| Anne Draelos | | Research update |
 |05/29| --- | Lab check-in, 2 min updates | --- |
 |06/05| | | |
-|06/12| | | |
+|06/12| Pranjal Gupta | TBD | TBD |
 |06/19| | | |
 |06/26| | | |
 |07/03| | (Is this a holiday?) | |
