@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/08| Sam Yin | Zhou, Gao, Paninski | [Disentangled sticky hierarchical Dirichlet process hidden Markov model](https://arxiv.org/abs/2004.03019) |
 |05/15| Kevin O'Neill | Gerstenberg et al., 2020 | [A counterfactual simulation model of causal judgment](https://psyarxiv.com/7zj94/) |
 |05/22| Anne Draelos | | Research update |
-|05/29| | | |
+|05/29| --- | Lab check-in, 2 min updates | --- |
 |06/05| | | |
 |06/12| | | |
 |06/19| | | |
