@@ -13,7 +13,10 @@ Welcome to the P[&lambda;]ab wiki!
 |06/12| | | |
 |06/19| | | |
 |06/26| | | |
-
+|07/03| | (Is this a holiday?) | |
+|07/10| | | |
+|07/17| | | |
+|07/24| | | |
 
 # Lab Meeting Presentation Schedule Spring 2020
 
