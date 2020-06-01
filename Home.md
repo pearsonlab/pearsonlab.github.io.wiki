@@ -9,7 +9,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/15| Kevin O'Neill | Gerstenberg et al., 2020 | [A counterfactual simulation model of causal judgment](https://psyarxiv.com/7zj94/) |
 |05/22| Anne Draelos | | Research update |
 |05/29| --- | Lab check-in, 2 min updates | --- |
-|06/05| | | |
+|06/05| Seth Madlon-Kay | Coming soon | Coming soon |
 |06/12| | | |
 |06/19| Pranjal Gupta| TBD | TBD |
 |06/26| | | |
