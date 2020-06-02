@@ -14,7 +14,7 @@ Welcome to the P[&lambda;]ab wiki!
 |06/19| Pranjal Gupta| TBD | TBD |
 |06/26| | | |
 |07/03| | (Is this a holiday?) | |
-|07/10| | | |
+|07/10| Kelsey McDonald| TBD | TBD|
 |07/17| | | |
 |07/24| | | |
 
