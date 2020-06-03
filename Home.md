@@ -12,7 +12,7 @@ Welcome to the P[&lambda;]ab wiki!
 |06/05| Seth Madlon-Kay | Coming soon | Coming soon |
 |06/12| | | |
 |06/19| Pranjal Gupta| TBD | TBD |
-|06/26| | | |
+|06/26| Daniela De Albuquerque| TBD | TBD |
 |07/03| | (Is this a holiday?) | |
 |07/10| Kelsey McDonald| TBD | TBD|
 |07/17| | | |
