@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/22| Anne Draelos | | Research update |
 |05/29| --- | Lab check-in, 2 min updates | --- |
 |06/05| Seth Madlon-Kay | Coming soon | Coming soon |
-|06/12| | | |
+|06/12| Daniel Sprague| TBD | TBD |
 |06/19| Pranjal Gupta| TBD | TBD |
 |06/26| Daniela De Albuquerque| TBD | TBD |
 |07/03| | (Is this a holiday?) | |
