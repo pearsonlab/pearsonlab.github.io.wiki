@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/29| --- | Lab check-in, 2 min updates | --- |
 |06/05| Seth Madlon-Kay | Coming soon | Coming soon |
 |06/12| Daniel Sprague | TBD | TBD |
-|06/19| Pranjal Gupta | Jong-Hoon Ahn | [Fast Adaptive Robust Subspace Tracking for Online Background Subtraction (https://projet.liris.cnrs.fr/imagine/pub/proceedings/ICPR-2014/data/5209c555.pdf) |
+|06/19| Pranjal Gupta | Jong-Hoon Ahn | [Fast Adaptive Robust Subspace Tracking for Online Background Subtraction] (https://projet.liris.cnrs.fr/imagine/pub/proceedings/ICPR-2014/data/5209c555.pdf) |
 |06/26| Daniela De Albuquerque| TBD | TBD |
 |07/03| | (Is this a holiday?) | |
 |07/10| Kelsey McDonald| TBD | TBD|
