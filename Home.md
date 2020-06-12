@@ -16,7 +16,7 @@ Welcome to the P[&lambda;]ab wiki!
 |07/03| | Fourth of July holiday | |
 |07/10| Kelsey McDonald| TBD | TBD|
 |07/17| Everyone | ICML | Discussion |
-|07/24| John Pearson | Improving Lab Equity | |
+|07/24| John Pearson |  | Improving Lab Equity |
 
 # Lab Meeting Presentation Schedule Spring 2020
 
