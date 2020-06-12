@@ -15,8 +15,8 @@ Welcome to the P[&lambda;]ab wiki!
 |06/26| Daniela De Albuquerque| Hidenori Tanaka | [Pruning neural networks without any data by iteratively conserving synaptic flow](https://arxiv.org/abs/2006.05467) |
 |07/03| | Fourth of July holiday | |
 |07/10| Kelsey McDonald| TBD | TBD|
-|07/17| | | |
-|07/24| | | |
+|07/17| Everyone | ICML | Discussion |
+|07/24| John Pearson | Improving Lab Equity | |
 
 # Lab Meeting Presentation Schedule Spring 2020
 
