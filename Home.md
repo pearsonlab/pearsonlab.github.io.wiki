@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/29| --- | Lab check-in, 2 min updates | --- |
 |06/05| Seth Madlon-Kay | Coming soon | Coming soon |
 |06/12| Daniel Sprague | Vincent Adam | [Non-linear Regression Models For Behavioral and Neural Data Analysis](https://arxiv.org/pdf/2002.00920.pdf) |
-|06/19| Pranjal Gupta | Jong-Hoon Ahn | [Fast Adaptive Robust Subspace Tracking for Online Background Subtraction](https://ieeexplore.ieee.org/document/6977154) and [pdf](https://projet.liris.cnrs.fr/imagine/pub/proceedings/ICPR-2014/data/5209c555.pdf) |
+|06/19| Pranjal Gupta | Sobral et al., 2014| [Incremental and Multi-feature Tensor Subspace Learning Applied for Background Modeling and Subtraction](https://hal.archives-ouvertes.fr/hal-01227954/file/ICIAR%202014.pdf) |
 |06/26| Daniela De Albuquerque| Hidenori Tanaka | [Pruning neural networks without any data by iteratively conserving synaptic flow](https://arxiv.org/abs/2006.05467) |
 |07/03| | Fourth of July holiday | |
 |07/10| Kelsey McDonald| TBD | TBD|
