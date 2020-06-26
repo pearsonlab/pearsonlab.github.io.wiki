@@ -17,6 +17,11 @@ Welcome to the P[&lambda;]ab wiki!
 |07/10| Pranjal Gupta | Williams et al, 2018 | [Unsupervised Discovery of Demixed, Low-Dimensional Neural Dynamics across Multiple Timescales through Tensor Component Analysis](https://www.sciencedirect.com/science/article/pii/S0896627318303878) |
 |07/17| Everyone | ICML | Discussion |
 |07/24| John Pearson |  | Improving Lab Equity |
+|07/31| | | |
+|08/07| | | |
+|08/14| | | |
+
+
 
 # Lab Meeting Presentation Schedule Spring 2020
 
