@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 |06/26| Daniela De Albuquerque| Hidenori Tanaka | [Pruning neural networks without any data by iteratively conserving synaptic flow](https://arxiv.org/abs/2006.05467) |
 |07/03| | Fourth of July holiday | |
 |07/10| Pranjal Gupta | Williams et al, 2018 | [Unsupervised Discovery of Demixed, Low-Dimensional Neural Dynamics across Multiple Timescales through Tensor Component Analysis](https://www.sciencedirect.com/science/article/pii/S0896627318303878) |
-|07/17| Everyone | ICML | Discussion |
+|07/17| Everyone is busy | -- canceled -- | NMA, ICML, ... |
 |07/24| John Pearson |  | Improving Lab Equity |
 |07/31| Anne Draelos | Bolus et. al. | [State-space optimal feedback control of optogenetically driven neural activity](https://www.biorxiv.org/content/10.1101/2020.06.25.171785v1)|
 |08/07| | | |
