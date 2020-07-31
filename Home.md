@@ -18,7 +18,7 @@ Welcome to the P[&lambda;]ab wiki!
 |07/17| Everyone is busy | -- canceled -- | NMA, ICML, ... |
 |07/24| John Pearson |  | Improving Lab Equity |
 |07/31| Anne Draelos | Bolus et. al. | [State-space optimal feedback control of optogenetically driven neural activity](https://www.biorxiv.org/content/10.1101/2020.06.25.171785v1)|
-|08/07| | | |
+|08/07| Kelsey McDonald| TBD| |
 |08/14| | | |
 
 
