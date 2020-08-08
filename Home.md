@@ -1,6 +1,19 @@
 Welcome to the P[&lambda;]ab wiki!
 
 
+# (Virtual) Lab Meeting Presentation Schedule Fall 2020
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+|08/21|  | | |
+|08/28|  | | |
+|00/04|  | | |
+|09/11|  | | |
+|09/18|  | | |
+|09/25|  | | |
+|10/2|  | | |
+|10/9|  | | |
+
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
 
 | Date | Presenter | Authors | Paper & Blurb |
