@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 |07/24| John Pearson |  | Improving Lab Equity |
 |07/31| Anne Draelos | Bolus et. al. | [State-space optimal feedback control of optogenetically driven neural activity](https://www.biorxiv.org/content/10.1101/2020.06.25.171785v1)|
 |08/07| John Pearson | van den Oord et al. | [Neural Discrete Representation Learning](http://papers.nips.cc/paper/7210-neural-discrete-representation-learning) |
-|08/14| | | |
+|08/14| Kelsey McDonald| |[Social-Structure Learning](http://gershmanlab.webfactional.com/pubs/GershmanCikara20.pdf) |
 
 
 
