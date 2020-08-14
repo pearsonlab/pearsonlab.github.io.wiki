@@ -5,7 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-|08/21|  | | |
+|08/21| Seth | | |
 |08/28|  | | |
 |00/04|  | | |
 |09/11|  | | |
