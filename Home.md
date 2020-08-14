@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/21| Seth | | |
 |08/28|  | | |
 |09/04| Pranjal | | |
-|09/11|  | | |
+|09/11| Daniela | TBD | |
 |09/18|  | | |
 |09/25|  | | |
 |10/2|  | | |
