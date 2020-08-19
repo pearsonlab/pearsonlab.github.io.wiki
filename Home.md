@@ -13,6 +13,8 @@ Welcome to the P[&lambda;]ab wiki!
 |09/25|  | | |
 |10/2|  | | |
 |10/9|  | | |
+|10/16|  | | |
+|10/23| Scott Linderman talk in B&B | | |
 
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
 
