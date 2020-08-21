@@ -5,8 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-|08/21| Seth | Graving & Couzin| [VAE-SNE: a deep generative model for simultaneous
-dimensionality reduction and clustering](https://www.biorxiv.org/content/10.1101/2020.07.17.207993v1)|
+|08/21| Seth | Graving & Couzin| [VAE-SNE: a deep generative model for simultaneous dimensionality reduction and clustering](https://www.biorxiv.org/content/10.1101/2020.07.17.207993v1) |
 |08/28|  | | |
 |09/04| Pranjal | | |
 |09/11| Daniela | TBD | |
