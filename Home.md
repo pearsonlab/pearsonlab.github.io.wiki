@@ -6,7 +6,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |08/21| Seth | Graving & Couzin| [VAE-SNE: a deep generative model for simultaneous dimensionality reduction and clustering](https://www.biorxiv.org/content/10.1101/2020.07.17.207993v1) |
-|08/28| Trevor |Trautmann |[Accurate Estimation of Neural Population Dynamics without Spike Sorting] (https://doi.org/10.1016/j.neuron.2019.05.003) |
+|08/28| Trevor |Trautmann |[Accurate Estimation of Neural Population Dynamics without Spike Sorting](https://doi.org/10.1016/j.neuron.2019.05.003) |
 |09/04| Pranjal | | |
 |09/11| Daniela | TBD | |
 |09/18|  | | |
