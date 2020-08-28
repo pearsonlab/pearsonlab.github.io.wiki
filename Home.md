@@ -8,8 +8,8 @@ Welcome to the P[&lambda;]ab wiki!
 |08/21| Seth | Graving & Couzin| [VAE-SNE: a deep generative model for simultaneous dimensionality reduction and clustering](https://www.biorxiv.org/content/10.1101/2020.07.17.207993v1) |
 |08/28| Trevor |Trautmann |[Accurate Estimation of Neural Population Dynamics without Spike Sorting](https://doi.org/10.1016/j.neuron.2019.05.003) |
 |09/04| Pranjal | Stringer et al. (2019)| [Spontaneous behaviors drive multidimensional, brainwide activity](https://science.sciencemag.org/content/364/6437/eaav7893.full)|
-|09/11| Daniela | TBD | |
-|09/18|  | | |
+|09/11| Vision Fest | John talks at 3pm | [How vision solves the sensor alignment problem](https://dibs.duke.edu/duke-visionfest-2020-virtual-event-sept-11) |
+|09/18| Daniela | | |
 |09/25|  | | |
 |10/2|  | | |
 |10/9|  | | |
