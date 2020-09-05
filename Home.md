@@ -11,8 +11,8 @@ Welcome to the P[&lambda;]ab wiki!
 |09/11| Vision Fest | John talks at 3pm | [How vision solves the sensor alignment problem](https://dibs.duke.edu/duke-visionfest-2020-virtual-event-sept-11) |
 |09/18| Daniela | | |
 |09/25|  | | |
-|10/2|  | | |
-|10/9|  | | |
+|10/02|  | | |
+|10/09|  | | |
 |10/16|  | | |
 |10/23| Scott Linderman talk in B&B | | |
 
