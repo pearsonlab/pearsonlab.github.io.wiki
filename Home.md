@@ -9,7 +9,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/28| Trevor |Trautmann |[Accurate Estimation of Neural Population Dynamics without Spike Sorting](https://doi.org/10.1016/j.neuron.2019.05.003) |
 |09/04| Pranjal | Haesemeyer, Schier, Engert (2019)| [Convergent Temperature Representations in Artificial and Biological Neural Networks](https://doi.org/10.1016/j.neuron.2019.07.003)|
 |09/11| Vision Fest | John talks at 3pm | [How vision solves the sensor alignment problem](https://dibs.duke.edu/duke-visionfest-2020-virtual-event-sept-11) |
-|09/18| Daniela | | |
+|09/18| Daniela | Huang, Makhzani, Cao, Grosse (2020) | [Evaluating Lossy Compression Rates for Deep Generative Models] (https://arxiv.org/abs/2008.06653)  |
 |09/25|  | | |
 |10/02|  | | |
 |10/09|  | | |
