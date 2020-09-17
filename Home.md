@@ -15,6 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 |10/09|  | | |
 |10/16| Dominic (very tentatively) | 1. Lee, et al. (2017) <br />2. Lee, et al. (2020) | 1. [YASS: Yet Another Spike Sorter](http://papers.nips.cc/paper/6989-yass-yet-another-spike-sorter) <br />2. [YASS: Yet Another Spike Sorter applied to large-scale multi-electrode array recordings in primate retina](https://www.biorxiv.org/content/10.1101/2020.03.18.997924v1.abstract)|
 |10/23| Scott Linderman talk in B&B | | |
+|10/30| Kelsey | TBD| |
 
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
 
