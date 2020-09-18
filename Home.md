@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |09/11| Vision Fest | John talks at 3pm | [How vision solves the sensor alignment problem](https://dibs.duke.edu/duke-visionfest-2020-virtual-event-sept-11) |
 |09/18| Daniela | Huang, Makhzani, Cao, Grosse (2020) | Evaluating Lossy Compression Rates for Deep Generative Models (https://arxiv.org/abs/2008.06653)  |
 |09/25|  | | |
-|10/02|  | | |
+|10/02| Nicole Moiseyev | | TBD... |
 |10/09|  | | |
 |10/16| Dominic (very tentatively) | 1. Lee, et al. (2017) <br />2. Lee, et al. (2020) | 1. [YASS: Yet Another Spike Sorter](http://papers.nips.cc/paper/6989-yass-yet-another-spike-sorter) <br />2. [YASS: Yet Another Spike Sorter applied to large-scale multi-electrode array recordings in primate retina](https://www.biorxiv.org/content/10.1101/2020.03.18.997924v1.abstract)|
 |10/23| Scott Linderman talk in B&B | | |
