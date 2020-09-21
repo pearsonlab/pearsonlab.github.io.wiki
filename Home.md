@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |09/04| Pranjal | Haesemeyer, Schier, Engert (2019)| [Convergent Temperature Representations in Artificial and Biological Neural Networks](https://doi.org/10.1016/j.neuron.2019.07.003)|
 |09/11| Vision Fest | John talks at 3pm | [How vision solves the sensor alignment problem](https://dibs.duke.edu/duke-visionfest-2020-virtual-event-sept-11) |
 |09/18| Daniela | Huang, Makhzani, Cao, Grosse (2020) | Evaluating Lossy Compression Rates for Deep Generative Models (https://arxiv.org/abs/2008.06653)  |
-|09/25|  | | |
+|09/25| Kevin | Dowling, Zhao, Park (2020) | [Non-parametric generalized linear model](https://arxiv.org/abs/2009.01362) |
 |10/02| Nicole Moiseyev | | TBD... |
 |10/09|  | | |
 |10/16| Dominic (very tentatively) | 1. Lee, et al. (2017) <br />2. Lee, et al. (2020) | 1. [YASS: Yet Another Spike Sorter](http://papers.nips.cc/paper/6989-yass-yet-another-spike-sorter) <br />2. [YASS: Yet Another Spike Sorter applied to large-scale multi-electrode array recordings in primate retina](https://www.biorxiv.org/content/10.1101/2020.03.18.997924v1.abstract)|
