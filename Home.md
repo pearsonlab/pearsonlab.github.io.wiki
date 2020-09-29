@@ -12,7 +12,8 @@ Welcome to the P[&lambda;]ab wiki!
 |09/18| Daniela | Huang, Makhzani, Cao, Grosse (2020) | Evaluating Lossy Compression Rates for Deep Generative Models (https://arxiv.org/abs/2008.06653)  |
 |09/25| Kevin | Dowling, Zhao, Park (2020) | [Non-parametric generalized linear model](https://arxiv.org/abs/2009.01362) |
 |10/02| Nicole Moiseyev | Li, Amvrosiadis, Rochefort, Onken (2020) |[CalciumGAN: A Generative Adversarial Network Model for Synthesising Realistic Calcium Imaging Data of Neuronal Populations](https://arxiv.org/abs/2009.02707) |
-|10/09| Anne Draelos | | TBD |
+|10/09| Anne Draelos | Abhranil Das and Ila R. Fiete | [Systematic errors in connectivity inferred from
+activity in strongly recurrent networks](https://www.nature.com/articles/s41593-020-0699-2) |
 |10/16| Dominic (very tentatively) | 1. Lee, et al. (2017) <br />2. Lee, et al. (2020) | 1. [YASS: Yet Another Spike Sorter](http://papers.nips.cc/paper/6989-yass-yet-another-spike-sorter) <br />2. [YASS: Yet Another Spike Sorter applied to large-scale multi-electrode array recordings in primate retina](https://www.biorxiv.org/content/10.1101/2020.03.18.997924v1.abstract)|
 |10/23| Scott Linderman talk in B&B | | |
 |10/30| Kelsey | PyData Practice Talk | |
