@@ -17,7 +17,7 @@ Welcome to the P[&lambda;]ab wiki!
 |10/23| -- | Scott Linderman talk in B&B | -- |
 |10/30| Kelsey | PyData Practice Talk | |
 |11/06| Dominic | 1. Lee, et al. (2017) <br />2. Lee, et al. (2020) | 1. [YASS: Yet Another Spike Sorter](http://papers.nips.cc/paper/6989-yass-yet-another-spike-sorter) <br />2. [YASS: Yet Another Spike Sorter applied to large-scale multi-electrode array recordings in primate retina](https://www.biorxiv.org/content/10.1101/2020.03.18.997924v1.abstract)|
-|11/13| Na Young | Brief Review of <br /> Info-related VAE models | [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114) <br />  [β-VAE: Learning Basic Visual Concepts With A Constrained Variational Framework](https://openreview.net/references/pdf?id=Sy2fzU9gl) <br /> [InfoVAE: Balancing Learning and Inference in Variational Autoencoders](https://aimagazine.org/ojs/index.php/AAAI/article/view/4538) <br /> [ControlVAE: Controllable Variational Autoencoder](https://arxiv.org/pdf/2004.05988.pdf)|
+|11/13| Na Young | A brief Review of <br /> Info-related VAE models | [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114) <br />  [β-VAE: Learning Basic Visual Concepts With A Constrained Variational Framework](https://openreview.net/references/pdf?id=Sy2fzU9gl) <br /> [InfoVAE: Balancing Learning and Inference in Variational Autoencoders](https://aimagazine.org/ojs/index.php/AAAI/article/view/4538) <br /> [ControlVAE: Controllable Variational Autoencoder](https://arxiv.org/pdf/2004.05988.pdf)|
 |11/20| | | |
 
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
