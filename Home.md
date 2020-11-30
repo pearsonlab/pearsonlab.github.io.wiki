@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 |11/13| Na Young | A brief Review of <br /> Info-related VAE models | [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114) <br />  [β-VAE: Learning Basic Visual Concepts With A Constrained Variational Framework](https://openreview.net/references/pdf?id=Sy2fzU9gl) <br /> [InfoVAE: Balancing Learning and Inference in Variational Autoencoders](https://aimagazine.org/ojs/index.php/AAAI/article/view/4538) <br /> [ControlVAE: Controllable Variational Autoencoder](https://arxiv.org/pdf/2004.05988.pdf)|
 |11/20| Everyone | Lab check in | |
 |11/27| -- | Thanksgiving holiday | -- |
-|12/04| | | |
+|12/04| Everyone | NeurIPS preview/planning meeting | |
 |12/11| -- | NeurIPS Conference | -- |
 |12/18| | | |
 
