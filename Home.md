@@ -1,5 +1,10 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# (Virtual) Lab Meeting Presentation Schedule Spring 2021
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+|01/08| John | Dai and Wipf | [Diagnosing and Enhancing VAE Models](https://arxiv.org/abs/1903.05789) |
 
 # (Virtual) Lab Meeting Presentation Schedule Fall 2020
 
