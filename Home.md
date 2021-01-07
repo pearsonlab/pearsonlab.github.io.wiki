@@ -5,6 +5,14 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |01/08| John | Dai and Wipf | [Diagnosing and Enhancing VAE Models](https://arxiv.org/abs/1903.05789) |
+|01/15| | | |
+|01/22| | | |
+|01/29| | | |
+|02/05| | | |
+|02/12| | | |
+|02/19| | | |
+|02/26| | | |
+
 
 # (Virtual) Lab Meeting Presentation Schedule Fall 2020
 
@@ -27,7 +35,6 @@ Welcome to the P[&lambda;]ab wiki!
 |11/27| -- | Thanksgiving holiday | -- |
 |12/04| Everyone | NeurIPS preview/planning meeting | |
 |12/11| -- | NeurIPS Conference | -- |
-|12/18| | | |
 
 # Lab Meeting Presentation Schedule Summer Quarantine 2020
 
