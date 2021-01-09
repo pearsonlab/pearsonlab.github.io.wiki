@@ -6,7 +6,7 @@ Welcome to the P[&lambda;]ab wiki!
 | ---- | --------- | ----- | ----- |
 |01/08| John | Dai and Wipf | [Diagnosing and Enhancing VAE Models](https://arxiv.org/abs/1903.05789) |
 |01/15| | | |
-|01/22| | | |
+|01/22| Daniela | Le et al., 2017; Rezende and Mohamed, 2016; Oord et al., 2018| Very Rough Qual practice Talk. [Neural Discrete Representation Learning] (https://papers.nips.cc/paper/2017/file/7a98af17e63a0ac09ce2e96d03992fbc-Paper.pdf), [Variational Inference with Normalizing Flows] (https://arxiv.org/pdf/1505.05770.pdf), [Auto-Encoding Sequential Monte Carlo] (https://arxiv.org/pdf/1705.10306v1.pdf)|
 |01/29| | | |
 |02/05| | | |
 |02/12| | | |
