@@ -5,13 +5,13 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |01/08| John | Dai and Wipf | [Diagnosing and Enhancing VAE Models](https://arxiv.org/abs/1903.05789) |
-|01/15| Anne Draelos | | [Paper](https://arxiv.org/abs/2012.14944) |
-|01/22| Daniela |Multiple, (see links)| Very rough Qual practice talk. These are the 3 papers I chose for the exam: [Neural Discrete Representation Learning](https://papers.nips.cc/paper/2017/file/7a98af17e63a0ac09ce2e96d03992fbc-Paper.pdf) <br /> [Variational Inference with Normalizing Flows](https://arxiv.org/pdf/1505.05770.pdf) <br /> [Auto-Encoding Sequential Monte Carlo](https://arxiv.org/pdf/1705.10306v1.pdf)|
-|01/29| | | |
-|02/05| | | |
-|02/12| | | |
-|02/19| | | |
-|02/26| | | |
+|01/15| Anne Draelos | M. Genkin, O. Hughes, T. A. Engel | [Learning non-stationary Langevin dynamics from stochastic observations of latent trajectories](https://arxiv.org/abs/2012.14944) |
+|01/20| Daniela |Multiple, (see links)| Very rough Qual practice talk. These are the 3 papers I chose for the exam: [Neural Discrete Representation Learning](https://papers.nips.cc/paper/2017/file/7a98af17e63a0ac09ce2e96d03992fbc-Paper.pdf) <br /> [Variational Inference with Normalizing Flows](https://arxiv.org/pdf/1505.05770.pdf) <br /> [Auto-Encoding Sequential Monte Carlo](https://arxiv.org/pdf/1705.10306v1.pdf)|
+|01/27| | | |
+|02/03| | | |
+|02/10| | | |
+|02/17| | | |
+|02/24| | | |
 
 
 # (Virtual) Lab Meeting Presentation Schedule Fall 2020
