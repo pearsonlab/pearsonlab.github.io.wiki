@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/27| Seth | N. A. Roy, ... , J. W. Pillow | [Extracting the dynamics of behavior in sensory decision-making experiments](https://www.sciencedirect.com/science/article/pii/S0896627320309636) |
 |02/03| Kevin | Z. Davis & B. Rehder | [A Process Model of Causal Reasoning](https://onlinelibrary.wiley.com/doi/full/10.1111/cogs.12839?casa_token=Gwyru8RKudUAAAAA%3Ai8V19zh-JqUYQ30ykv0SecEJF_GMkG5jkg6_iewzB30tsXS5KcxFWCd4tsx0IMQdWspUV8YFNPXBJA) |
 |02/10| Miles | | |
-|02/17| | | |
+|02/17| Richard | E. Fox, E. Sudderth, M. Jordan, A. Willsky | [Nonparametric Bayesian Learning of Switching Linear Dynamical Systems](https://papers.nips.cc/paper/2008/hash/950a4152c2b4aa3ad78bdd6b366cc179-Abstract.html) |
 |02/24|Trevor | | |
 
 
