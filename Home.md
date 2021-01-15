@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |02/03| Kevin | Z. Davis & B. Rehder | [A Process Model of Causal Reasoning](https://onlinelibrary.wiley.com/doi/full/10.1111/cogs.12839?casa_token=Gwyru8RKudUAAAAA%3Ai8V19zh-JqUYQ30ykv0SecEJF_GMkG5jkg6_iewzB30tsXS5KcxFWCd4tsx0IMQdWspUV8YFNPXBJA) |
 |02/10| | | |
 |02/17| | | |
-|02/24| | | |
+|02/24|Trevor | | |
 
 
 # (Virtual) Lab Meeting Presentation Schedule Fall 2020
