@@ -12,7 +12,11 @@ Welcome to the P[&lambda;]ab wiki!
 |02/10| Miles | | |
 |02/17| Richard | E. Fox, E. Sudderth, M. Jordan, A. Willsky | [Nonparametric Bayesian Learning of Switching Linear Dynamical Systems](https://papers.nips.cc/paper/2008/hash/950a4152c2b4aa3ad78bdd6b366cc179-Abstract.html) |
 |02/24|Trevor | | |
-
+|03/03| | | |
+|03/10| | | |
+|03/17| | | |
+|03/24| | | |
+|03/31| | | |
 
 # (Virtual) Lab Meeting Presentation Schedule Fall 2020
 
