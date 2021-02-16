@@ -10,10 +10,10 @@ Welcome to the P[&lambda;]ab wiki!
 |01/27| Seth | N. A. Roy, ... , J. W. Pillow | [Extracting the dynamics of behavior in sensory decision-making experiments](https://www.sciencedirect.com/science/article/pii/S0896627320309636) |
 |02/03| Kevin | Quillien, T. | [When do we think that X caused Y?](https://doi.org/10.1016/j.cognition.2020.104410) |
 |02/10| Miles | Locatello et al. | [Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations](https://arxiv.org/abs/1811.12359) |
-|02/17| Richard | E. Fox, E. Sudderth, M. Jordan, A. Willsky | [Nonparametric Bayesian Learning of Switching Linear Dynamical Systems](https://papers.nips.cc/paper/2008/hash/950a4152c2b4aa3ad78bdd6b366cc179-Abstract.html) |
-|02/24|Trevor | | |
-|03/03| | | |
-|03/10| | | |
+|02/17| | --Canceled-- | CNAP Recruiting |
+|02/24| | --Canceled-- | Cosyne Conference |
+|03/03| Richard | E. Fox, E. Sudderth, M. Jordan, A. Willsky | [Nonparametric Bayesian Learning of Switching Linear Dynamical Systems](https://papers.nips.cc/paper/2008/hash/950a4152c2b4aa3ad78bdd6b366cc179-Abstract.html) |
+|03/10| Trevor | | |
 |03/17| | | |
 |03/24| | | |
 |03/31| | | |
