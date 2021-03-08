@@ -16,7 +16,7 @@ Welcome to the P[&lambda;]ab wiki!
 |03/10| Trevor | | |
 |03/17|  | --Canceled--| DIBS Symposium |
 |03/24| | | |
-|03/31|Daniel | | |
+|03/31| Pranjal |  | CNAP Third year practice talk |
 |04/07| | | |
 |04/14| Daniela | | TBD |
 |04/21| | | |
