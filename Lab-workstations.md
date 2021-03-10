@@ -5,5 +5,5 @@
 |volant / ccn-pearson-4      | off-campus (temporary) | 14-core i9-7940X     | Titan Xp       | Anne            |             |
 |fragarach                   | off-campus (temporary) | 18-core i9-9980XE    | RTX 3090       | Anne            |             |
 |kladenets                   | off-campus (temporary) | 18-core i9-9980XE    | 2× RTX 2080 Ti | Richard         |             |
-|yawarakai-te                | Not a clue             | 14-core i9-7940X     | GTX 1080 Ti    | Miles           |
+|yawarakai-te / ccn-pearson-2| Last seen in lab       | 14-core i9-7940X     | GTX 1080 Ti    | Miles, Seth     |
 |Gungnir / ccn-pearson-3     | Inside lab space?      | 8-core  i7-7700K     | GTX 1080 Ti    | Daniela         |             |
