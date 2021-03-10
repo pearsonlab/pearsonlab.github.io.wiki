@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 |03/03| Richard | E. Fox, E. Sudderth, M. Jordan, A. Willsky | [Nonparametric Bayesian Learning of Switching Linear Dynamical Systems](https://papers.nips.cc/paper/2008/hash/950a4152c2b4aa3ad78bdd6b366cc179-Abstract.html) |
 |03/10| Trevor | Walker et al. |[Chronic wireless neural population recordings with common marmosets](https://www.biorxiv.org/content/10.1101/2021.02.25.432889v1.full) |
 |03/17|  | --Canceled--| DIBS Symposium |
-|03/24| | | |
+|03/24| Seth | | Research talk |
 |03/31| Pranjal |  | CNAP Third year practice talk |
 |04/07| | | |
 |04/14| Daniela | | TBD |
