@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 |03/31| Pranjal |  | CNAP Third year practice talk |
 |04/07| John | Khemakhem et al. | [Variational Autoencoders and Nonlinear ICA: A Unifying Framework](https://arxiv.org/pdf/1907.04809.pdf) |
 |04/14| Daniela | | Another Practice Talk for my Qual Exam (this is final one, promise). Thanks to everyone who helped me perfect 2 previous versions of this! |
-|04/21| Achint | | [Learning latent stochastic differential equations with variational auto-encoders](https://www.researchgate.net/publication/342916152_Learning_latent_stochastic_differential_equations_with_variational_auto-encoders) |
+|04/21| Achint | Ali Hasan et al. | [Learning latent stochastic differential equations with variational auto-encoders](https://www.researchgate.net/publication/342916152_Learning_latent_stochastic_differential_equations_with_variational_auto-encoders) |
 |04/28| | | |
 
 # (Virtual) Lab Meeting Presentation Schedule Fall 2020
