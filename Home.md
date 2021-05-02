@@ -1,5 +1,25 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# (Virtual) Lab Meeting Presentation Schedule Summer 2021
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+|05/05| Anne | Avitan et al. | [Spontaneous and evoked activity patterns diverge over development](https://elifesciences.org/articles/61942) |
+|05/12| | | |
+|05/19| | | |
+|05/26| | | |
+|06/02| | | |
+|06/09| | | |
+|06/16| | (BRAIN Meeting?) | |
+|06/23| | | |
+|06/30| | | |
+|07/07| | | |
+|07/14| | | |
+|07/21| | | |
+|07/28| | | |
+
+
+
 # (Virtual) Lab Meeting Presentation Schedule Spring 2021
 
 | Date | Presenter | Authors | Paper & Blurb |
