@@ -7,15 +7,15 @@ Welcome to the P[&lambda;]ab wiki!
 |05/05| Anne | Avitan et al. | [Spontaneous and evoked activity patterns diverge over development](https://elifesciences.org/articles/61942) |
 |05/12| Sara | | |
 |05/19| Na Young | | |
-|05/26| Nicole | | |
-|06/02| Daniela | | |
-|06/09| Kevin | | |
+|05/26| Daniela | | |
+|06/02| Kevin | | |
+|06/09| Miles | | |
 |06/16| | (BRAIN Meeting?) | |
-|06/23| Miles | | |
-|06/30| Trevor | | |
-|07/07| Seth | | |
-|07/14| Pranjal | | |
-|07/21| Achint | | |
+|06/23| Trevor | | |
+|06/30| Seth | | |
+|07/07| Pranjal | | |
+|07/14| Achint | | |
+|07/21| | | |
 |07/28| | | |
 
 
