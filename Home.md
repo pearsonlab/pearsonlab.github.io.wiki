@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/12| Sara | Weihao Sheng et al. | [A fast image processing toolbox for all-optical closed-loop control of neuronal activities](https://www.biorxiv.org/content/10.1101/2020.06.22.166140v2.abstract) |
 |05/19| Na Young | Donti et al. | [DC3: A learning method for optimization with hard constraints](https://arxiv.org/pdf/2104.12225.pdf) |
 |05/26| Daniela | Ho et al.; Dhariwal & Nichol | [Denoising Diffusion Probabilistic Models](https://arxiv.org/pdf/2006.11239.pdf); [Diffusion Models Beat GANs on Image Synthesis](https://arxiv.org/abs/2105.05233) |
-|06/02| Kevin | | |
+|06/02| Kevin | Paul Bürkner & Emmanuel Charpentier | [Modeling Monotonic Effects of Ordinal Predictors in Bayesian Regression Models](https://psyarxiv.com/9qkhj/) |
 |06/09| Miles | | |
 |06/16| | (BRAIN Meeting?) | |
 |06/23| Trevor | | |
