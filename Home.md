@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |06/02| Kevin | Paul Bürkner & Emmanuel Charpentier | [Modeling Monotonic Effects of Ordinal Predictors in Bayesian Regression Models](https://psyarxiv.com/9qkhj/) |
 |06/09| Miles | Stephenson et al.| [On the geometry of generalization and memorization in deep neural networks](https://arxiv.org/pdf/2105.14602)|
 |06/16| | (BRAIN Meeting?) | |
-|06/23| Trevor | | |
+|06/23| Trevor | Timothy Dunn et al |[Geometric deep learning enables 3D kinematic profiling across species and environments](https://www.nature.com/articles/s41592-021-01106-62) |
 |06/30| Seth | | |
 |07/07| Pranjal | | |
 |07/14| Achint | | |
