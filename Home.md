@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/26| Daniela | Ho et al.; Dhariwal & Nichol | [Denoising Diffusion Probabilistic Models](https://arxiv.org/pdf/2006.11239.pdf); [Diffusion Models Beat GANs on Image Synthesis](https://arxiv.org/abs/2105.05233) |
 |06/02| Kevin | Paul Bürkner & Emmanuel Charpentier | [Modeling Monotonic Effects of Ordinal Predictors in Bayesian Regression Models](https://psyarxiv.com/9qkhj/) |
 |06/09| Miles | Stephenson et al.| [On the geometry of generalization and memorization in deep neural networks](https://arxiv.org/pdf/2105.14602)|
-|06/16| | (BRAIN Meeting?) | |
+|06/16| | BRAIN Meeting | |
 |06/23| Trevor | Timothy Dunn et al |[Geometric deep learning enables 3D kinematic profiling across species and environments](https://www.nature.com/articles/s41592-021-01106-6) |
 |06/29| Seth | Aki Vehtari et al. | [Pareto-smoothed importance sampling](http://arxiv.org/abs/1507.02646)  |
 |07/06| Pranjal | McInnes et al. ; Bahri et al. ; Ko et al.| [UMAP](https://arxiv.org/abs/1802.03426), [Efficient Batch-Incremental Classification Using UMAP for Evolving Data Streams](https://link.springer.com/chapter/10.1007/978-3-030-44584-3_4), [Progressive Uniform Manifold Approximation and Projection](https://diglib.eg.org/handle/10.2312/evs20201061)|
