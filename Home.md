@@ -14,7 +14,7 @@ Welcome to the P[&lambda;]ab wiki!
 |06/23| Trevor | Timothy Dunn et al |[Geometric deep learning enables 3D kinematic profiling across species and environments](https://www.nature.com/articles/s41592-021-01106-6) |
 |06/29| Seth | Aki Vehtari et al. | [Pareto-smoothed importance sampling](http://arxiv.org/abs/1507.02646)  |
 |07/06| Pranjal | McInnes et al. ; Bahri et al. ; Ko et al.| [UMAP](https://arxiv.org/abs/1802.03426), [Efficient Batch-Incremental Classification Using UMAP for Evolving Data Streams](https://link.springer.com/chapter/10.1007/978-3-030-44584-3_4), [Progressive Uniform Manifold Approximation and Projection](https://diglib.eg.org/handle/10.2312/evs20201061)|
-|07/13| Achint | Wu et al. ; Shi et al. | [MVAE](https://arxiv.org/abs/1802.05335),[MMVAE](https://arxiv.org/abs/1911.03393) |
+|07/13| Achint | Wu et al. ; Shi et al. | [MVAE](https://arxiv.org/abs/1802.05335), [MMVAE](https://arxiv.org/abs/1911.03393) |
 |07/20| | | |
 |07/27| | | |
 
