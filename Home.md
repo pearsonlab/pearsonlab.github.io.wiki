@@ -15,13 +15,14 @@ Welcome to the P[&lambda;]ab wiki!
 |06/29| Seth | Aki Vehtari et al. | [Pareto-smoothed importance sampling](http://arxiv.org/abs/1507.02646)  |
 |07/06| Pranjal | McInnes et al. ; Bahri et al. ; Ko et al.| [UMAP](https://arxiv.org/abs/1802.03426), [Efficient Batch-Incremental Classification Using UMAP for Evolving Data Streams](https://link.springer.com/chapter/10.1007/978-3-030-44584-3_4), [Progressive Uniform Manifold Approximation and Projection](https://diglib.eg.org/handle/10.2312/evs20201061)|
 |07/13| Achint | Wu et al. ; Shi et al. | [MVAE](https://arxiv.org/abs/1802.05335), [MMVAE](https://arxiv.org/abs/1911.03393) |
-|07/20| Raphael | | |
-|07/27| Anne | | |
-|08/03| Na Young | | |
-|08/10| Daniela | | |
-|08/17| Kevin | | |
-|08/23| Miles | | |
-|08/30| Trevor | | |
+[07/20] ICML | | |
+|07/27| Raphael | Tomov, Schulz, & Gershman 2021 | https://www.nature.com/articles/s41562-020-01035-y |
+|08/03| Anne | | |
+|08/10| Na Young | | |
+|08/17| Daniela | | |
+|08/23| Kevin | | |
+|08/30| Miles | | |
+|09/06| Trevor | | |
 
 
 # (Virtual) Lab Meeting Presentation Schedule Spring 2021
