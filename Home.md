@@ -18,7 +18,7 @@ Welcome to the P[&lambda;]ab wiki!
 |07/20| | ICML | |
 |07/27| Raphael | Tomov, Schulz, & Gershman 2021 | [Multi-task reinforcement learning in humans](https://www.nature.com/articles/s41562-020-01035-y) |
 |08/03| ?? | | |
-|08/10| Anne | | |
+|08/10| Anne | A. Umakantha et al. | [Bridging neuronal correlations and dimensionality reduction](https://www.cell.com/neuron/fulltext/S0896-6273(21)00469-4) |
 |08/17| Daniela | | |
 |08/23| Kevin | | |
 |08/30| Miles | | |
