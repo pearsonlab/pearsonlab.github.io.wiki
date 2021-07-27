@@ -17,8 +17,8 @@ Welcome to the P[&lambda;]ab wiki!
 |07/13| Achint | Wu et al. ; Shi et al. | [MVAE](https://arxiv.org/abs/1802.05335), [MMVAE](https://arxiv.org/abs/1911.03393) |
 |07/20| | ICML | |
 |07/27| Raphael | Tomov, Schulz, & Gershman 2021 | [Multi-task reinforcement learning in humans](https://www.nature.com/articles/s41562-020-01035-y) |
-|08/03| Anne | | |
-|08/10| Na Young | | |
+|08/03| ?? | | |
+|08/10| Anne | | |
 |08/17| Daniela | | |
 |08/23| Kevin | | |
 |08/30| Miles | | |
