@@ -17,7 +17,7 @@ Welcome to the P[&lambda;]ab wiki!
 |07/13| Achint | Wu et al. ; Shi et al. | [MVAE](https://arxiv.org/abs/1802.05335), [MMVAE](https://arxiv.org/abs/1911.03393) |
 |07/20| | ICML | |
 |07/27| Raphael | Tomov, Schulz, & Gershman 2021 | [Multi-task reinforcement learning in humans](https://www.nature.com/articles/s41562-020-01035-y) |
-|08/03| ?? | | |
+|08/03| Miles | Joint with all-hands bird meeting | |
 |08/10| Anne | A. Umakantha et al. | [Bridging neuronal correlations and dimensionality reduction](https://www.cell.com/neuron/fulltext/S0896-6273(21)00469-4) |
 |08/17| Daniela | van den Oord, Li, & Vinyals 2019 | [Representation Learning with Contrastive Predictive Coding](https://arxiv.org/pdf/1807.03748.pdf?fbclid=IwAR2G_jEkb54YSIvN0uY7JbW9kfhogUq9KhKrmHuXPi34KYOE8L5LD1RGPTo) |
 |08/23| Kevin | | |
