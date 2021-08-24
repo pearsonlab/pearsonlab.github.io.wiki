@@ -20,9 +20,9 @@ Welcome to the P[&lambda;]ab wiki!
 |08/03| Miles | Joint with all-hands bird meeting | |
 |08/10| Anne | A. Umakantha et al. | [Bridging neuronal correlations and dimensionality reduction](https://www.cell.com/neuron/fulltext/S0896-6273(21)00469-4) |
 |08/17| Daniela | van den Oord, Li, & Vinyals 2019 | [Representation Learning with Contrastive Predictive Coding](https://arxiv.org/pdf/1807.03748.pdf?fbclid=IwAR2G_jEkb54YSIvN0uY7JbW9kfhogUq9KhKrmHuXPi34KYOE8L5LD1RGPTo) |
-|08/23| Kevin | | |
-|08/30| Miles | | |
-|09/06| Trevor | | |
+|08/30| Kevin | | |
+|09/13| Miles | | |
+|09/20| Trevor | | |
 
 
 # (Virtual) Lab Meeting Presentation Schedule Spring 2021
