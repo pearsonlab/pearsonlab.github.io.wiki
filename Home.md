@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/03| Miles | Joint with all-hands bird meeting | |
 |08/10| Anne | A. Umakantha et al. | [Bridging neuronal correlations and dimensionality reduction](https://www.cell.com/neuron/fulltext/S0896-6273(21)00469-4) |
 |08/17| Daniela | van den Oord, Li, & Vinyals 2019 | [Representation Learning with Contrastive Predictive Coding](https://arxiv.org/pdf/1807.03748.pdf?fbclid=IwAR2G_jEkb54YSIvN0uY7JbW9kfhogUq9KhKrmHuXPi34KYOE8L5LD1RGPTo) |
-|08/30| Kevin | | |
+|08/30| Kevin | Morris et al., 2019 | [Generating options and choosing between them rely on distinct forms of value representation](https://psyarxiv.com/2ayw3/) |
 |09/13| Miles | | |
 |09/20| Trevor | | |
 
