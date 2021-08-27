@@ -21,7 +21,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/10| Anne | A. Umakantha et al. | [Bridging neuronal correlations and dimensionality reduction](https://www.cell.com/neuron/fulltext/S0896-6273(21)00469-4) |
 |08/17| Daniela | van den Oord, Li, & Vinyals 2019 | [Representation Learning with Contrastive Predictive Coding](https://arxiv.org/pdf/1807.03748.pdf?fbclid=IwAR2G_jEkb54YSIvN0uY7JbW9kfhogUq9KhKrmHuXPi34KYOE8L5LD1RGPTo) |
 |08/30| Kevin | Morris et al., 2019 | [Generating options and choosing between them rely on distinct forms of value representation](https://psyarxiv.com/2ayw3/) |
-|09/13| Miles | Burns et al., 2021 | [Unsupervised Disentanglement without Autoencoding: Pitfalls and Future Directions](https://arxiv.org/abs/2108.06613) |
+|09/13| Miles | Burns et al. 2021, Chen et al. 2020 | [Unsupervised Disentanglement without Autoencoding: Pitfalls and Future Directions](https://arxiv.org/abs/2108.06613), [A Simple Framework for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2002.05709) |
 |09/20| Trevor | | |
 
 
