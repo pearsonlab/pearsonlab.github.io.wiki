@@ -23,6 +23,8 @@ Welcome to the P[&lambda;]ab wiki!
 |08/30| Kevin | Morris et al., 2019 | [Generating options and choosing between them rely on distinct forms of value representation](https://psyarxiv.com/2ayw3/) |
 |09/13| Miles | Burns et al. 2021, Chen et al. 2020 | [Unsupervised Disentanglement without Autoencoding: Pitfalls and Future Directions](https://arxiv.org/abs/2108.06613), [A Simple Framework for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2002.05709) |
 |09/20| Trevor | | |
+|
+|09/27| Achint | | |
 
 
 # (Virtual) Lab Meeting Presentation Schedule Spring 2021
