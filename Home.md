@@ -23,7 +23,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/30| Kevin | Morris et al., 2019 | [Generating options and choosing between them rely on distinct forms of value representation](https://psyarxiv.com/2ayw3/) |
 |09/13| Miles | Burns et al. 2021, Chen et al. 2020 | [Unsupervised Disentanglement without Autoencoding: Pitfalls and Future Directions](https://arxiv.org/abs/2108.06613), [A Simple Framework for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2002.05709) |
 |09/27| Trevor |Peterson et al., 2021 |[Movement Decoding using Spatio-Spectral Features of Cortical and Subcortical Local Field Potential](https://www.biorxiv.org/content/10.1101/2021.06.06.447145v2) |
-|10/04| Achint |Kline, Palmer 2021 |(https://arxiv.org/abs/2107.13700) |
+|10/04| Achint |Kline, Palmer 2021 |[Gaussian Information Bottleneck and the Non-Perturbative Renormalization Group](https://arxiv.org/abs/2107.13700) |
 
 
 # (Virtual) Lab Meeting Presentation Schedule Spring 2021
