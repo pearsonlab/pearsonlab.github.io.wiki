@@ -1,5 +1,26 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# (Semi-Virtual) Lab Meeting Presentation Schedule Fall 2021
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+|08/30| Kevin | Morris et al., 2019 | [Generating options and choosing between them rely on distinct forms of value representation](https://psyarxiv.com/2ayw3/) |
+|09/13| Miles | Burns et al. 2021, Chen et al. 2020 | [Unsupervised Disentanglement without Autoencoding: Pitfalls and Future Directions](https://arxiv.org/abs/2108.06613), [A Simple Framework for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2002.05709) |
+|09/27| Trevor |Peterson et al., 2021 |[Movement Decoding using Spatio-Spectral Features of Cortical and Subcortical Local Field Potential](https://www.biorxiv.org/content/10.1101/2021.06.06.447145v2) |
+|10/04| Achint |Kline, Palmer 2021 |[Gaussian Information Bottleneck and the Non-Perturbative Renormalization Group](https://arxiv.org/abs/2107.13700) |
+|10/11| Nicole | | |
+|10/18| Seth | | |
+|10/25| Sara | | |
+|11/01| Na Young | | |
+|11/08| Pranjal | | |
+|11/15| Raphael | | |
+|11/22| Thanksgiving? | | |
+|11/29| Anne | | |
+|12/06| Daniella | | |
+|12/13| Kevin | | |
+|12/20| Holiday? | | |
+|12/27| Holiday? | | |
+
 # (Virtual) Lab Meeting Presentation Schedule Summer 2021
 
 | Date | Presenter | Authors | Paper & Blurb |
@@ -20,10 +41,6 @@ Welcome to the P[&lambda;]ab wiki!
 |08/03| Miles | Joint with all-hands bird meeting | |
 |08/10| Anne | A. Umakantha et al. | [Bridging neuronal correlations and dimensionality reduction](https://www.cell.com/neuron/fulltext/S0896-6273(21)00469-4) |
 |08/17| Daniela | van den Oord, Li, & Vinyals 2019 | [Representation Learning with Contrastive Predictive Coding](https://arxiv.org/pdf/1807.03748.pdf?fbclid=IwAR2G_jEkb54YSIvN0uY7JbW9kfhogUq9KhKrmHuXPi34KYOE8L5LD1RGPTo) |
-|08/30| Kevin | Morris et al., 2019 | [Generating options and choosing between them rely on distinct forms of value representation](https://psyarxiv.com/2ayw3/) |
-|09/13| Miles | Burns et al. 2021, Chen et al. 2020 | [Unsupervised Disentanglement without Autoencoding: Pitfalls and Future Directions](https://arxiv.org/abs/2108.06613), [A Simple Framework for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2002.05709) |
-|09/27| Trevor |Peterson et al., 2021 |[Movement Decoding using Spatio-Spectral Features of Cortical and Subcortical Local Field Potential](https://www.biorxiv.org/content/10.1101/2021.06.06.447145v2) |
-|10/04| Achint |Kline, Palmer 2021 |[Gaussian Information Bottleneck and the Non-Perturbative Renormalization Group](https://arxiv.org/abs/2107.13700) |
 
 
 # (Virtual) Lab Meeting Presentation Schedule Spring 2021
