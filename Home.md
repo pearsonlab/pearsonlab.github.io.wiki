@@ -9,9 +9,9 @@ Welcome to the P[&lambda;]ab wiki!
 |09/27| Trevor |Peterson et al., 2021 |[Movement Decoding using Spatio-Spectral Features of Cortical and Subcortical Local Field Potential](https://www.biorxiv.org/content/10.1101/2021.06.06.447145v2) |
 |10/04| Achint |Kline, Palmer 2021 |[Gaussian Information Bottleneck and the Non-Perturbative Renormalization Group](https://arxiv.org/abs/2107.13700) |
 |10/11| Nicole | | |
-|10/18| Seth | | |
+|10/18| Na Young | | Neurobio retreat practice talk |
 |10/25| Sara | | |
-|11/01| Na Young | | |
+|11/01| Seth | | |
 |11/08| Pranjal | | |
 |11/15| Raphael | | |
 |11/22| Thanksgiving? | | |
