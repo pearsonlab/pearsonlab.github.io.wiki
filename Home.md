@@ -10,9 +10,9 @@ Welcome to the P[&lambda;]ab wiki!
 |10/04| Achint |Kline, Palmer 2021 |[Gaussian Information Bottleneck and the Non-Perturbative Renormalization Group](https://arxiv.org/abs/2107.13700) |
 |10/11| Seth | | CCN practice talk |
 |10/18| Na Young | | Neurobio retreat practice talk |
-|10/25| Postdoc candidate talk | | |
-|11/01| Marija | | |
-|11/08| Pranjal | | |
+|10/25| Marija | | |
+|11/01| Pranjal | | |
+|11/08| Postdoc candidate talk | | |
 |11/15| Raphael | | |
 |11/22| Thanksgiving? | | |
 |11/29| Daniela | | |
