@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |10/11| Seth | | CCN practice talk |
 |10/18| Na Young | | Neurobio retreat practice talk |
 |10/25| Marija | | |
-|11/01| Pranjal | Cowley et al. 2020, Hennig et al. 2021 | [Slow Drift of Neural Activity as a Signature of Impulsivity in Macaque Visual and Prefrontal Cortex](https://www.sciencedirect.com/science/article/pii/S0896627320305651), [Learning is shaped by abrupt changes in neural engagement](https://www.nature.com/articles/s41593-021-00822-8)|
+|11/01| Pranjal | Cowley et al. 2020, <br> Hennig et al. 2021 | [Slow Drift of Neural Activity as a Signature of Impulsivity in Macaque Visual and Prefrontal Cortex](https://www.sciencedirect.com/science/article/pii/S0896627320305651), <br> [Learning is shaped by abrupt changes in neural engagement](https://www.nature.com/articles/s41593-021-00822-8)|
 |11/08| Postdoc candidate talk | | |
 |11/15| Raphael | | |
 |11/22| Thanksgiving? | | |
