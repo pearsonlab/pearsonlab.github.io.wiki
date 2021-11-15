@@ -13,7 +13,7 @@ Welcome to the P[&lambda;]ab wiki!
 |10/25| Marija | | |
 |11/01| Pranjal | Cowley et al. 2020, Hennig et al. 2021 | [Slow Drift of Neural Activity as a Signature of Impulsivity in Macaque Visual and Prefrontal Cortex](https://www.sciencedirect.com/science/article/pii/S0896627320305651), <br> [Learning is shaped by abrupt changes in neural engagement](https://www.nature.com/articles/s41593-021-00822-8)|
 |11/08| Postdoc candidate talk | | |
-|11/15| Raphael | | |
+|11/15| Raphael | Ritz  & Shenhav | [Humans reconfigure target and distractor processing to address distinct task demands](https://www.biorxiv.org/content/10.1101/2021.09.08.459546v2.full.pdf) |
 |11/22| Thanksgiving? | | |
 |11/29| Daniela | | |
 |12/06| NeurIPS | | |
