@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 |11/08| Postdoc candidate talk | | |
 |11/15| Raphael | Ritz  & Shenhav | [Humans reconfigure target and distractor processing to address distinct task demands](https://www.biorxiv.org/content/10.1101/2021.09.08.459546v2.full.pdf) |
 |11/22| Thanksgiving? | | |
-|11/29| Daniela | | |
+|11/29| Daniela | Campbell et al. 2021| [Online Variational Filtering and Parameter Learning] (https://arxiv.org/pdf/2110.13549.pdf)|
 |12/06| NeurIPS | | |
 |12/13|  | | |
 |12/20| Holiday? | | |
