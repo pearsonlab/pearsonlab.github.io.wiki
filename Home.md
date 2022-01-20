@@ -11,12 +11,13 @@ Welcome to the P[&lambda;]ab wiki!
 |02/07| Ziyi | | |
 |02/14| Nishanth | | |
 |02/21| Achint | | |
-|02/28| Miles | | |
+|02/28| Brayan | | |
 |03/07| Spring Break | | |
-|03/14| Na Young | | |
-|03/21| Pranjal | | | 
-|03/28| Raphael | | |
-|04/04| Daniella | | |
+|03/14| Miles | | |
+|03/21| Na Young | | | 
+|03/28| Pranjal | | |
+|04/04| Raphael | | |
+|04/11| Daniella | | |
 
 # (Semi-Virtual) Lab Meeting Presentation Schedule Fall 2021
 
