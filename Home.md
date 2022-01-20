@@ -1,5 +1,23 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# Lab Meeting Presentation Schedule Spring 2022
+
+| Date | Presenter | Authors | Paper & Blurb |
+| ---- | --------- | ----- | ----- |
+|01/10| Seth | McDiarmid et al., 2021 |[Psychologists update their beliefs about effect sizes after replication studies](https://www.nature.com/articles/s41562-021-01220-7)|
+|01/17| MLK Day | | |
+|01/24| Anne | | |
+|01/31| Kevin | | |
+|02/07| Ziyi | | |
+|02/14| Nishanth | | |
+|02/21| Achint | | |
+|02/28| Miles | | |
+|03/07| Spring Break | | |
+|03/14| Na Young | | |
+|03/21| Pranjal | | | 
+|03/28| Raphael | | |
+|04/04| Daniella | | |
+
 # (Semi-Virtual) Lab Meeting Presentation Schedule Fall 2021
 
 | Date | Presenter | Authors | Paper & Blurb |
@@ -14,12 +32,8 @@ Welcome to the P[&lambda;]ab wiki!
 |11/01| Pranjal | Cowley et al. 2020, Hennig et al. 2021 | [Slow Drift of Neural Activity as a Signature of Impulsivity in Macaque Visual and Prefrontal Cortex](https://www.sciencedirect.com/science/article/pii/S0896627320305651), <br> [Learning is shaped by abrupt changes in neural engagement](https://www.nature.com/articles/s41593-021-00822-8)|
 |11/08| Postdoc candidate talk | | |
 |11/15| Raphael | Ritz  & Shenhav | [Humans reconfigure target and distractor processing to address distinct task demands](https://www.biorxiv.org/content/10.1101/2021.09.08.459546v2.full.pdf) |
-|11/22| Thanksgiving? | | |
+|11/22| Thanksgiving | | |
 |11/29| Daniela | Liu et al. 2021| [Deep Probability Estimation](https://arxiv.org/pdf/2111.10734.pdf)|
-|12/06| NeurIPS | | |
-|12/13|  | | |
-|12/20| Holiday? | | |
-|12/27| Holiday? | | |
 
 # (Virtual) Lab Meeting Presentation Schedule Summer 2021
 
