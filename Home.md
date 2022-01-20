@@ -7,14 +7,15 @@ Welcome to the P[&lambda;]ab wiki!
 |01/10| Seth | McDiarmid et al., 2021 |[Psychologists update their beliefs about effect sizes after replication studies](https://www.nature.com/articles/s41562-021-01220-7)|
 |01/17| MLK Day | | |
 |01/24| Anne | Dubreuil et al., bioRxiv, 2021 |[The role of population structure in computations through neural dynamics](https://www.biorxiv.org/content/10.1101/2020.07.03.185942v2).  <br />See also: [Probing the relationship between linear dynamical systems and low-rank recurrent neural network models](https://arxiv.org/pdf/2110.09804.pdf) |
-|01/31| Kevin | | |
+|01/31| Trevor | Practice Talk | |
 |02/07| Ziyi | | |
 |02/14| Nishanth | | |
-|02/21| Achint | | |
+|02/21| Kevin | | |
 |02/28| Brayan | | |
 |03/07| Spring Break | | |
-|03/14| Miles | | |
-|03/21| Na Young | | | 
-|03/28| Pranjal | | |
-|04/04| Raphael | | |
-|04/11| Daniella | | |
+|03/14| Achint | | |
+|03/21| Miles | | | 
+|03/28| Na Young | | |
+|04/04| Pranjal | | |
+|04/11| Raphael | | |
+|04/18| Daniella | | |
