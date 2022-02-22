@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |02/07| Ziyi | | |
 |02/14| Nishanth | | |
 |02/21| Kevin | | |
-|02/28| Brayan | | |
+|02/28| Brayan | Past Work and Bolding & Franks | [Recurrent cortical circuits implement concentration-invariant odor coding](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6492549/) |
 |03/07| Spring Break | | |
 |03/14| Achint | | |
 |03/21| Miles | | | 
