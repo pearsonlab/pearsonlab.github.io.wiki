@@ -10,7 +10,8 @@ Welcome to the P[&lambda;]ab wiki!
 |01/31| Trevor | Practice Talk | |
 |02/07| Ziyi | | |
 |02/14| Nishanth | | |
-|02/21| Kevin | | |
+|02/21| Achint |Zhang et. al. |[Transport Score Climbing: Variational Inference Using Forward KL and Adaptive Neural Transport
+](https://arxiv.org/abs/2202.01841) |
 |02/28| Brayan | Past research and Bolding & Franks, 2018 | [Recurrent cortical circuits implement concentration-invariant odor coding](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6492549/) |
 |03/07| Spring Break | | |
 |03/14| Achint | | |
