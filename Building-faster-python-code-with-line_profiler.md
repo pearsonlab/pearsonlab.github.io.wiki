@@ -43,11 +43,12 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
     44      4000     128085.0     32.0      0.6          if self.pf.check_resample():
     45      1778    2639546.0   1484.6     13.0              self.pf.resample()
 ```
-Hits is how many times the function was called, time is in microseconds, per hit is average time per hit, and % shows how much of the total time it took. The two important things are the per-hit time and the percent. Here the function self.pf.predict() takes the most in both.
+Hits is how many times the function was called, time is in microseconds, per hit is average time per hit, and % shows how much of the total time it took. The two important things are the per-hit time and the percent. Here the function `self.pf.predict()` takes the most in both.
 
 **Now what?**
 
 For me, it was to run the profiler again with `@profile` above the definition of `pf.predict()` to see what in that function is taking so long, and continue iterating until I get to more basic numpy kind of stuff. Then, try to restructure or rewrite the highest per-time or percentage functions there - hopefully this won’t be too difficult. Then run profiler again! The per-time should change and percentages will rebalance, suggesting the next place to optimize; this process should eventually get your code faster. 
 
 Happy coding! 
+
 :runner::dash:
