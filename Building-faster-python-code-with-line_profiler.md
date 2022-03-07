@@ -47,4 +47,7 @@ Hits is how many times the function was called, time is in microseconds, per hit
 
 **Now what?**
 
-For me, it was to run the profiler again with `@profile` above the definition of `pf.predict()` to see what in that function is taking so long, and continue iterating until I get to more basic numpy kind of stuff. Then, try to restructure or rewrite the highest per-time or percentage functions there - hopefully this won’t be too difficult. Then run profiler again! The per-time should change and percentages will rebalance, suggesting the next place to optimize; this process should eventually get your code faster. Happy coding! :runner::dash:
+For me, it was to run the profiler again with `@profile` above the definition of `pf.predict()` to see what in that function is taking so long, and continue iterating until I get to more basic numpy kind of stuff. Then, try to restructure or rewrite the highest per-time or percentage functions there - hopefully this won’t be too difficult. Then run profiler again! The per-time should change and percentages will rebalance, suggesting the next place to optimize; this process should eventually get your code faster. 
+
+Happy coding! 
+:runner::dash:
