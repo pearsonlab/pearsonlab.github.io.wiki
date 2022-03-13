@@ -14,8 +14,8 @@ Welcome to the P[&lambda;]ab wiki!
 |02/28| Brayan | Past research and Bolding & Franks, 2018 | [Recurrent cortical circuits implement concentration-invariant odor coding](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6492549/) |
 |03/07| Spring Break | | |
 |03/14| Kevin | | |
-|03/21| Miles | | | 
-|03/28| Raphael | | |
+|03/21| Raphael | | | 
+|03/28| Miles | Practice Qual Practice Qual | |
 |04/04| Pranjal | | |
 |04/11| Na Young | | |
 |04/18| Daniella | | |
