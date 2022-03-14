@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 |03/07| Spring Break | | |
 |03/14| Kevin | Lepperød et al. 2022 | [Inferring causal connectivity from pairwise recordings and optogenetics](https://www.biorxiv.org/content/10.1101/463760v3) |
 |03/21| Raphael | | | 
-|03/28| Miles | Solin, Tamir, & Verma (2021), Vahdat, Kreis, & Kautz (2021), Song et al. (2021) | Practice Qual Practice Qual: [Scalable Inference in SDEs by Direct Matching of the FPK Equation](https://arxiv.org/abs/2110.15739), [Score-based Generative Modeling in Latent Space](https://arxiv.org/abs/2106.05931), [Score-Based Generative Modeling Through Stochastic Differential Equations](https://arxiv.org/abs/2011.13456)|
+|03/28| Miles | Solin, Tamir, & Verma (2021), Vahdat, Kreis, & Kautz (2021), Song et al. (2021) | Practice Qual: [Scalable Inference in SDEs by Direct Matching of the FPK Equation](https://arxiv.org/abs/2110.15739), [Score-based Generative Modeling in Latent Space](https://arxiv.org/abs/2106.05931), [Score-Based Generative Modeling Through Stochastic Differential Equations](https://arxiv.org/abs/2011.13456)|
 |04/04| Pranjal | | |
 |04/11| Na Young | | |
 |04/18| Daniella | | |
