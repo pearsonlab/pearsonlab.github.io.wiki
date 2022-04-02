@@ -16,7 +16,7 @@ Welcome to the P[&lambda;]ab wiki!
 |03/14| Kevin | Lepperød et al. 2022 | [Inferring causal connectivity from pairwise recordings and optogenetics](https://www.biorxiv.org/content/10.1101/463760v3) |
 |03/21| Raphael | Russin et al., 2022 | [A neural network model of continual learning with cognitive control](https://arxiv.org/pdf/2202.04773.pdf) | 
 |03/28| Miles | Solin, Tamir, & Verma (2021), Vahdat, Kreis, & Kautz (2021), Song et al. (2021) | Practice Qual: [Scalable Inference in SDEs by Direct Matching of the FPK Equation](https://arxiv.org/abs/2110.15739), [Score-based Generative Modeling in Latent Space](https://arxiv.org/abs/2106.05931), [Score-Based Generative Modeling Through Stochastic Differential Equations](https://arxiv.org/abs/2011.13456)|
-|04/04| Pranjal | Bordelon and Pehlevan, 2022 | [Population codes enable learning from few examples by shaping inductive bias](https://www.biorxiv.org/content/10.1101/2021.03.30.437743v3) |
+|04/04| Pranjal | Bordelon & Pehlevan (2022) | [Population codes enable learning from few examples by shaping inductive bias](https://www.biorxiv.org/content/10.1101/2021.03.30.437743v3) |
 |04/11| Daniela | | |
 |04/18| Na Young | | |
 |04/25| Yule | | |
