@@ -19,4 +19,4 @@ Welcome to the P[&lambda;]ab wiki!
 |04/04| Pranjal | Bordelon & Pehlevan (2022) | [Population codes enable learning from few examples by shaping inductive bias](https://www.biorxiv.org/content/10.1101/2021.03.30.437743v3) |
 |04/11| Daniela | De Bortoli et al. (2021) | [Diffusion Schrodinger Bridges with Applications to Score-Based Generative Modeling](https://arxiv.org/abs/2106.01357)|
 |04/18| Na Young | Practice Talk | |
-|04/25| Yule | | |
+|04/25| Yule | Mitochondria are the Powerhouse of the Cell | |
