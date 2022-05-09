@@ -10,8 +10,8 @@ Welcome to the P[&lambda;]ab wiki!
 |05/30| Raphael | | |
 |06/06| Trevor | | |
 |06/13| Achint | | |
-|06/20| Kevin | | |
+|06/20| Pranjal | | |
 |06/27| Anne | | |
-|07/04| Pranjal | | |
+|07/04| Kevin | | |
 |07/11| Daniella | | |
 |07/18| Undergradstravaganza? | | |
