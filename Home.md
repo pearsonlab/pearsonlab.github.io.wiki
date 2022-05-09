@@ -7,11 +7,11 @@ Welcome to the P[&lambda;]ab wiki!
 |05/09| Seth | Ashwood et al | [Mice alternate between discrete strategies during perceptual decision-making](https://www.nature.com/articles/s41593-021-01007-z)|
 |05/16| Liz | | |
 |05/23| Miles | | GAUSSIAN PROCESS VAE WOWOWOWOWOWOWOW |
-|05/30| Anne | | |
+|05/30| Raphael | | |
 |06/06| Trevor | | |
 |06/13| Achint | | |
 |06/20| Kevin | | |
-|06/27| Raphael | | |
+|06/27| Anne | | |
 |07/04| Pranjal | | |
 |07/11| Daniella | | |
 |07/18| Undergradstravaganza? | | |
