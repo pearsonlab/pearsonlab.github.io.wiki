@@ -13,5 +13,5 @@ Welcome to the P[&lambda;]ab wiki!
 |06/20| Pranjal | | |
 |06/27| Anne | | |
 |07/04| Kevin | | |
-|07/11| Daniella | | |
+|07/11| Daniela | | |
 |07/18| Undergradstravaganza? | | |
