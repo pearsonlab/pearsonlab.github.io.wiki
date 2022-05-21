@@ -9,7 +9,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/23| Miles | Casale et al 2018, Jazbec et al. 2020,Fortuin et al. 2020| GAUSSIAN PROCESS VAE WOWOWOWOWOWOWOW: [Gaussian Process Prior Variational Autoencoders](https://arxiv.org/abs/1810.11738), [Scalable Gaussian Process Variational Autoencoders](https://arxiv.org/abs/2010.13472), [GP-VAE: Deep Probabilistic Time Series Imputation](https://proceedings.mlr.press/v108/fortuin20a.html) |
 |05/30| Raphael | | |
 |06/06| Trevor | | |
-|06/13| Achint | | |
+|06/13| Achint |Lowe et al |[Complex-Valued Autoencoders for Object Discovery](https://arxiv.org/pdf/2204.02075.pdf) |
 |06/20| Pranjal | | |
 |06/27| Anne | | |
 |07/04| Kevin | | |
