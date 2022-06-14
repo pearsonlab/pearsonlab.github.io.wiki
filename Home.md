@@ -13,8 +13,8 @@ Welcome to the P[&lambda;]ab wiki!
 |06/20| Juneteenth holiday | | |
 |06/27| Achint |Lowe et al, Lin et al |[Complex-Valued Autoencoders for Object Discovery](https://arxiv.org/pdf/2204.02075.pdf), [Variational Interpretable Learning from Multi-view Data](https://arxiv.org/pdf/2202.13503.pdf) | 
 |07/04| 4th of July | | |
-|07/11| Pranjal | Mudrik et al. 2022, Song et al. 2022 |[Decomposed Linear Dynamical Systems (dLDS) for learning the latent components of neural dynamics](https://arxiv.org/abs/2206.02972); [Modeling and Inference Methods for Switching Regime-Dependent Dynamical Systems with Multiscale Neural Observations](https://www.biorxiv.org/content/10.1101/2022.06.09.494416v1) |
+|07/11| Daniela | | |
 |07/18| Anne | | |
 |07/25| Kevin | | |
-|08/01| Daniela | | |
+|08/01| Pranjal | Mudrik et al. 2022, Song et al. 2022 |[Decomposed Linear Dynamical Systems (dLDS) for learning the latent components of neural dynamics](https://arxiv.org/abs/2206.02972); [Modeling and Inference Methods for Switching Regime-Dependent Dynamical Systems with Multiscale Neural Observations](https://www.biorxiv.org/content/10.1101/2022.06.09.494416v1) |
 |08/08| Undergradstravaganza? | | | 
