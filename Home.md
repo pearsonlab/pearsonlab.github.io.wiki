@@ -10,9 +10,10 @@ Welcome to the P[&lambda;]ab wiki!
 |05/30| Memorial Day | | |
 |06/06| Trevor | | |
 |06/13| Raphael | Flesch et al., 2022 | [Orthogonal representations for robust context dependent task performance in brains and neural networks](https://www.cell.com/neuron/pdf/S0896-6273(22)00005-8.pdf) |
-|06/20| Achint |Lowe et al, Lin et al |[Complex-Valued Autoencoders for Object Discovery](https://arxiv.org/pdf/2204.02075.pdf), [Variational Interpretable Learning from Multi-view Data](https://arxiv.org/pdf/2202.13503.pdf) |
+|06/20| Juneteenth holiday | | |
 |06/27| Pranjal | | |
-|07/04| Anne | | |
-|07/11| Kevin | | |
-|07/18| Daniela | | |
-|07/25| Undergradstravaganza? | | |
+|07/04| Achint |Lowe et al, Lin et al |[Complex-Valued Autoencoders for Object Discovery](https://arxiv.org/pdf/2204.02075.pdf), [Variational Interpretable Learning from Multi-view Data](https://arxiv.org/pdf/2202.13503.pdf) |
+|07/11| Anne | | |
+|07/18| Kevin | | |
+|07/25| Daniela | | |
+|08/01| Undergradstravaganza? | | |
