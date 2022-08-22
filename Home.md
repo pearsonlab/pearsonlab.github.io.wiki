@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/08| Anne | | [Efficient decoding of large-scale neural population responses with Gaussian-process multiclass regression](https://www.biorxiv.org/content/10.1101/2021.08.26.457795v3) | 
 |08/15| Kevin | Mitra Javadzadeh & Sonja B. Hofer | [Dynamic causal communication channels between neocortical areas](https://www.cell.com/neuron/fulltext/S0896-6273(22)00452-4?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0896627322004524%3Fshowall%3Dtrue) |
 |08/22| Liz | Jia et al. 2022 | [Selfee, self-supervised features extraction of animal behaviors](https://elifesciences.org/articles/76218)|
-|08/29| Miles | | |
+|08/29| Miles | Meeeeee | Project updates and questions |
 |09/05| Labor Day | | |
 |09/12| Trevor | | |
 |09/19| Raphael | | |
