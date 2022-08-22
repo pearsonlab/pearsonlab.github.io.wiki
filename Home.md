@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/01| Pranjal | Mudrik, Chen, et al. 2022; Song et al. 2022 |[Decomposed Linear Dynamical Systems (dLDS) for learning the latent components of neural dynamics](https://arxiv.org/abs/2206.02972); [Modeling and Inference Methods for Switching Regime-Dependent Dynamical Systems with Multiscale Neural Observations](https://www.biorxiv.org/content/10.1101/2022.06.09.494416v1) |
 |08/08| Anne | | [Efficient decoding of large-scale neural population responses with Gaussian-process multiclass regression](https://www.biorxiv.org/content/10.1101/2021.08.26.457795v3) | 
 |08/15| Kevin | Mitra Javadzadeh & Sonja B. Hofer | [Dynamic causal communication channels between neocortical areas](https://www.cell.com/neuron/fulltext/S0896-6273(22)00452-4?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0896627322004524%3Fshowall%3Dtrue) |
-|08/22| Liz | | |
+|08/22| Liz | Jia et al. | [Selfee, self-supervised features extraction of animal behaviors](https://elifesciences.org/articles/76218)|
 |08/29| Miles | | |
 |09/05| Labor Day | | |
 |09/12| Trevor | | |
