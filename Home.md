@@ -23,7 +23,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/29| Miles | Meeeeee | Project updates and questions |
 |09/05| Labor Day | | |
 |09/12| Trevor | | |
-|09/19| Raphael | | |
+|09/19| Raphael | Meeeee | Project updates and questions |
 |09/26| Achint | | |
 |10/03| Daniela | | |
 |10/10| Seth | | |
