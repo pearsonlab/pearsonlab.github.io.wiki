@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/08| Anne | | [Efficient decoding of large-scale neural population responses with Gaussian-process multiclass regression](https://www.biorxiv.org/content/10.1101/2021.08.26.457795v3) | 
 |08/15| Kevin | Mitra Javadzadeh & Sonja B. Hofer | [Dynamic causal communication channels between neocortical areas](https://www.cell.com/neuron/fulltext/S0896-6273(22)00452-4?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0896627322004524%3Fshowall%3Dtrue) |
 |08/22| Liz | Jia et al. 2022 | [Selfee, self-supervised features extraction of animal behaviors](https://elifesciences.org/articles/76218)|
-|08/29| Miles | Me + Van den Oord et al. (2018), Tian et al. (2021) | Project updates, similarity based learning ([Representation learning with contrastive predictive coding](https://arxiv.org/abs/1807.03748), [Understanding self-supervised learning dynamics without contrastive pairs](https://arxiv.org/abs/2102.06810))|
+|08/29| Miles | Me + Van den Oord et al. (2018), Chen & He (2020), Tian et al. (2021) | Project updates, similarity based learning ([Representation learning with contrastive predictive coding](https://arxiv.org/abs/1807.03748), [Exploring simple siamese representation learning](https://arxiv.org/abs/2011.10566) [Understanding self-supervised learning dynamics without contrastive pairs](https://arxiv.org/abs/2102.06810))|
 |09/05| Labor Day | | |
 |09/12| Trevor | | |
 |09/19| Raphael | Meeeee | Project updates and questions |
