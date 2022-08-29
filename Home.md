@@ -25,8 +25,8 @@ Welcome to the P[&lambda;]ab wiki!
 |09/12| Trevor | | |
 |09/19| Raphael | Meeeee | Project updates and questions |
 |09/26| Achint | | |
-|10/03| Daniela | | |
+|10/03| Kevin | | |
 |10/10| Seth | | |
 |10/17| Pranjal | | |
 |10/24| Anne | | |
-|10/30| Kevin | | |
+|10/30| Daniela | Me + Some other folks | Prelim Oral Practice! |
