@@ -1,6 +1,6 @@
 Welcome to the P[&lambda;]ab wiki!
 
-# Lab Meeting Schedule Summer 2022
+# Lab Meeting Schedule Fall 2022
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
