@@ -8,8 +8,8 @@ Welcome to the P[&lambda;]ab wiki!
 |08/29| Miles | Me + Chen et al. (2020), Chen & He (2020), Tian et al. (2021) | Project updates, similarity based learning ([Representation learning with contrastive predictive coding](https://arxiv.org/abs/1807.03748), [Exploring simple siamese representation learning](https://arxiv.org/abs/2011.10566) [Understanding self-supervised learning dynamics without contrastive pairs](https://arxiv.org/abs/2102.06810))|
 |09/05| Labor Day | | |
 |09/12| Trevor | myself | Committee Meeting Practice |
-|09/19| Raphael | Meeeee | Project updates and questions |
-|09/26| Achint | | |
+|09/19| John | all of you | talk practice | 
+|09/26| Raphael | Meeeee | Project updates and questions |
 |10/03| Kevin | | |
 |10/10| Seth | | |
 |10/17| Pranjal | | |
