@@ -10,8 +10,8 @@ Welcome to the P[&lambda;]ab wiki!
 |09/12| Trevor | myself | Committee Meeting Practice |
 |09/19| John | all of you | talk practice | 
 |09/26| Raphael | Meeeee | Project updates and questions |
-|10/03| Kevin | | |
-|10/10| Seth | | |
-|10/17| Pranjal | | |
-|10/24| Anne | | |
+|10/03| quick meeting, then walk to talk in 301 Bryan at 3:30| Arjun Bharioke | |
+|10/10| Kevin | | |
+|10/17| Seth | | |
+|10/24| Pranjal | | |
 |10/30| Daniela | Me + Some other folks | Prelim Oral Practice! |
