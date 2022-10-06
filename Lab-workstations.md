@@ -7,6 +7,6 @@
 |gungnir / ccn-pearson-3      | In lab     |  8-core i7-7700K     | GTX 1080 Ti       | Daniela, Achint |             |
 |volant / ccn-pearson-4       | off-campus (temporary) | 14-core i9-7940X     | Titan Xp          | Anne            |             |
 |yawarakai-te / ccn-pearson-5 | In lab       | 14-core i9-7940X     | GTX 1080 Ti       | Miles, Seth     |
-|fragarach                    | off-campus (temporary) | 18-core i9-9980XE    | RTX 3090          | Anne            |             |
+|fragarach                    | In Naumann lab | 18-core i9-9980XE    | RTX 3090          | Anne            |             |
 |kladenets                    | In lab | 18-core i9-9980XE    | 2× RTX 2080 Ti    | Daniela, Anne         |             |
 
