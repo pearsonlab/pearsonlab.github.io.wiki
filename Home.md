@@ -12,7 +12,7 @@ Welcome to the P[&lambda;]ab wiki!
 |09/26| Raphael | Meeeee | Project updates and questions |
 |10/03| quick meeting, then walk to talk in 301 Bryan at 3:30| Arjun Bharioke | |
 |10/10|Fall Break | | |
-|10/17| Seth | | |
-|10/24| Pranjal | | |
+|10/17| Pranjal | | |
+|10/24| Seth | | |
 |10/31| Daniela | Me + Some other folks | Prelim Oral Practice! |
 | 11/7 | Kevin | | |
