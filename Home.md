@@ -9,7 +9,7 @@ Welcome to the P[&lambda;]ab wiki!
 |09/05| Labor Day | | |
 |09/12| Trevor | myself | Committee Meeting Practice |
 |09/19| John | all of you | talk practice | 
-|09/26| Raphael | Meeeee | Project updates and questions |
+|09/26| Raphael | Me | Project updates/ideas for modeling cognitive stability-flexibility |
 |10/03| quick meeting, then walk to talk in 301 Bryan at 3:30| Arjun Bharioke | |
 |10/10|Fall Break | | |
 |10/17| Pranjal | Triplett et al., 2022 | [Rapid learning of neural circuitry from holographic ensemble stimulation enabled by model-based compressed sensing](https://www.biorxiv.org/content/10.1101/2022.09.14.507926v1)|
