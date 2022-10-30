@@ -15,4 +15,4 @@ Welcome to the P[&lambda;]ab wiki!
 |10/17| Pranjal | Triplett et al., 2022 | [Rapid learning of neural circuitry from holographic ensemble stimulation enabled by model-based compressed sensing](https://www.biorxiv.org/content/10.1101/2022.09.14.507926v1)|
 |10/24| Seth | Ebitz et al. x2 | [Exploration Disrupts Choice-Predictive Signals and Alters Dynamics in Prefrontal Cortex](https://www.cell.com/neuron/abstract/S0896-6273(17)31130-3), [Rules warp feature encoding in decision-making circuits](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000951) |
 |10/31| Daniela | Me + Some other folks | Prelim Oral Practice! |
-| 11/7 | Kevin | | |
+| 11/7 | Na Young | | Dissertation Practice |
