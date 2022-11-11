@@ -16,3 +16,4 @@ Welcome to the P[&lambda;]ab wiki!
 |10/24| Seth | Ebitz et al. x2 | [Exploration Disrupts Choice-Predictive Signals and Alters Dynamics in Prefrontal Cortex](https://www.cell.com/neuron/abstract/S0896-6273(17)31130-3), [Rules warp feature encoding in decision-making circuits](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000951) |
 |10/31| Daniela | Me + Some other folks | Prelim Oral Practice! |
 | 11/7 | Na Young | | Dissertation Practice (2pm) |
+| 11/14 | John | | Soft skills for theorists |
