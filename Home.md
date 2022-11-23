@@ -17,3 +17,7 @@ Welcome to the P[&lambda;]ab wiki!
 |10/31| Daniela | Me + Some other folks | Prelim Oral Practice! |
 | 11/7 | Na Young | | Dissertation Practice (2pm) |
 | 11/14 | John | | Soft skills for theorists |
+| 11/21 | Na Young | | Dissertation Celebration! |
+| 11/28 | Liz | | |
+| 12/05 | Kevin | | |
+| 12/12 | Miles | | |
