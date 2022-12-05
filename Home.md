@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/14 | John | | Soft skills for theorists |
 | 11/21 | Na Young | | Dissertation Celebration! |
 | 11/28 | Liz | | |
-| 12/05 | Kevin | | |
+| 12/05 | Kevin | Peter Dayan | [Metacognitive Information Theory](https://psyarxiv.com/azujr/) |
 | 12/12 | Miles | | |
 | 12/19 | Achint | | |
 | 12/26 | Boxing Day | | Boxing, presumably |
