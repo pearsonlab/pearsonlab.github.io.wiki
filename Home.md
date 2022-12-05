@@ -20,6 +20,6 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/21 | Na Young | | Dissertation Celebration! |
 | 11/28 | Liz | | |
 | 12/05 | Kevin | Peter Dayan | [Metacognitive Information Theory](https://psyarxiv.com/azujr/) |
-| 12/12 | Miles | | |
+| 12/12 | Miles | Leeb and Bauer and Besserve and Sch&ouml;lkopf and | [Exploring the Latent Space of Autoencoders with Interventional Assays] (https://arxiv.org/abs/2106.16091) |
 | 12/19 | Achint | | |
 | 12/26 | Boxing Day | | Boxing, presumably |
