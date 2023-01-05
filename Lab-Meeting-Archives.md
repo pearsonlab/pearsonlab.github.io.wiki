@@ -16,7 +16,7 @@
 | 11/7 | Na Young | | Dissertation Practice (2pm) |
 | 11/14 | John | | Soft skills for theorists |
 | 11/21 | Na Young | | Dissertation Celebration! |
-| 11/28 | Liz | | |
+| 11/28 | Liz | Various | Thanksgiving Dinner Table Conversations: Equality in STEM |
 | 12/05 | Kevin | Peter Dayan | [Metacognitive Information Theory](https://psyarxiv.com/azujr/) |
 | 12/12 | Na Young | Dr. Na Young | Career Session!! Transition to theoretical/computational neuro! |
 | 12/19 | Everyone was gone | | |
