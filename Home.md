@@ -11,6 +11,6 @@ Welcome to the P[&lambda;]ab wiki!
 |02/06| Raphael | | |
 |02/13| Pranjal | | |
 |02/20| Seth | | |
-|02/27| Daniella | | |
+|02/27| Daniela | | |
 |03/06| Kevin | | |
 |03/13| Spring Break | | |
