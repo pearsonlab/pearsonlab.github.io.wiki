@@ -4,13 +4,13 @@ Welcome to the P[&lambda;]ab wiki!
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-|01/09| Achint | | |
+|01/09| Seth | Me! | Research update |
 |01/16| MLK Day | |
 |01/23| Miles | | |
 |01/30| Trevor | | |
 |02/06| Raphael | | |
 |02/13| Pranjal | | |
-|02/20| Seth | | |
-|02/27| Daniela | | |
-|03/06| Kevin | | |
+|02/20| Daniela | | |
+|02/27| Kevin | | |
+|03/06|  | | |
 |03/13| Spring Break | | |
