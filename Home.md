@@ -6,7 +6,7 @@ Welcome to the P[&lambda;]ab wiki!
 | ---- | --------- | ----- | ----- |
 |01/09| Seth | Me! | Research update |
 |01/16| MLK Day | |
-|01/23| Miles | ALSO me! | Research update |
+|01/23| Miles | ALSO me! | Research update ALSO |
 |01/30| Trevor | | |
 |02/06| Raphael | | |
 |02/13| Pranjal | | |
