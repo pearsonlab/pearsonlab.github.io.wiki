@@ -4,7 +4,7 @@
 | ----                        | ---------              |  -----               | -----          | -----           | -----       | 
 |blacksword / ccn-pearson-1   | In lab       | 16-core i7-5960X     |  GTX TITAN X    | ? |    |
 |mjolnir / ccn-pearson-2      | Bryan 101             |  8-core i7-6700K     | Titan X, GTX 1080 | Pranjal         |             |
-|gungnir / ccn-pearson-3      | In lab     |  8-core i7-7700K     | GTX 1080 Ti       | Daniela, Achint |             |
+|gungnir / ccn-pearson-3      | In lab     |  8-core i7-7700K     | GTX 1080 Ti       | Daniela |             |
 |nb-pearson-vorpal | Bryan 101 | 14-core i9-7940X     | Titan Xp          | Anne, (Liz?) |             |
 |yawarakai-te / ccn-pearson-5 | In lab       | 14-core i9-7940X     | GTX 1080 Ti       | Miles, Seth     |
 |nb-pearson-fragarach                    | Bryan 101 | 18-core i9-9980XE    | RTX 3090          |             |             |
