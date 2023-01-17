@@ -1,13 +1,13 @@
 # Pearson Lab High-Performance Workstations
 
-| Name(s)                     | Physical Location      | CPUs                 | GPUs           | Current User(s) | Other Notes |
-| ----                        | ---------              |  -----               | -----          | -----           | -----       | 
-|blacksword / ccn-pearson-1   | In lab       | 16-core i7-5960X     |  GTX TITAN X    | ? |    |
-|mjolnir / ccn-pearson-2      | Bryan 101             |  8-core i7-6700K     | Titan X, GTX 1080 | Pranjal         |             |
-|gungnir / ccn-pearson-3      | In lab     |  8-core i7-7700K     | GTX 1080 Ti       | Daniela |             |
-|nb-pearson-vorpal | Bryan 101 | 14-core i9-7940X     | Titan Xp          | Anne, (Liz?) |             |
-|yawarakai-te / ccn-pearson-5 | In lab       | 14-core i9-7940X     | GTX 1080 Ti       | Miles, Seth     |
-|nb-pearson-fragarach                    | Bryan 101 | 18-core i9-9980XE    | RTX 3090          |             |             |
-|nb-pearson-kladenets                    | Bryan 101 | 18-core i9-9980XE    | 2× RTX 2080 Ti    | improv team, Daniela, (Liz?)         |             |
-|nb-pearson-ame-no-habakiri                   | Bryan 101 | 16-core i9-12900KS    | RTX 3090 Ti          | Trevor            |             |
-
+| Name(s)                     | Physical Location | CPUs                 | GPUs              | Current User(s)    | Other Notes |
+| ----                        | ---------         |  -----               | -----             | -----              | -----       | 
+|blacksword / ccn-pearson-1   | Bryan 101         | 16-core i7-5960X     | GTX TITAN X       | ?                  |             |
+|mjolnir / ccn-pearson-2      | Bryan 101         |  8-core i7-6700K     | Titan X, GTX 1080 | Pranjal            |             |
+|gungnir / ccn-pearson-3      | Bryan 101         |  8-core i7-7700K     | GTX 1080 Ti       | Daniela            |             |
+|nb-pearson-vorpal            | Bryan 101         | 14-core i9-7940X     | Titan Xp          | Anne, (Liz?)       |             |
+|yawarakai-te / ccn-pearson-5 | Bryan 101         | 14-core i9-7940X     | GTX 1080 Ti       | Miles, Seth        |             |
+|nb-pearson-fragarach         | Bryan 101         | 18-core i9-9980XE    | RTX 3090          | Pranjal?           |             |
+|nb-pearson-kladenets         | Bryan 101         | 18-core i9-9980XE    | 2× RTX 2080 Ti    | improv team, Daniela, (Liz?)  |  |      
+|nb-pearson-ame-no-habakiri   | Bryan 101         | 16-core i9-12900KS   | RTX 3090 Ti       | Trevor             |             |
+|nb-pearson-trishula          | Bryan 101         | 16-core i9-12900KS   | RTX 3090 Ti       | Pranjal            |             | 
