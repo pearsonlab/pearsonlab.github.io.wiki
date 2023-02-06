@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/16| MLK Day | |
 |01/23| Miles | ALSO me! | Research update ALSO |
 |01/30| Trevor | | |
-|02/06| Raphael | Rmus et al., 2022 | Choice Type Impacts Human Reinforcement Learning |
+|02/06| Raphael | Rmus, Zou, & Collins, 2022 | Choice Type Impacts Human Reinforcement Learning |
 |02/13| Pranjal | | |
 |02/20| Daniela | | |
 |02/27| Kevin | | |
