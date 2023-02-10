@@ -9,7 +9,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/23| Miles | ALSO me! | Research update ALSO |
 |01/30| Trevor | | |
 |02/06| Raphael | Rmus, Zou, & Collins, 2022 | Choice Type Impacts Human Reinforcement Learning |
-|02/13| Pranjal | Markowitz, ...et al., Datta | [Spontaneous behaviour is structured by reinforcement without explicit reward](https://www.nature.com/articles/s41586-022-05611-2) |
+|02/13| Pranjal | Markowitz, ..., Datta, 2023 | [Spontaneous behaviour is structured by reinforcement without explicit reward](https://www.nature.com/articles/s41586-022-05611-2) |
 |02/20| Daniela | | |
 |02/27| Kevin | | |
 |03/06|  | | |
