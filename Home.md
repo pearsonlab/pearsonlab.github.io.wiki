@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/30| Trevor | | |
 |02/06| Raphael | Rmus, Zou, & Collins, 2022 | Choice Type Impacts Human Reinforcement Learning |
 |02/13| Pranjal | Markowitz, ..., Datta, 2023 | [Spontaneous behaviour is structured by reinforcement without explicit reward](https://www.nature.com/articles/s41586-022-05611-2) |
-|02/20| Daniela | Neklyudov, Brekelmas, Severo & Makhzani, 2022| [Action Matching: Learning Stochastic Dynamics from Samples](https://arxiv.org/pdf/2210.06662.pdf) |
+|02/20| Daniela | Nair et al., 2023| [An approximate line attractor in the hypothalamus encodes an aggressive state](https://www.sciencedirect.com/science/article/pii/S0092867422014714) |
 |02/27| Kevin | | |
 |03/06|  | | |
 |03/13| Spring Break | | |
