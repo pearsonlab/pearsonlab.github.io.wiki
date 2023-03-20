@@ -18,9 +18,10 @@ Welcome to the P[&lambda;]ab wiki!
 |03/27| Labwide Research Roundup! | | |
 |04/03| Trevor | | |
 |04/10| Yaohui Ding | | |
-|04/17| Pranjal | | |
-|04/24| Daniela | | |
+|04/17| Raphael | | |
+|04/24| Pranjal | | |
 |05/01| Miles | | |
-|05/01| Kevin | | |
-|05/08| Seth | | |
-|05/15| Liz | | |
+|05/08| Daniela | | |
+|05/15| Kevin | | |
+|05/22| Seth | | |
+|05/29| Liz | |
