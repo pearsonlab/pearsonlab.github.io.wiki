@@ -15,11 +15,12 @@ Welcome to the P[&lambda;]ab wiki!
 |03/06| Seth | Various and sundry | [The Sad Truth about Happiness Scales](https://www.journals.uchicago.edu/doi/full/10.1086/701679?mobileUi=0); [How Threatening Are Transformations of Happiness Scales to Subjective Wellbeing Research?](https://www.iza.org/publications/dp/13905/how-threatening-are-transformations-of-happiness-scales-to-subjective-wellbeing-research); [The scientific value of numerical measures of human feelings](https://www.pnas.org/doi/10.1073/pnas.2210412119) |
 |03/13| Spring Break | | |
 |03/20| Liz | | |
-|03/27| Miles | | |
+|03/27| Labwide Research Roundup! | | |
 |04/03| Trevor | | |
-|04/10| Raphael | | |
+|04/10| Yaohui Ding | | |
 |04/17| Pranjal | | |
 |04/24| Daniela | | |
+|05/01| Miles | | |
 |05/01| Kevin | | |
 |05/08| Seth | | |
 |05/15| Liz | | |
