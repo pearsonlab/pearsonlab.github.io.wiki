@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 |04/10| Yaohui Ding | | |
 |04/17| Raphael | | |
 |04/24| Pranjal | | |
-|05/01| Miles | | |
+|05/01| Miles | Me! | Practice Prelim Presentation (P^3) |
 |05/08| Daniela | | |
 |05/15| Kevin | | |
 |05/22| Seth | | |
