@@ -7,7 +7,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/09| Seth | Me! | Research update |
 |01/16| MLK Day | |
 |01/23| Miles | ALSO me! | Research update ALSO |
-|01/30| Trevor | | |
+|01/30| Trevor |Sylwestrak EL et al, 2022 |[Cell-type-specific population dynamics of diverse reward computations](https://pubmed.ncbi.nlm.nih.gov/36113428/) |
 |02/06| Raphael | Rmus, Zou, & Collins, 2022 | Choice Type Impacts Human Reinforcement Learning |
 |02/13| Pranjal | Markowitz, ..., Datta, 2023 | [Spontaneous behaviour is structured by reinforcement without explicit reward](https://www.nature.com/articles/s41586-022-05611-2) |
 |02/20| Daniela | Nair et al., 2023| [An approximate line attractor in the hypothalamus encodes an aggressive state](https://www.sciencedirect.com/science/article/pii/S0092867422014714) |
