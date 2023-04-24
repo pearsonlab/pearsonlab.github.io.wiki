@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 |04/03| Trevor |Ana M.G. Manea, Anna Zilverstand, Benjamin Hayden, Jan Zimmermann |[Neural timescales reflect behavioral demands in freely moving rhesus macaques](https://www.biorxiv.org/content/10.1101/2023.03.27.534470v1) |
 |04/10| Yaohui Ding | | Some Methodological Considerations on the Application of PLS-DA to Task fMRI Data Classification |
 |04/17| Raphael | Jaffe, Poldrack, Schafer, & Bissett 2023 | [Modelling human behaviour in cognitive tasks with latent dynamical systems](https://www.nature.com/articles/s41562-022-01510-8) |
-|04/24| Pranjal | | |
+|04/24| Pranjal | A bunch | Something about sparsity |
 |05/01| Miles | Me! | Practice Prelim Presentation (P^3) |
 |05/08| Daniela | | |
 |05/15| Kevin | | |
