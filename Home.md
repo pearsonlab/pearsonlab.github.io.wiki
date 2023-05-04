@@ -21,7 +21,7 @@ Welcome to the P[&lambda;]ab wiki!
 |04/17| Raphael | Jaffe, Poldrack, Schafer, & Bissett 2023 | [Modelling human behaviour in cognitive tasks with latent dynamical systems](https://www.nature.com/articles/s41562-022-01510-8) |
 |04/24| Pranjal | A bunch | Something about sparsity |
 |05/01| Miles | Me! | Practice Prelim Presentation (P^3) |
-|05/08| Daniela | Welling et al., 2023 | Latent Traversals in Generative Models as Potential Flows |
+|05/08| Daniela | Welling et al., 2023 | [Latent Traversals in Generative Models as Potential Flows](https://arxiv.org/pdf/2304.12944.pdf) |
 |05/15| Seth | | |
 |05/22| Kevin | | |
 |05/29| Liz | |
