@@ -2,7 +2,6 @@
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-
 |01/09| Seth | Me! | Research update |
 |01/16| MLK Day | |
 |01/23| Miles | ALSO me! | Research update ALSO |
