@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |06/12| Research roundup | Group 1 | |
 |06/19| Juneteenth | | |
 |06/26| Research roundup | Group 2 | |
-|07/03| Independence Day | | |
+|07/03| July 4th (-1) | | |
 |07/10| Research roundup | Group 1 | |
 |07/17| Liz | | |
 |07/24| Research roundup | Group 2 | |
