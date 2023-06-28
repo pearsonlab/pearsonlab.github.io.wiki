@@ -12,5 +12,6 @@ Welcome to the P[&lambda;]ab wiki!
 |06/26| Research roundup | Group 2 | |
 |07/03| July 4th (-1) | | |
 |07/10| Research roundup | Group 1 | |
-|07/17| Liz | | |
+|07/17| Maria & Sangkyu | | |
 |07/24| Research roundup | Group 2 | |
+|07/31| Liz | |
