@@ -18,4 +18,4 @@ Welcome to the P[&lambda;]ab wiki!
 
 Group 1 $\coloneqq$ {David, Liz, Scott, Pranjal, Seth, Yang}
 
-Group 2 $:=$ {Daniela, Kevin, Miles, Raphael, Shiyang, Trevor}
+Group 2 $\coloneqq$ {Daniela, Kevin, Miles, Raphael, Shiyang, Trevor}
