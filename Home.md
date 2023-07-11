@@ -17,4 +17,5 @@ Welcome to the P[&lambda;]ab wiki!
 |07/31| Liz | |
 
 Group 1 := {David, Liz, Scott, Pranjal, Seth, Yang}
+
 Group 2 := {Daniela, Kevin, Miles, Raphael, Shiyang, Trevor}
