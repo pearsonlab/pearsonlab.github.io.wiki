@@ -10,8 +10,11 @@ Welcome to the P[&lambda;]ab wiki!
 |06/12| Research roundup | Group 1 | |
 |06/19| Juneteenth | | |
 |06/26| Research roundup | Group 2 | |
-|07/03| July 4th (-1) | | |
+|07/03| July (4-1)th | | |
 |07/10| Research roundup | Group 1 | |
 |07/17| Maria & Sangkyu | | |
 |07/24| Research roundup | Group 2 | |
 |07/31| Liz | |
+
+Group 1 := {David, Liz, Scott, Pranjal, Seth, Yang}
+Group 2 := {Daniela, Kevin, Miles, Raphael, Shiyang, Trevor}
