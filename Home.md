@@ -14,7 +14,11 @@ Welcome to the P[&lambda;]ab wiki!
 |07/10| Research roundup | Group 1 | |
 |07/17| Maria & Sangkyu | | |
 |07/24| Research roundup | Group 2 | |
-|07/31| Liz | |
+|07/31| Liz | | | 
+|08/07| Research roundup | Group 1 | |
+|08/14| | | |
+|08/21| Research roundup | Group 2 | |
+|08/28| | | |
 
 Group 1 $\coloneqq$ {David, Liz, Scott, Pranjal, Seth, Yang}
 
