@@ -14,7 +14,7 @@ Welcome to the P[&lambda;]ab wiki!
 |07/10| Research roundup | Group 1 | |
 |07/17| Maria & Sangkyu | | |
 |07/24| Research roundup | Group 2 | |
-|07/31| Liz | Toutounji et al., 2023 | [Learning the sound inventory of a complex vocal skill via an intrinsic reward] (https://www.biorxiv.org/content/10.1101/2022.09.27.509691v3.full.pdf)| 
+|07/31| Liz | Toutounji et al., 2023 | [Learning the sound inventory of a complex vocal skill via an intrinsic reward](https://www.biorxiv.org/content/10.1101/2022.09.27.509691v3.full.pdf)| 
 |08/07| Research roundup | Group 1 | |
 |08/14| Trevor |Anqi Zhang and co | [Ultraflexible endovascular probes for brain recording through micrometer-scale vasculature](https://www.science.org/doi/10.1126/science.adh3916) |
 |08/21| Research roundup | Group 2 | |
