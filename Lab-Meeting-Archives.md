@@ -12,7 +12,7 @@
 |02/27| Kevin | Ma, Sun & Zou (2023) | [A spectral method for assessing and combining multiple data visualizations](https://rdcu.be/c5ogw) |
 |03/06| Seth | Various and sundry | [The Sad Truth about Happiness Scales](https://www.journals.uchicago.edu/doi/full/10.1086/701679?mobileUi=0); [How Threatening Are Transformations of Happiness Scales to Subjective Wellbeing Research?](https://www.iza.org/publications/dp/13905/how-threatening-are-transformations-of-happiness-scales-to-subjective-wellbeing-research); [The scientific value of numerical measures of human feelings](https://www.pnas.org/doi/10.1073/pnas.2210412119) |
 |03/13| Spring Break | | |
-|03/20| Liz | | |
+|03/20| Liz | Me :) | Practice Student Seminar Talk |
 |03/27| Labwide Research Roundup! | | |
 |04/03| Trevor |Ana M.G. Manea, Anna Zilverstand, Benjamin Hayden, Jan Zimmermann |[Neural timescales reflect behavioral demands in freely moving rhesus macaques](https://www.biorxiv.org/content/10.1101/2023.03.27.534470v1) |
 |04/10| Yaohui Ding | | Some Methodological Considerations on the Application of PLS-DA to Task fMRI Data Classification |
