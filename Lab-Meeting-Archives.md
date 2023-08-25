@@ -28,7 +28,7 @@
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
-|08/22| Liz | Jia et al. 2022 | [Selfee, self-supervised features extraction of animal behaviors](https://elifesciences.org/articles/76218)|
+|08/22| Liz | Jia et al., 2022 | [Selfee, self-supervised features extraction of animal behaviors](https://elifesciences.org/articles/76218)|
 |08/29| Miles | Me + Chen et al. (2020), Chen & He (2020), Tian et al. (2021) | Project updates, similarity based learning ([Representation learning with contrastive predictive coding](https://arxiv.org/abs/1807.03748), [Exploring simple siamese representation learning](https://arxiv.org/abs/2011.10566) [Understanding self-supervised learning dynamics without contrastive pairs](https://arxiv.org/abs/2102.06810))|
 |09/05| Labor Day | | |
 |09/12| Trevor | myself | Committee Meeting Practice |
@@ -53,7 +53,7 @@
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |05/09| Seth | Ashwood et al | [Mice alternate between discrete strategies during perceptual decision-making](https://www.nature.com/articles/s41593-021-01007-z)|
-|05/16| Liz | Schneider, Lee, and Mathis | [Learnable latent embeddings for joint behavioral and neural analysis](https://arxiv.org/pdf/2204.00673.pdf)|
+|05/16| Liz | Schneider, Lee, and Mathis, 2022 | [Learnable latent embeddings for joint behavioral and neural analysis](https://arxiv.org/pdf/2204.00673.pdf)|
 |05/23| Miles | Casale et al 2018, Jazbec et al. 2020,Fortuin et al. 2020| GAUSSIAN PROCESS VAE WOWOWOWOWOWOWOW: [Gaussian Process Prior Variational Autoencoders](https://arxiv.org/abs/1810.11738), [Scalable Gaussian Process Variational Autoencoders](https://arxiv.org/abs/2010.13472), [GP-VAE: Deep Probabilistic Time Series Imputation](https://proceedings.mlr.press/v108/fortuin20a.html) |
 |05/30| Memorial Day | | |
 |06/06| Trevor | | |
