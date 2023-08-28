@@ -15,7 +15,7 @@ Welcome to the P[&lambda;]ab wiki!
 |10/23| Research roundup | Group 2 | |
 |10/30| Miles | | |
 |11/06| Research roundup | Group 1 | |
-|11/13| Daniella | | |
+|11/13| Daniela | | |
 |11/20| Thanksgiving break (starts Tuesday but who's counting?) | | |
 |11/27| Research roundup | Group 2 | |
 |12/04 | Seth | | |
