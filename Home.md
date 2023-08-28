@@ -21,6 +21,7 @@ Welcome to the P[&lambda;]ab wiki!
 |12/04 | Seth | | |
 |12/11| Research roundup | Group 1 | |
 |12/18| Kevin | | |
+|12/25| You there, student, what day is it today? | Why it's Christmas Day! | Bring me the biggest equation you can find! |
 
 Group 1 $\coloneqq$ {David, Liz, Scott, Pranjal, Seth, Yang}
 
