@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 |09/04| Labor Day | | |
 |09/11| David | Practice Talk | |
 |09/18| Research roundup | Group 1 | |
-|09/25| Scott |  | |
+|09/25| Scott | Timothy A. Krausz, Alison E. Comrie,Ari E. Kahn, Loren M. Frank,Nathaniel D. Daw, Joshua D. Berke |Dual credit assignment processes underlie dopamine signals in a complex spatial environment |
 |10/02| Research roundup | Group 2 | |
 |10/09| Raphael | | |
 |10/16| Research roundup | Group 1 | |
