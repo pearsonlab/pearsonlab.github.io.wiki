@@ -12,7 +12,7 @@ Welcome to the P[&lambda;]ab wiki!
 |10/02| Research roundup | Group 2 | |
 |10/09| Raphael | | |
 |10/16| Research roundup | Group 1 | |
-|10/23| Miles | | |
+|10/23| Miles | Duncker et al. | [Learning interpretable continuous-time models of latent stochastic dynamical systems] (https://proceedings.mlr.press/v97/duncker19a.html)|
 |10/30| Research roundup | Group 2 | |
 |11/06| Daniela | | |
 |11/13| Research roundup | Group 1 | |
