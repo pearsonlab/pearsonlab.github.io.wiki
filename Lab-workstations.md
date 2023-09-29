@@ -9,5 +9,5 @@
 |yawarakai-te / ccn-pearson-5 | Bryan 101         | 14-core i9-7940X     | GTX 1080 Ti       | Miles, Seth        |             |
 |nb-pearson-fragarach         | Bryan 101         | 18-core i9-9980XE    | RTX 3090          | Pranjal            |             |
 |nb-pearson-kladenets         | Bryan 101         | 18-core i9-9980XE    | 2× RTX 2080 Ti    | improv team, Daniela, (Liz?)  |  |      
-|nb-pearson-ame-no-habakiri   | Bryan 101         | 16-core i9-12900KS   | RTX 3090 Ti       | Trevor             |             |
-|nb-pearson-trishula          | Bryan 101         | 16-core i9-12900KS   | RTX 3090 Ti       | Pranjal            |             | 
+|nb-pearson-ame-no-habakiri   | Bryan 101         | 16-core i9-12900KS   | 2x RTX 3090 Ti       | Trevor             |             |
+|nb-pearson-trishula          | Bryan 101         | 16-core i9-12900KS   | 2x RTX 4090       | Pranjal            |             | 
