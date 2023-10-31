@@ -14,7 +14,7 @@ Welcome to the P[&lambda;]ab wiki!
 |10/16| Research roundup | Group 1 | |
 |10/23| Miles | Duncker et al. | [Learning interpretable continuous-time models of latent stochastic dynamical systems](https://proceedings.mlr.press/v97/duncker19a.html), bonus background: [Variational inference for diffusion processes](https://papers.nips.cc/paper_files/paper/2007/hash/818f4654ed39a1c147d1e51a00ffb4cb-Abstract.html), bonus foreground: [State estimation of a physical system with unknown governing equations](https://www.nature.com/articles/s41586-023-06574-8?WT.ec_id=NATURE-20231012&utm_source=nature_etoc&utm_medium=email&utm_campaign=20231012&sap-outbound-id=37B9CC46DCC46A2D17F034530957085A81A31D82)|
 |10/30| Research roundup | Group 2 | |
-|11/06| Daniela | Me + Bunch of other (much smarter) people | (Deep?) Dive into Diffusion Model's SDE-ODE ``duality"|
+|11/06| Daniela | Me + Bunch of other (much smarter) people | (Deep?) Dive into Diffusion Model's SDE-ODE "duality"|
 |11/13| Research roundup | Group 1 | |
 |11/20| Thanksgiving break (starts Tuesday but who's counting?) | | |
 |11/27| Seth | | |
