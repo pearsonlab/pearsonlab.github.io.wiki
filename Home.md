@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 |11/20| Thanksgiving break (starts Tuesday but who's counting?) | | |
 |11/27| Seth | | |
 |12/04| Research roundup | Group 2 | |
-|12/11| Kevin | | |
+|12/11| Kevin | Schulz et al. (2023) | [Metacognitive Computations for Information Search: Confidence in Control](https://www.biorxiv.org/content/10.1101/2021.03.01.433342v1) |
 |12/18| Research roundup | Group 1 | |
 |12/25| You there, student, what day is it today? | Why, Christmas Day! | Bring me the biggest equation you can find! |
 
