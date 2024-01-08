@@ -5,7 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |01/01| New Year's Day | The Inexorable Flow of Time _et al_ | |
-|01/08| Liz | Tang et al. | [Dynamic 1 behaviour restructuring mediates dopamine-dependent credit assignment](https://www.nature.com/articles/s41586-023-06941-5?WT.ec_id=NATURE-202312&sap-outbound-id=F0AD524E6E42DA444D80B9B9FF48BF00514D91A0)|
+|01/08| Liz | Tang et al. | [Dynamic behaviour restructuring mediates dopamine-dependent credit assignment](https://www.nature.com/articles/s41586-023-06941-5?WT.ec_id=NATURE-202312&sap-outbound-id=F0AD524E6E42DA444D80B9B9FF48BF00514D91A0)|
 |01/15| MLK Day | | |
 |01/22| Labstravaganza | Group 2 | |
 |01/29| Trevor | | |
