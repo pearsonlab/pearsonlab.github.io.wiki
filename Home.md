@@ -6,7 +6,7 @@ Welcome to the P[&lambda;]ab wiki!
 | ---- | --------- | ----- | ----- |
 |01/01| New Year's Day | The Inexorable Flow of Time _et al_ | |
 |01/08| Liz | Tang et al. | [Dynamic behaviour restructuring mediates dopamine-dependent credit assignment](https://www.nature.com/articles/s41586-023-06941-5?WT.ec_id=NATURE-202312&sap-outbound-id=F0AD524E6E42DA444D80B9B9FF48BF00514D91A0)|
-|01/15| MLK Day | Duong et al.| [Adaptive whitening in Neural populations with Gain-modulating Interneurons](https://proceedings.mlr.press/v202/duong23a/duong23a.pdf)|
+|01/15| MLK Day | | |
 |01/22| Labstravaganza | Group 2 | |
 |01/29| Trevor | Abbaspourazad et al. | [Dynamical flexible inference of nonlinear latent factors and structures in neural population activity](https://www.nature.com/articles/s41551-023-01106-1) |
 |02/05| Labstravaganza | Group 1 | |
