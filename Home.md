@@ -10,7 +10,7 @@ Welcome to the P[&lambda;]ab wiki!
 |01/22| Labstravaganza | Group 2 | |
 |01/29| Trevor | Abbaspourazad et al. | [Dynamical flexible inference of nonlinear latent factors and structures in neural population activity](https://www.nature.com/articles/s41551-023-01106-1) |
 |02/05| Labstravaganza | Group 1 | |
-|02/12| David | | |
+|02/12| David | Duong et al. | [Adaptive whitening of Neural populations by Gain-modulated Interneurons](https://proceedings.mlr.press/v202/duong23a/duong23a.pdf)|
 |02/19| Labstravaganza | Group 2 | |
 |02/26| Pranjal | | |
 |03/04| Labstravaganza | Group 1 | |
