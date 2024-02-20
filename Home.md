@@ -12,8 +12,7 @@ Welcome to the P[&lambda;]ab wiki!
 |02/05| Labstravaganza | Group 1 | |
 |02/12| David | Duong et al. | [Adaptive whitening of Neural populations by Gain-modulated Interneurons](https://proceedings.mlr.press/v202/duong23a/duong23a.pdf)|
 |02/19| Labstravaganza | Group 2 | |
-|02/26| Scott | Tsai et al. |[Multimodal Transformer for Unaligned Multimodal Language Sequences]
-(https://arxiv.org/pdf/1906.00295.pdf)|
+|02/26| Scott | Tsai et al. |Multimodal Transformer for Unaligned Multimodal Language Sequences (https://arxiv.org/pdf/1906.00295.pdf)|
 |03/04| Labstravaganza | Group 1 | |
 |03/11| Pranjal | | |
 |03/18| Labstravaganza | Group 2 | |
