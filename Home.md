@@ -13,17 +13,17 @@ Welcome to the P[&lambda;]ab wiki!
 |02/12| David | Duong et al. | [Adaptive whitening of Neural populations by Gain-modulated Interneurons](https://proceedings.mlr.press/v202/duong23a/duong23a.pdf)|
 |02/19| Labstravaganza | Group 2 | |
 |02/26| Scott | Tsai et al. |Multimodal Transformer for Unaligned Multimodal Language Sequences (https://arxiv.org/pdf/1906.00295.pdf)|
-|03/04| Labstravaganza | Group 1 | |
+|03/04| Cosyne | John, in Portugal | |
 |03/11| Pranjal | | |
-|03/18| Labstravaganza | Group 2 | |
+|03/18| Labstravaganza | Group 1 | |
 |03/25| Raphael | Me | Dissertation Presentation Run Through |
-|04/01| Labstravaganza | Group 1 | |
+|04/01| Labstravaganza | Group 2 | |
 |04/08| Miles | Timothy Doeyeon Kim et al. | [Flow-field inference from neural data using deep recurrent networks](https://www.biorxiv.org/content/10.1101/2023.11.14.567136v1.abstract?%3Fcollection=): similar to what I'm doing, but more specific |
-|04/15| Labstravaganza | Group 2 | |
+|04/15| Labstravaganza | Group 1 | |
 |04/22| Daniela | | |
-|04/29| Labstravaganza | Group 1 | |
+|04/29| Labstravaganza | Group 2 | |
 |05/06| Seth | | |
-|05/13| Labstravaganza | Group 2 | |
+|05/13| Labstravaganza | Group 1 | |
 
 Group 1 $\coloneqq$ {David, Liz, Scott, Pranjal, Seth, Yang}
 
