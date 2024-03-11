@@ -14,7 +14,7 @@ Welcome to the P[&lambda;]ab wiki!
 |02/19| Labstravaganza | Group 2 | |
 |02/26| Scott | Tsai et al. |Multimodal Transformer for Unaligned Multimodal Language Sequences (https://arxiv.org/pdf/1906.00295.pdf)|
 |03/04| Cosyne | John, in Portugal | |
-|03/11| Pranjal | | |
+|03/11| Pranjal | Me | Dissertation D: |
 |03/18| Labstravaganza | Group 1 | |
 |03/25| Raphael | Me | Dissertation Presentation Run Through |
 |04/01| Labstravaganza | Group 2 | |
