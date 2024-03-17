@@ -15,8 +15,8 @@ Welcome to the P[&lambda;]ab wiki!
 |02/26| Scott | Tsai et al. |Multimodal Transformer for Unaligned Multimodal Language Sequences (https://arxiv.org/pdf/1906.00295.pdf)|
 |03/04| Cosyne | John, in Portugal | |
 |03/11| Pranjal | Me | Dissertation D: |
-|03/18| Labstravaganza | Group 1 | |
-|03/25| Raphael | Me | Dissertation Presentation Run Through |
+|03/18| Raphael | Me | Dissertation Practice |
+|03/25| Labstravaganza | Group 1 | |
 |04/01| Labstravaganza | Group 2 | |
 |04/08| Miles | Timothy Doeyeon Kim et al. | [Flow-field inference from neural data using deep recurrent networks](https://www.biorxiv.org/content/10.1101/2023.11.14.567136v1.abstract?%3Fcollection=): similar to what I'm doing, but more specific |
 |04/15| Labstravaganza | Group 1 | |
