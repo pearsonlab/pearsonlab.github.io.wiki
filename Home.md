@@ -17,7 +17,7 @@ Welcome to the P[&lambda;]ab wiki!
 |03/11| Pranjal | Me | Dissertation D: |
 |03/18| Raphael | Me | Dissertation Practice |
 |03/25| Labstravaganza | Group 1 | |
-|04/01| Labstravaganza | Group 2 | |
+|04/01| Kevin | Him | Dissertation (actual) |
 |04/08| Miles | Timothy Doeyeon Kim et al. | [Flow-field inference from neural data using deep recurrent networks](https://www.biorxiv.org/content/10.1101/2023.11.14.567136v1.abstract?%3Fcollection=): similar to what I'm doing, but more specific |
 |04/15| Labstravaganza | Group 1 | |
 |04/22| Daniela | | |
