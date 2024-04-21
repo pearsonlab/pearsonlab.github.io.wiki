@@ -20,7 +20,7 @@ Welcome to the P[&lambda;]ab wiki!
 |04/01| Kevin | Him | Dissertation (actual) |
 |04/08| Miles | Timothy Doeyeon Kim et al. | [Flow-field inference from neural data using deep recurrent networks](https://www.biorxiv.org/content/10.1101/2023.11.14.567136v1.abstract?%3Fcollection=), [Poisson latent neural differential equations](https://pillowlab.princeton.edu/pubs/abs_Kim_ICML21.html): latent dynamical systems for spiking data |
 |04/15| Labstravaganza | Group 1 | |
-|04/22| Daniela | | |
+|04/22| Daniela | Kadkhodaie & Simoncelli, Kadkhodaie et al.| [Solving Linear Inverse Problems Using the Prior Implicit in a Denoiser](https://arxiv.org/abs/2007.13640), [Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations](https://arxiv.org/abs/2310.02557)|
 |04/29| Labstravaganza | Group 2 | |
 |05/06| Seth | | |
 |05/13| Labstravaganza | Group 1 | |
