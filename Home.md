@@ -22,7 +22,7 @@ Welcome to the P[&lambda;]ab wiki!
 |04/15| Labstravaganza | Group 1 | |
 |04/22| Daniela | Kadkhodaie & Simoncelli, Kadkhodaie et al.| [Solving Linear Inverse Problems Using the Prior Implicit in a Denoiser](https://arxiv.org/abs/2007.13640), [Generalization in Diffusion Models Arises from Geometry-Adaptive Harmonic Representations](https://arxiv.org/abs/2310.02557)|
 |04/29| Labstravaganza | Group 2 | |
-|05/06| Seth | | |
+|05/06| Seth | Polanía, Woodford, & Ruff | [Efficient coding of subjective value](https://www.nature.com/articles/s41593-018-0292-0) |
 |05/13| Labstravaganza | Group 1 | |
 
 Group 1 $\coloneqq$ {David, Liz, Scott, Pranjal, Seth, Yang}
