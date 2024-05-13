@@ -1,4 +1,4 @@
-#Spring 2024
+# Spring 2024
 
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
