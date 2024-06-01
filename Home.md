@@ -7,7 +7,7 @@ Welcome to the P[&lambda;]ab wiki!
 |05/13| Labstravaganza | Group 1 | |
 |05/20| GRC | | |
 |05/27| Memorial Day | | |
-|06/03| Ziyi | | |
+|06/03| Ziyi | | | Kozlov & Gentner 2016 PNAS; Ngiam *et al.* 2011 NeurIPS
 |06/10| Labstravaganza | Group 2 | |
 |06/17| Special Event: The Pearson Lab of Tomorrow | | |
 |06/24| Labstravaganza | Group 1 | |
