@@ -11,7 +11,7 @@ Welcome to the P[&lambda;]ab wiki!
 |06/10| Labstravaganza | Group 2 | |
 |06/17| Special Event: The Pearson Lab of Tomorrow | | |
 |06/24| Labstravaganza | Group 1 | |
-|07/01| Shiyang | | |
+|07/01| Miles | | |
 |07/08| Labstravaganza | Group 2 | |
 |07/15| Liz | | |
 |07/22| Labstravaganza | Group 1 | |
