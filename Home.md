@@ -21,6 +21,6 @@ Welcome to the P[&lambda;]ab wiki!
 |08/19| Labstravaganza | Group 1 | |
 |08/26| Scott | | |
 
-Group 1 $\coloneqq$ {David, Liz, Scott, Pranjal, Seth, Yang}
+Group 1 $\coloneqq$ {David, Liz, Scott, Seth, Yang}
 
-Group 2 $\coloneqq$ {Daniela, Kevin, Miles, Shiyang, Trevor, Ziyi}
+Group 2 $\coloneqq$ {Daniela, Miles, Shiyang, Trevor, Ziyi}
