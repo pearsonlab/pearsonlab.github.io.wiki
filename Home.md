@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 |08/05| Labstravaganza | Group 2 | |
 |08/12| David | | |
 |08/19| Labstravaganza | Group 1 | |
-|08/26| Scott | | |
+|08/26| John | [Vaswani et al. 2017](https://user.phil.hhu.de/~cwurm/wp-content/uploads/2020/01/7181-attention-is-all-you-need.pdf)| Basic intro to transformers|
 
 Group 1 $\coloneqq$ {David, Liz, Scott, Seth, Yang}
 
