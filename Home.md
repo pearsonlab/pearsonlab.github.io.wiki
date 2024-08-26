@@ -15,3 +15,6 @@ Welcome to the P[&lambda;]ab wiki!
 | Date | Presenter | Authors | Paper & Blurb |
 | ---- | --------- | ----- | ----- |
 |08/26| John | [Vaswani et al. 2017](https://user.phil.hhu.de/~cwurm/wp-content/uploads/2020/01/7181-attention-is-all-you-need.pdf) and [this blog post](https://www.neuroai.science/p/foundation-models-for-neuroscience )| Basic intro to transformers|
+|09/02| Labor day | The hard working people of America | |
+|09/09| More John | | |
+|09/16| Daniella | | |
