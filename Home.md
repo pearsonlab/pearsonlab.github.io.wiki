@@ -8,6 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 - [Candelori et al. (2024)](https://www.biorxiv.org/content/10.1101/2024.04.15.589534v2.abstract)
 - [Zhang et al. (2024)](https://arxiv.org/abs/2407.14668)
 - [Sun et al. (2024)](https://www.biorxiv.org/content/10.1101/2024.07.30.605655v1.abstract?%3Fcollection=)
+- [Wang et al. (2024)](https://www.biorxiv.org/content/10.1101/2023.03.21.533548v4.abstract?%3Fcollection=)
 - [Patrick Mineault’s list](https://docs.google.com/spreadsheets/d/1T4PbkcBPSxSJolW0qZAcHigvs7vV5wlf8JUzGtcRjRE/edit?gid=46149349#gid=46149349)
 
 # Lab Meeting Schedule Fall 2024
