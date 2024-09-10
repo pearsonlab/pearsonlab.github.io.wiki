@@ -19,3 +19,4 @@ Welcome to the P[&lambda;]ab wiki!
 |09/02| Labor day | The hard working people of America | |
 |09/09| More John | | |
 |09/16| Daniela | [Ye & Pandarinath (2021)](https://arxiv.org/abs/2108.01210) | Intro to Neural Data Transformers |
+|09/23| Miles | [Ye et al. (2023)](https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe51de4e7baf52e743b679e3bdba7905-Abstract-Conference.html) |  Neural Transformers 2: Electric Boogaloo |
