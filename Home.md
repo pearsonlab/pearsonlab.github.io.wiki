@@ -21,3 +21,4 @@ Welcome to the P[&lambda;]ab wiki!
 |09/16| Daniela | [Ye & Pandarinath (2021)](https://arxiv.org/abs/2108.01210) | Intro to Neural Data Transformers |
 |09/23| Miles | [Ye et al. (2023)](https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe51de4e7baf52e743b679e3bdba7905-Abstract-Conference.html) |  Neural Transformers 2: Electric Boogaloo |
 |09/30| Seth | [Azabou et al. (2023)](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8ca113d122584f12a6727341aaf58887-Abstract-Conference.html) | POYO|
+|TBD| David | [Wang et al. (2024)](https://www.biorxiv.org/content/10.1101/2023.03.21.533548v4.abstract?%3Fcollection=) |Foundation model of neural activity predicts response to new stimulus types and anatomy|
