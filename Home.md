@@ -23,5 +23,5 @@ Welcome to the P[&lambda;]ab wiki!
 |09/30| Seth | [Azabou et al. (2023)](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8ca113d122584f12a6727341aaf58887-Abstract-Conference.html) | POYO|
 |10/21 | Liz | [Candelori et al. (2024)](https://www.biorxiv.org/content/10.1101/2024.04.15.589534v2.abstract) | |
 | 10/28 | Ziyi | [Zhang et al. (2024)](https://arxiv.org/abs/2407.14668) | |
-| 11/4 | Shiyang | [Wang et al. (2024)](https://www.biorxiv.org/content/10.1101/2023.03.21.533548v4.abstract?%3Fcollection=) |
+| 11/4 | Shiyang | [Sun et al. (2024)](https://www.biorxiv.org/content/10.1101/2024.07.30.605655v1.abstract?%3Fcollection=) |
 |11/11| David | [Wang et al. (2024)](https://www.biorxiv.org/content/10.1101/2023.03.21.533548v4.abstract?%3Fcollection=) |Foundation model of neural activity predicts response to new stimulus types and anatomy|
