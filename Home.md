@@ -25,3 +25,4 @@ Welcome to the P[&lambda;]ab wiki!
 | 10/28 | Ziyi | [Zhang et al. (2024)](https://arxiv.org/abs/2407.14668) | |
 | 11/4 | Shiyang | [Sun et al. (2024)](https://www.biorxiv.org/content/10.1101/2024.07.30.605655v1.abstract?%3Fcollection=) |
 |11/11| David | [Wang et al. (2024)](https://www.biorxiv.org/content/10.1101/2023.03.21.533548v4.abstract?%3Fcollection=) |Foundation model of neural activity predicts response to new stimulus types and anatomy|
+| 11/18 | John | [Gu et al. (2020)](https://arxiv.org/abs/2008.07669), [Gu, Goel, and Ré (2022)](https://arxiv.org/abs/2111.00396) | State-space models for doing what transformers do |
