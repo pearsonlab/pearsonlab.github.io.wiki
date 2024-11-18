@@ -26,3 +26,4 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/4 | Shiyang | [Sun et al. (2024)](https://www.biorxiv.org/content/10.1101/2024.07.30.605655v1.abstract?%3Fcollection=) |
 |11/11| David | [Wang et al. (2024)](https://www.biorxiv.org/content/10.1101/2023.03.21.533548v4.abstract?%3Fcollection=) |System identification of cortical visual neurons using transformers and natural movies|
 | 11/18 | John | [Gu et al. (2020)](https://arxiv.org/abs/2008.07669), [Gu, Goel, and Ré (2022)](https://arxiv.org/abs/2111.00396) | State-space models for doing what transformers do |
+| 11/25 | ??? | [Smith et al. (2023)](https://arxiv.org/abs/2208.04933) | S5 models |
