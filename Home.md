@@ -29,3 +29,4 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/25 | John | [Gu, Goel, and Ré (2022)](https://arxiv.org/abs/2111.00396) | S4 cont. |
 | 12/2 | Seth | [Smith et al. (2023)](https://arxiv.org/abs/2208.04933) | S5 models |
 | 12/9 | Miles | [Gu and Dao (2023/2024)](https://arxiv.org/abs/2312.00752) | Mamba |
+| 12/16 | ??? | [Dao and Gu (2024)](https://arxiv.org/abs/2405.21060) | Mamba 2 |
