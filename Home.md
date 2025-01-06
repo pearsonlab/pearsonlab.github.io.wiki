@@ -1,5 +1,38 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# Spring 2025 reading list:
+TBD
+
+# Lab meeting schedule spring 2025
+| Date | Presenter | Authors & Paper | Blurb |
+| ---- | --------- | ----- | ----- |
+| 1/6  | Lab | Lab | Organizational |
+| 1/13   | TBD   | TBD |  TBD     |
+| 1/20 | Nobody | No one |  MLK Jr Day |
+| 1/27 | TBD   | TBD |  TBD     |
+| 2/3   | TBD   | TBD |  TBD     |
+| 2/10   | TBD   | TBD |  TBD     |
+| 2/17   | TBD   | TBD |  TBD     |
+| 2/24   | TBD   | TBD |  TBD     |
+| 3/3 | TBD   | TBD |  TBD     |
+| 3/10   | TBD   | TBD |  TBD     |
+| 3/17  | TBD   | TBD |  TBD     |
+| 3/24   | TBD   | TBD |  TBD     |
+| 3/31   | TBD   | TBD |  TBD     |
+| 4/7   | TBD   | TBD |  TBD     |
+| 4/14  | TBD   | TBD |  TBD ( I hope you remembered to do your taxes)    |
+| 4/21   | TBD   | TBD |  TBD     |
+| 4/28   | TBD   | TBD |  TBD     |
+| 5/5   | TBD   | TBD |  TBD     |
+| 5/12   | TBD   | TBD |  TBD     |
+
+
+
+
+
+
+
+
 # Fall 2024 Reading list
 - [Ye & Pandarinath (2021)](https://arxiv.org/abs/2108.01210)
 - [Ye et al. (2023)](https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe51de4e7baf52e743b679e3bdba7905-Abstract-Conference.html)
