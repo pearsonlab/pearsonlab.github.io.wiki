@@ -7,7 +7,7 @@ TBD
 | Date | Presenter | Authors & Paper | Blurb |
 | ---- | --------- | ----- | ----- |
 | 1/6  | Lab | Lab | Organizational |
-| 1/13   | TBD   | TBD |  TBD     |
+| 1/13   | Miles | [Dao and Gu (2024)](https://arxiv.org/abs/2405.21060) |  Mamba 2 |
 | 1/20 | Nobody | No one |  MLK Jr Day |
 | 1/27 | TBD   | TBD |  TBD     |
 | 2/3   | TBD   | TBD |  TBD     |
