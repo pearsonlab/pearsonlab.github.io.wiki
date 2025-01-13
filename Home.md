@@ -3,6 +3,7 @@ Welcome to the P[&lambda;]ab wiki!
 # Spring 2025 reading list:
 - [Rai et al. (2024)](https://arxiv.org/abs/2407.02646)
 - [Olah et al. (2020)](https://distill.pub/2020/circuits/zoom-in/)
+- [Elhage et al. (2021)](https://transformer-circuits.pub/2021/framework/index.html)
 - [Cunningham et al. (2023)](https://arxiv.org/abs/2309.08600)
 - [Bricken et al. (2023)](https://transformer-circuits.pub/2023/monosemantic-features)
 - [Klindt et al. (2023)](https://arxiv.org/abs/2310.11431)
