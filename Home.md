@@ -1,13 +1,14 @@
 Welcome to the P[&lambda;]ab wiki!
 
 # Spring 2025 reading list:
+- [Rai et al. (2024)](https://arxiv.org/abs/2407.02646)
 - [Olah et al. (2020)](https://distill.pub/2020/circuits/zoom-in/)
 - [Cunningham et al. (2023)](https://arxiv.org/abs/2309.08600)
 - [Bricken et al. (2023)](https://transformer-circuits.pub/2023/monosemantic-features)
 - [Klindt et al. (2023)](https://arxiv.org/abs/2310.11431)
 - h/t [Patrick Mineault's Substack](https://substack.com/home/post/p-139079059) for these last two
 - [Mueller et al. (2024)](https://arxiv.org/abs/2408.01416)
-- [Rai et al. (2024)](https://arxiv.org/abs/2407.02646)
+
 
 # Lab meeting schedule spring 2025
 | Date | Presenter | Authors & Paper | Blurb |
@@ -15,8 +16,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 1/6  | Lab | Lab | Organizational |
 | 1/13   | Miles | [Dao and Gu (2024)](https://arxiv.org/abs/2405.21060) |  Mamba 2 |
 | 1/20 | Nobody | No one |  MLK Jr Day |
-| 1/27 | TBD   | [Olah et al. (2020)](https://distill.pub/2020/circuits/zoom-in/) |  Circuits for Mechanistic Interpretability     |
-| 2/3   | TBD   | [Cunningham et al. (2023)](https://arxiv.org/abs/2309.08600) |  Sparse Autoencoders     |
+| 1/27 | TBD   | [Rai et al. (2024)](https://arxiv.org/abs/2407.02646) |  recent MechInterp review     |
+| 2/3   | TBD   | TBD |  TBD     |
 | 2/10   | TBD   | TBD |  TBD     |
 | 2/17   | TBD   | TBD |  TBD     |
 | 2/24   | TBD   | TBD |  TBD     |
