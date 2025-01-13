@@ -18,7 +18,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 1/6  | Lab | Lab | Organizational |
 | 1/13   | Miles | [Dao and Gu (2024)](https://arxiv.org/abs/2405.21060) |  Mamba 2 |
 | 1/20 | Nobody | No one |  MLK Jr Day |
-| 1/27 | TBD   | [Rai et al. (2024)](https://arxiv.org/abs/2407.02646) |  recent MechInterp review     |
+| 1/27 | Caitlin| [Rai et al. (2024)](https://arxiv.org/abs/2407.02646) |  recent MechInterp review     |
 | 2/3   | TBD   | TBD |  TBD     |
 | 2/10   | TBD   | TBD |  TBD     |
 | 2/17   | TBD   | TBD |  TBD     |
