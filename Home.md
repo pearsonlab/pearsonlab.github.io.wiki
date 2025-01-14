@@ -24,7 +24,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 2/17   | TBD   | TBD |  TBD     |
 | 2/24   | TBD   | TBD |  TBD     |
 | 3/3 | TBD   | TBD |  TBD     |
-| 3/10   | TBD   | TBD |  TBD     |
+| 3/10   | Daniela | Me |  Thesis Defense Prep!     |
 | 3/17  | TBD   | TBD |  TBD     |
 | 3/24   | TBD   | TBD |  TBD     |
 | 3/31   | TBD   | TBD |  TBD     |
