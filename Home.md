@@ -19,7 +19,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 1/13   | Miles | [Dao and Gu (2024)](https://arxiv.org/abs/2405.21060) |  Mamba 2 |
 | 1/20 | Nobody | No one |  MLK Jr Day |
 | 1/27 | Caitlin| [Olah et al. (2020)](https://distill.pub/2020/circuits/zoom-in/) |  Distill article on mech interp    |
-| 2/3   | TBD   | TBD |  TBD     |
+| 2/3   | Trevor | [Elhage et al. (2021)](https://transformer-circuits.pub/2021/framework/index.html) |  Mathematical framework for transformer circuits |
 | 2/10   | TBD   | TBD |  TBD     |
 | 2/17   | TBD   | TBD |  TBD     |
 | 2/24   | TBD   | TBD |  TBD     |
