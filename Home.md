@@ -20,17 +20,17 @@ Welcome to the P[&lambda;]ab wiki!
 | 1/20 | Nobody | No one |  MLK Jr Day |
 | 1/27 | Caitlin| [Olah et al. (2020)](https://distill.pub/2020/circuits/zoom-in/) |  Distill article on mech interp    |
 | 2/3   | Trevor | [Elhage et al. (2021)](https://transformer-circuits.pub/2021/framework/index.html) |  Mathematical framework for transformer circuits |
-| 2/10   | TBD   | TBD |  TBD     |
-| 2/17   | TBD   | TBD |  TBD     |
-| 2/24   | TBD   | TBD |  TBD     |
-| 3/3 | TBD   | TBD |  TBD     |
+| 2/10   | Miles | [Cunningham et al. (2023)](https://arxiv.org/abs/2309.08600) |  Sparse autoencoders 1 |
+| 2/17   | David | [Bricken et al. (2023)](https://transformer-circuits.pub/2023/monosemantic-features),[Patrick Mineault's Substack](https://substack.com/home/post/p-139079059) |  Monosemantic features |
+| 2/24   | Research Roundup | TBD |  TBD     |
+| 3/3 | Shiyang   | [Klindt et al. (2023)](https://arxiv.org/abs/2310.11431),[Patrick Mineault's Substack](https://substack.com/home/post/p-139079059) |  Interpretable  visual features |
 | 3/10   | Daniela | Me |  Thesis Defense Prep!     |
-| 3/17  | TBD   | TBD |  TBD     |
-| 3/24   | TBD   | TBD |  TBD     |
-| 3/31   | TBD   | TBD |  TBD     |
-| 4/7   | TBD   | TBD |  TBD     |
-| 4/14  | TBD   | TBD |  TBD ( I hope you remembered to do your taxes)    |
-| 4/21   | TBD   | TBD |  TBD     |
+| 3/17  | Ziyi | [Mueller et al. (2024)](https://arxiv.org/abs/2408.01416) |  The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpretability|
+| 3/24   | Seth | TBD |  TBD     |
+| 3/31   | Cosyne | TBD |  TBD     |
+| 4/7   | Research Roundup| TBD |  TBD     |
+| 4/14  | Daniela| TBD |  TBD ( I hope you remembered to do your taxes)    |
+| 4/21   | Liz | TBD |  TBD     |
 | 4/28   | TBD   | TBD |  TBD     |
 | 5/5   | TBD   | TBD |  TBD     |
 | 5/12   | TBD   | TBD |  TBD     |
