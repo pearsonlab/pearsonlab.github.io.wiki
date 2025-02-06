@@ -22,18 +22,23 @@ Welcome to the P[&lambda;]ab wiki!
 | 2/3   | Trevor | [Elhage et al. (2021)](https://transformer-circuits.pub/2021/framework/index.html) |  Mathematical framework for transformer circuits |
 | 2/10   | Miles | [Cunningham et al. (2023)](https://arxiv.org/abs/2309.08600) |  Sparse autoencoders 1 |
 | 2/17   | David | [Bricken et al. (2023)](https://transformer-circuits.pub/2023/monosemantic-features),[Patrick Mineault's Substack](https://substack.com/home/post/p-139079059) |  Monosemantic features |
-| 2/24   | Research Roundup | TBD |  TBD     |
+| 2/24   | Research Roundup | Group 1 |  TBD     |
 | 3/3 | Shiyang   | [Klindt et al. (2023)](https://arxiv.org/abs/2310.11431),[Patrick Mineault's Substack](https://substack.com/home/post/p-139079059) |  Interpretable  visual features |
 | 3/10   | Daniela | Me |  Thesis Defense Prep!     |
 | 3/17  | Ziyi | [Mueller et al. (2024)](https://arxiv.org/abs/2408.01416) |  The Quest for the Right Mediator: A History, Survey, and Theoretical Grounding of Causal Interpretability|
 | 3/24   | Seth | TBD |  TBD     |
 | 3/31   | Cosyne | TBD |  TBD     |
-| 4/7   | Research Roundup| TBD |  TBD     |
+| 4/7   | Research Roundup| Group 2 |  TBD     |
 | 4/14  | Daniela| TBD |  TBD ( I hope you remembered to do your taxes)    |
 | 4/21   | Liz | TBD |  TBD     |
 | 4/28   | TBD   | TBD |  TBD     |
 | 5/5   | TBD   | TBD |  TBD     |
 | 5/12   | TBD   | TBD |  TBD     |
+
+Research Roundup Groups:
+Group 1: Caitlin, Miles, Seth
+Group 2: Daniela, David, Ziyi
+Group 3: Liz, Shiyang, Trevor
 
 
 
