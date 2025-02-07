@@ -36,9 +36,9 @@ Welcome to the P[&lambda;]ab wiki!
 | 5/12   | TBD   | TBD |  TBD     |
 
 Research Roundup Groups:
-Group 1: Caitlin, Miles, Seth
-Group 2: Daniela, David, Ziyi
-Group 3: Liz, Shiyang, Trevor
+- Group 1: Caitlin, Miles, Seth
+- Group 2: Daniela, David, Ziyi
+- Group 3: Liz, Shiyang, Trevor
 
 
 
