@@ -29,7 +29,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 3/24   | Seth | TBD |  TBD     |
 | 3/31   | Cosyne | TBD |  TBD     |
 | 4/7   | Research Roundup| Group 2 |  TBD     |
-| 4/14  | Daniela| TBD |  TBD ( I hope you remembered to do your taxes)    |
+| 4/14  | Caitlin | Me |  QE practice! ( I hope you remembered to do your taxes)    |
 | 4/21   | Liz | TBD |  TBD     |
 | 4/28   | TBD   | TBD |  TBD     |
 | 5/5   | TBD   | TBD |  TBD     |
