@@ -30,8 +30,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 3/31   | Cosyne | TBD |  TBD     |
 | 4/7   | Research Roundup| Group 2 |  TBD     |
 | 4/14  | Caitlin | Me |  QE practice! ( I hope you remembered to do your taxes)    |
-| 4/21   | Liz | TBD |  TBD     |
-| 4/28   | TBD   | TBD |  TBD     |
+| 4/21   | Undergrad research roundup? | TBD |  TBD     |
+| 4/28   | Liz | TBD |  TBD     |
 | 5/5   | TBD   | TBD |  TBD     |
 | 5/12   | TBD   | TBD |  TBD     |
 
