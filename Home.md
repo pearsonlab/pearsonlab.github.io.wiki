@@ -1,5 +1,24 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# Lab meeting schedule summer 2025
+| Date | Presenter | Authors & Paper | Blurb |
+|5/19| John | Summer topic | |
+| 5/26 | None? | Memorial day | |
+| 6/2 | | | |
+| 6/9 | | | |
+| 6/16 | | | |
+| 6/23 | | | |
+| 6/30 | | | |
+| 7/7 | | | |
+| 7/14 | | | |
+| 7/21 | | | |
+| 7/28 | | | |
+| 8/4 | | | |
+| 8/11 | | | |
+| 8/18 | | | |
+
+
+
 # Spring 2025 reading list:
 - [Rai et al. (2024)](https://arxiv.org/abs/2407.02646)
 - [Rauker et al. (2023)](https://ieeexplore.ieee.org/abstract/document/10136140)
@@ -10,7 +29,6 @@ Welcome to the P[&lambda;]ab wiki!
 - [Klindt et al. (2023)](https://arxiv.org/abs/2310.11431)
 - h/t [Patrick Mineault's Substack](https://substack.com/home/post/p-139079059) for these last two
 - [Mueller et al. (2024)](https://arxiv.org/abs/2408.01416)
-
 
 # Lab meeting schedule spring 2025
 | Date | Presenter | Authors & Paper | Blurb |
