@@ -2,20 +2,21 @@ Welcome to the P[&lambda;]ab wiki!
 
 # Lab meeting schedule summer 2025
 | Date | Presenter | Authors & Paper | Blurb |
-|5/19| John | Summer topic | |
-| 5/26 | None? | Memorial day | |
-| 6/2 | | | |
-| 6/9 | | | |
-| 6/16 | | | |
-| 6/23 | | | |
-| 6/30 | | | |
-| 7/7 | | | |
-| 7/14 | | | |
-| 7/21 | | | |
-| 7/28 | | | |
-| 8/4 | | | |
-| 8/11 | | | |
-| 8/18 | | | |
+| ---- | --------- | ----- | ----- |
+|5/19  | John | Summer topic | TBD |
+| 5/26 | None? | Memorial day | relaxing? |
+| 6/2 | TBD | TBD | TBD |
+| 6/9 | TBD | TBD | TBD |
+| 6/16 | TBD | TBD | TBD |
+| 6/23 | TBD | TBD | TBD |
+| 6/30 | TBD | TBD | TBD |
+| 7/7 | TBD | TBD | TBD |
+| 7/14 | TBD | TBD | TBD |
+| 7/21 | TBD | TBD | TBD |
+| 7/28 | TBD | TBD | TBD |
+| 8/4 | TBD | TBD | TBD |
+| 8/11 | TBD | TBD | TBD |
+| 8/18 | TBD | TBD | TBD |
 
 
 
