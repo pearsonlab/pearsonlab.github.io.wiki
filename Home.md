@@ -5,15 +5,15 @@ Welcome to the P[&lambda;]ab wiki!
 | ---- | --------- | ----- | ----- |
 |5/19  | John | Summer topic | TBD |
 | 5/26 | None? | Memorial day | relaxing? |
-| 6/2 | TBD | TBD | TBD |
-| 6/9 | TBD | TBD | TBD |
+| 6/2 | Trevor | TBD | TBD |
+| 6/9 | Shiyang | TBD | TBD |
 | 6/16 | Research Roundup | Group 1 | TBD |
-| 6/23 | TBD | TBD | TBD |
-| 6/30 | TBD | TBD | TBD |
-| 7/7 | TBD | TBD | TBD |
+| 6/23 | Seth | TBD | TBD |
+| 6/30 | Caitlin | TBD | TBD |
+| 7/7 | David | TBD | TBD |
 | 7/14 | Research Roundup | Group 2 | TBD |
-| 7/21 | TBD | TBD | TBD |
-| 7/28 | TBD | TBD | TBD |
+| 7/21 | Ziyi | TBD | TBD |
+| 7/28 | Liz | TBD | TBD |
 | 8/4 | TBD | TBD | TBD |
 | 8/11 | Research Roundup | Group 3 | TBD |
 | 8/18 | TBD | TBD | TBD |
