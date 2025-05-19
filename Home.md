@@ -1,6 +1,8 @@
 Welcome to the P[&lambda;]ab wiki!
 
 # Lab meeting schedule summer 2025
+
+Summer reading: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book-2nd.html) 
 | Date | Presenter | Authors & Paper | Blurb |
 | ---- | --------- | ----- | ----- |
 |5/19  | John | Summer topic | TBD |
