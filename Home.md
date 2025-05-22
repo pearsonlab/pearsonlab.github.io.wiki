@@ -5,8 +5,8 @@ Welcome to the P[&lambda;]ab wiki!
 Summer reading: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book-2nd.html) 
 | Date | Presenter | Authors & Paper | Blurb |
 | ---- | --------- | ----- | ----- |
-|5/19  | John | Summer topic | TBD |
-| 5/26 | None? | Memorial day | relaxing? |
+|5/19  | John | Summer topic | Overview of Modern Hopfield Networks |
+| 5/26 | None | Memorial day | relaxing? |
 | 6/2 | Trevor | TBD | TBD |
 | 6/9 | Shiyang | TBD | TBD |
 | 6/16 | Research Roundup | Group 1 | TBD |
