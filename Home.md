@@ -57,7 +57,7 @@ Research Roundup Groups:
 | 4/7   | Research Roundup| Group 2 |  TBD     |
 | 4/14  | Caitlin | Me |  QE practice! ( I hope you remembered to do your taxes)    |
 | 4/21   | Undergrad research roundup! | TBD |  TBD     |
-| 4/28   | Liz | TBD |  TBD     |
+| 4/28   | Liz | [Vengrovski et al. (2025)[https://www.biorxiv.org/content/10.1101/2025.04.09.648029v1] |  TweetyBert     |
 | 5/5   | Miles | [Wilson (2025)](https://arxiv.org/abs/2503.02113)|  Deep Learning is Not So Mysterious or Different     |
 | 5/12   | Research Roundup | Group 3 |  TBD     |
 
