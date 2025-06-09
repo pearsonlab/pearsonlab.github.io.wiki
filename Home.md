@@ -7,8 +7,8 @@ Summer reading: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-
 | ---- | --------- | ----- | ----- |
 |5/19  | John | Summer topic | Overview of Modern Hopfield Networks |
 | 5/26 | None | Memorial day | relaxing? |
-| 6/2 | John | TBD | TBD |
-| 6/9 | Shiyang | TBD | TBD |
+| 6/2 | John | TBD | Chapter 2 |
+| 6/9 | Shiyang | TBD | Chapter 3 |
 | 6/16 | Research Roundup | Group 1 | TBD |
 | 6/23 | Seth | TBD | TBD |
 | 6/30 | Caitlin | TBD | TBD |
