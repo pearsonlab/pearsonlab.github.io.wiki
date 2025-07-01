@@ -12,14 +12,13 @@ Summer reading: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-
 | 6/16 | Research Roundup | Group 1 | TBD |
 | 6/23 | Seth | TBD | TBD |
 | 6/30 | Ganchao Wei | [Stream-level flow matching with Gaussian processes](https://arxiv.org/abs/2409.20423) | TBD |
-| 7/7 | Caitlin | TBD | Chapter 5 |
-| 7/14 | David | TBD | TBD |
-| 7/21 | Research Roundup | Group 2 | TBD |
-| 7/28 | Ziyi | TBD | TBD |
-| 7/28 | Liz | TBD | TBD |
-| 8/4 | TBD | TBD | TBD |
-| 8/11 | Research Roundup | Group 3 | TBD |
-| 8/18 | TBD | TBD | TBD |
+| 7/7 | Liz | TBD | Defense Prep |
+| 7/14 | Caitlin | TBD | Chapter 5 |
+| 7/21 | David | TBD | TBD |
+| 7/28 | Research Roundup | Group 2 | TBD |
+| 8/4 | Ziyi | TBD | TBD |
+| 8/11 | Liz | TBD | TBD |
+| 8/18 | Research Roundup | Group 3 | TBD |
 
 Research Roundup Groups:
 - Group 1: Caitlin, Seth
