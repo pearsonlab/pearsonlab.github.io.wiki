@@ -12,12 +12,12 @@ Summer reading: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-
 | 6/16 | Research Roundup | Group 1 | TBD |
 | 6/23 | Seth | TBD | TBD |
 | 6/30 | Ganchao Wei | [Stream-level flow matching with Gaussian processes](https://arxiv.org/abs/2409.20423) | TBD |
-| 7/7 | Liz | TBD | Defense Prep |
+| 7/7 | Liz | Liz :) | Defense Prep |
 | 7/14 | Caitlin | TBD | Chapter 5 |
 | 7/21 | David | TBD | TBD |
 | 7/28 | Research Roundup |  | TBD |
 | 8/4 | Ziyi | TBD | TBD |
-| 8/11 | Liz | TBD | TBD |
+| 8/11 | Liz | Sutton and Barto | Chapter 8? |
 | 8/18 | Research Roundup |  | TBD |
 
 Research Roundup:
