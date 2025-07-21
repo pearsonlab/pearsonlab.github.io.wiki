@@ -15,15 +15,17 @@ Summer reading: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-
 | 7/7 | Liz | TBD | Defense Prep |
 | 7/14 | Caitlin | TBD | Chapter 5 |
 | 7/21 | David | TBD | TBD |
-| 7/28 | Research Roundup | Group 2 | TBD |
+| 7/28 | Research Roundup |  | TBD |
 | 8/4 | Ziyi | TBD | TBD |
 | 8/11 | Liz | TBD | TBD |
-| 8/18 | Research Roundup | Group 3 | TBD |
+| 8/18 | Research Roundup |  | TBD |
 
-Research Roundup Groups:
-- Group 1: Caitlin, Seth
-- Group 2: David, Ziyi
-- Group 3: Liz, Shiyang, Trevor
+Research Roundup:
+- Caitlin
+- David
+- Ziyi
+- Shiyang
+- Trevor
 
 
 
