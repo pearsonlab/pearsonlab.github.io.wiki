@@ -13,7 +13,7 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 9/22 | Everyone | Research Roundup | |
 | 9/29 | TBD | Sutton & Barto | Chapter 11: Off-policy methods with approximation |
 | 10/6 | TBD | Sutton & Barto | Chapter 12: Eligibility Traces |
-| 10/13 | Nobody? | Fall break + Indigenous peoples' day | |
+| 10/13 | Nobody | Fall break + Indigenous peoples' day | |
 | 10/20 | TBD | Sutton & Barto | Chapter 13: Policy Gradient Methods |
 | 10/27 | Everyone | Research Roundup | |
 | 11/3 | TBD | TBD | TBD |
