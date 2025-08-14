@@ -5,6 +5,7 @@ Welcome to the P[&lambda;]ab wiki!
 Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book-2nd.html) 
 | Date | Presenter | Authors & Paper | Blurb |
 | ---- | --------- | ----- | ----- |
+| 8/18 | Research Roundup |  | TBD |
 | 8/25 | None | Simco conference! |  |
 | 9/1 | Nobody | Labor day | Go celebrate labor |
 | 9/8 | TBD | Sutton & Barto | Chapter 9: On-policy prediction with approximation |
@@ -18,11 +19,18 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 11/3 | TBD | TBD | TBD |
 | 11/10 | TBD | TBD | TBD |
 | 11/17 | TBD | TBD | TBD |
-| 11/24 | TBD | TBD | TBD |
+| 11/24 | Everyone | Research Roundup | |
 | 12/1 | TBD | TBD | TBD |
 | 12/8 | TBD | TBD | TBD |
 | 12/15 | TBD | TBD | TBD |
-
+Research Roundup:
+- Caitlin
+- David
+- Ziyi
+- Shiyang
+- Trevor
+- Miles 
+- Ganchao
 
 
 # Lab meeting schedule summer 2025
