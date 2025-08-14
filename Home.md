@@ -1,5 +1,30 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# Lab meeting schedule Fall 2025
+
+Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book-2nd.html) 
+| Date | Presenter | Authors & Paper | Blurb |
+| ---- | --------- | ----- | ----- |
+| 8/25 | None | Simco conference! |  |
+| 9/1 | Nobody | Labor day | Go celebrate labor |
+| 9/8 | TBD | Sutton & Barto | Chapter 9: On-policy prediction with approximation |
+| 9/15 | TBD | Sutton & Barto | Chapter 10: On-policy control with approximation |
+| 9/22 | Everyone | Research Roundup | |
+| 9/29 | TBD | Sutton & Barto | Chapter 11: Off-policy methods with approximation |
+| 10/6 | TBD | Sutton & Barto | Chapter 12: Eligibility Traces |
+| 10/13 | Nobody? | Fall break + Indigenous peoples' day | |
+| 10/20 | TBD | Sutton & Barto | Chapter 13: Policy Gradient Methods |
+| 10/27 | Everyone | Research Roundup | |
+| 11/3 | TBD | TBD | TBD |
+| 11/10 | TBD | TBD | TBD |
+| 11/17 | TBD | TBD | TBD |
+| 11/24 | TBD | TBD | TBD |
+| 12/1 | TBD | TBD | TBD |
+| 12/8 | TBD | TBD | TBD |
+| 12/15 | TBD | TBD | TBD |
+
+
+
 # Lab meeting schedule summer 2025
 
 Summer reading: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book-2nd.html) 
