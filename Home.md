@@ -23,6 +23,7 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 12/1 | TBD | TBD | TBD |
 | 12/8 | TBD | TBD | TBD |
 | 12/15 | TBD | TBD | TBD |
+
 Research Roundup:
 - Caitlin
 - David
