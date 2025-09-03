@@ -8,16 +8,16 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 8/18 | Research Roundup |  | TBD |
 | 8/25 | None | Simco conference! |  |
 | 9/1 | Nobody | Labor day | Go celebrate labor |
-| 9/8 | TBD | Sutton & Barto | Chapter 9: On-policy prediction with approximation |
-| 9/15 | TBD | Sutton & Barto | Chapter 10: On-policy control with approximation |
+| 9/8 | Trevor | Sutton & Barto | Chapter 9: On-policy prediction with approximation |
+| 9/15 | Shiyang | Sutton & Barto | Chapter 10: On-policy control with approximation |
 | 9/22 | Everyone | Research Roundup | |
 | 9/29 | Miles | Sutton & Barto | Chapter 11: Off-policy methods with approximation |
-| 10/6 | TBD | Sutton & Barto | Chapter 12: Eligibility Traces |
+| 10/6 | Ziyi | Sutton & Barto | Chapter 12: Eligibility Traces |
 | 10/13 | Nobody | Fall break + Indigenous peoples' day | |
-| 10/20 | TBD | Sutton & Barto | Chapter 13: Policy Gradient Methods |
+| 10/20 | Caitlin | Sutton & Barto | Chapter 13: Policy Gradient Methods |
 | 10/27 | Everyone | Research Roundup | |
-| 11/3 | TBD | TBD | TBD |
-| 11/10 | TBD | TBD | TBD |
+| 11/3 | David | TBD | TBD |
+| 11/10 | Ganchao | TBD | TBD |
 | 11/17 | TBD | TBD | TBD |
 | 11/24 | Everyone | Research Roundup | |
 | 12/1 | TBD | TBD | TBD |
