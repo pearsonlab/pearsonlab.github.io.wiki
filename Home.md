@@ -11,10 +11,10 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 9/8 | Trevor | Sutton & Barto | Chapter 9: On-policy prediction with approximation |
 | 9/15 | Shiyang | Sutton & Barto | Chapter 10: On-policy control with approximation |
 | 9/22 | Ganchao | Thoughts on diffusion | |
-| 9/29 | Miles | Sutton & Barto | Chapter 11: Off-policy methods with approximation |
+| 9/29 | Caitlin | Sutton & Barto | Chapter 11: Off-policy methods with approximation |
 | 10/6 | Ziyi | Sutton & Barto | Chapter 12: Eligibility Traces |
 | 10/13 | Nobody | Fall break + Indigenous peoples' day | |
-| 10/20 | Caitlin | Sutton & Barto | Chapter 13: Policy Gradient Methods |
+| 10/20 | Miles | Sutton & Barto | Chapter 13: Policy Gradient Methods |
 | 10/27 | Everyone | Research Roundup | |
 | 11/3 | Shiyang | Shiyang | Qual practice |
 | 11/10 | David | TBD | TBD |
