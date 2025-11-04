@@ -17,8 +17,8 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 10/20 | Miles | Sutton & Barto | Chapter 13: Policy Gradient Methods |
 | 10/27 | Everyone | Research Roundup | |
 | 11/3 | Shiyang | Shiyang | Qual practice |
-| 11/10 | David | TBD | TBD |
-| 11/17 | Ganchao | TBD | TBD |
+| 11/10 | Ganchao | TBD | TBD |
+| 11/17 | David | TBD | TBD |
 | 11/24 | Everyone | Research Roundup | |
 | 12/1 | Miles | Maneesh Sahani & Group | Recognition Parameterized models [these](https://arxiv.org/abs/2505.23569) [three](https://discovery.ucl.ac.uk/id/eprint/10198967/) [papers](https://proceedings.mlr.press/v206/walker23a.html) |
 | 12/8 | TBD | TBD | TBD |
