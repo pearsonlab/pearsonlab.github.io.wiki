@@ -10,6 +10,8 @@ Welcome to the P[&lambda;]ab wiki!
   - [Mouse sensorimotor cortex reflects complex kinematic details during reaching and grasping](https://www.biorxiv.org/content/10.1101/2025.02.19.639049v1.abstract)
   - [Combatting nonidentifiability to infer motor cortex inputs yields similar encoding of initial and corrective movements](https://www.biorxiv.org/content/10.1101/2021.10.18.464704v2)
 - [Direct neural perturbations reveal a dynamical mechanism for robust computation](https://www.biorxiv.org/content/10.1101/2022.12.16.520768v1.abstract)
+- [Cortical sculpting of a rhythmic motor program](https://www.biorxiv.org/content/10.1101/2025.06.20.660772v1)
+- [A posture subspace in the primary motor cortex](https://www.cell.com/neuron/fulltext/S0896-6273(25)00557-4)
 
 # Lab meeting schedule Fall 2025
 
