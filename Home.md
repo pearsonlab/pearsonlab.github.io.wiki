@@ -33,8 +33,8 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 11/10 | Ganchao | TBD | TBD |
 | 11/17 | David | TBD | TBD |
 | 11/24 | Everyone | Research Roundup | |
-| 12/1 | Miles | Maneesh Sahani & Group | Recognition Parameterized models [these](https://arxiv.org/abs/2505.23569) [three](https://discovery.ucl.ac.uk/id/eprint/10198967/) [papers](https://proceedings.mlr.press/v206/walker23a.html) |
-| 12/8 | TBD | TBD | TBD |
+| 12/1 | Caitlin | Caitlin | Computer architecture practice talk |
+| 12/8 | Miles | Maneesh Sahani & Group | Recognition Parameterized models [these](https://arxiv.org/abs/2505.23569) [three](https://discovery.ucl.ac.uk/id/eprint/10198967/) [papers](https://proceedings.mlr.press/v206/walker23a.html) |
 | 12/15 | TBD | TBD | TBD |
 
 Research Roundup:
