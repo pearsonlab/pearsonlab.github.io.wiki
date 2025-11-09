@@ -30,7 +30,7 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 10/20 | Miles | Sutton & Barto | Chapter 13: Policy Gradient Methods |
 | 10/27 | Everyone | Research Roundup | |
 | 11/3 | Shiyang | Shiyang | Qual practice |
-| 11/10 | Ganchao | TBD | TBD |
+| 11/10 | Ganchao | General framework for building diffusion-/flow-based model | Example: my FM for count data |
 | 11/17 | David | TBD | TBD |
 | 11/24 | Everyone | Research Roundup | |
 | 12/1 | Caitlin | Caitlin | Computer architecture practice talk |
