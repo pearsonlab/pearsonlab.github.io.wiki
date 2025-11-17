@@ -31,7 +31,7 @@ Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book
 | 10/27 | Everyone | Research Roundup | |
 | 11/3 | Shiyang | Shiyang | Qual practice |
 | 11/10 | Ganchao |[Holderrieth et al., 2025](https://proceedings.iclr.cc/paper_files/paper/2025/file/819aaee144cb40e887a4aa9e781b1547-Paper-Conference.pdf?utm_source=chatgpt.com) & Ganchao  | General framework for building diffusion-/flow-based model: generator matching & example (my FM for count data) |
-| 11/17 | David | TBD | A model of neural population dynamics for flexible sensorimotor control |
+| 11/17 | David | Kalidindi & Crevecoeur 2025 | A model of neural population dynamics for flexible sensorimotor control |
 | 11/24 | Everyone | Research Roundup | |
 | 12/1 | Caitlin | Caitlin | Computer architecture practice talk |
 | 12/8 | Miles | Maneesh Sahani & Group | Recognition Parameterized models [these](https://arxiv.org/abs/2505.23569) [three](https://discovery.ucl.ac.uk/id/eprint/10198967/) [papers](https://proceedings.mlr.press/v206/walker23a.html) |
