@@ -2,7 +2,7 @@ Welcome to the P[&lambda;]ab wiki!
 
 # Motor Control papers of interest
 - [Brain-like neural dynamics for behavioral control develop through reinforcement learning](https://www.biorxiv.org/content/10.1101/2024.10.04.616712v4.abstract?%3Fcollection=)
-- [A model of neural population dynamics for flexible sensorimotor control](https://www.biorxiv.org/content/10.1101/2025.05.15.654192v2.abstract?%3Fcollection=)
+- ~~[A model of neural population dynamics for flexible sensorimotor control](https://www.biorxiv.org/content/10.1101/2025.05.15.654192v2.abstract?%3Fcollection=)~~
 - [Sensory expectations shape neural population dynamics in motor circuits](https://www.nature.com/articles/s41586-025-09690-9)
 - [Compositional neural dynamics during reaching](https://www.biorxiv.org/content/10.1101/2025.09.04.674069v1.abstract)
 - Kaufman Lab papers:
@@ -12,6 +12,7 @@ Welcome to the P[&lambda;]ab wiki!
 - [Direct neural perturbations reveal a dynamical mechanism for robust computation](https://www.biorxiv.org/content/10.1101/2022.12.16.520768v1.abstract)
 - [Cortical sculpting of a rhythmic motor program](https://www.biorxiv.org/content/10.1101/2025.06.20.660772v1)
 - [A posture subspace in the primary motor cortex](https://www.cell.com/neuron/fulltext/S0896-6273(25)00557-4)
+- [Designing optimal perturbation inputs for system identification in neuroscience](https://www.biorxiv.org/content/10.1101/2025.03.02.641008v4.abstract?%3Fcollection=)
 
 # Lab meeting schedule Fall 2025
 
