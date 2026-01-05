@@ -14,6 +14,38 @@ Welcome to the P[&lambda;]ab wiki!
 - [A posture subspace in the primary motor cortex](https://www.cell.com/neuron/fulltext/S0896-6273(25)00557-4)
 - [Designing optimal perturbation inputs for system identification in neuroscience](https://www.biorxiv.org/content/10.1101/2025.03.02.641008v4.abstract?%3Fcollection=)
 
+# Lab meeting schedule Spring 2026
+
+| Date | Presenter | Authors & Paper | Blurb |
+| ---- | --------- | ----- | ----- |
+| 1/12 | Ziyi | | |
+| 1/19 | Nobody | MLK Jr. Day| |
+| 1/26 | David | | |
+| 2/2 | Miles | | |
+| 2/9 | Ganchao | | |
+| 2/16 | Shiyang| | |
+| 2/23 | Ziyi | | |
+| 3/2 | Trevor | | |
+| 3/9 | Miles | | |
+| 3/16 | Nobody | CoSyNe | |
+| 3/23 | tbd | | |
+| 3/30 | tbd | | |
+| 4/6 | tbd | | |
+| 4/13 | tbd | | |
+| 4/20 | tbd | | |
+| 4/27 |tbd| | |
+| 5/4 |tbd | | |
+
+Current lab:
+- Caitlin
+- David
+- Ziyi
+- Shiyang
+- Trevor
+- Miles 
+- Ganchao
+- Kobi
+
 # Lab meeting schedule Fall 2025
 
 Continuing: [Sutton & Barto (2018)](http://www.incompleteideas.net/book/the-book-2nd.html) 
