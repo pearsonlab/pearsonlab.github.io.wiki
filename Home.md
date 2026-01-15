@@ -31,7 +31,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 3/23 | tbd | | |
 | 3/30 | tbd | | |
 | 4/6 | tbd | | |
-| 4/13 | tbd | | |
+| 4/13 | Caitlin | Prelim practice talk | |
 | 4/20 | tbd | | |
 | 4/27 |tbd| | |
 | 5/4 |tbd | | |
