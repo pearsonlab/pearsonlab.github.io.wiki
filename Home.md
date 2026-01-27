@@ -21,7 +21,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 1/12 | Ziyi | Practice talk for neurobio recruitment | |
 | 1/19 | Nobody | MLK Jr. Day| |
 | 1/26 | Nobody | Snow day! | |
-| 2/2 | David Miles | | |
+| 2/2 | David | | |
 | 2/9 | Miles | | |
 | 2/16 | Ganchao | | |
 | 2/23 | Ziyi | Practice dissertation talk | |
