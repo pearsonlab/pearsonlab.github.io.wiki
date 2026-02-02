@@ -21,15 +21,15 @@ Welcome to the P[&lambda;]ab wiki!
 | 1/12 | Ziyi | Practice talk for neurobio recruitment | |
 | 1/19 | Nobody | MLK Jr. Day| |
 | 1/26 | Nobody | Snow day! | |
-| 2/2 | David | | |
-| 2/9 | Miles | | |
-| 2/16 | Ganchao | | |
+| 2/2 | Nobody | ANOTHER snow day! yippee! | |
+| 2/9 | David | | |
+| 2/16 | Miles | | |
 | 2/23 | Ziyi | Practice dissertation talk | |
 | 3/2 | Trevor | Practice dissertation talk | |
 | 3/9 | Miles | Practice dissertation talk| |
 | 3/16 | Nobody | CoSyNe | |
-| 3/23 | Shiyang | | |
-| 3/30 | tbd | | |
+| 3/23 | Ganchao | | |
+| 3/30 | Shiyang | | |
 | 4/6 | tbd | | |
 | 4/13 | Caitlin | Prelim practice talk | |
 | 4/20 | tbd | | |
