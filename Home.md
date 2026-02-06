@@ -13,6 +13,7 @@ Welcome to the P[&lambda;]ab wiki!
 - [Cortical sculpting of a rhythmic motor program](https://www.biorxiv.org/content/10.1101/2025.06.20.660772v1)
 - [A posture subspace in the primary motor cortex](https://www.cell.com/neuron/fulltext/S0896-6273(25)00557-4)
 - [Designing optimal perturbation inputs for system identification in neuroscience](https://www.biorxiv.org/content/10.1101/2025.03.02.641008v4.abstract?%3Fcollection=)
+- [Why motor learning involves multiple systems: an algorithmic perspective](https://www.biorxiv.org/content/10.64898/2025.12.19.695526v2)
 
 # Lab meeting schedule Spring 2026
 
