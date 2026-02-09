@@ -1,7 +1,7 @@
 Welcome to the P[&lambda;]ab wiki!
 
 # Motor Control papers of interest
-- [Brain-like neural dynamics for behavioral control develop through reinforcement learning](https://www.biorxiv.org/content/10.1101/2024.10.04.616712v4.abstract?%3Fcollection=)
+- ~~[Brain-like neural dynamics for behavioral control develop through reinforcement learning](https://www.biorxiv.org/content/10.1101/2024.10.04.616712v4.abstract?%3Fcollection=)~~
 - ~~[A model of neural population dynamics for flexible sensorimotor control](https://www.biorxiv.org/content/10.1101/2025.05.15.654192v2.abstract?%3Fcollection=)~~
 - [Sensory expectations shape neural population dynamics in motor circuits](https://www.nature.com/articles/s41586-025-09690-9)
 - [Compositional neural dynamics during reaching](https://www.biorxiv.org/content/10.1101/2025.09.04.674069v1.abstract)
@@ -24,7 +24,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 1/26 | Nobody | Snow day! | |
 | 2/2 | Nobody | ANOTHER snow day! yippee! | |
 | 2/9 | David | | |
-| 2/16 | Miles | | |
+| 2/16 | Miles | Codol et al. 2025 | [Brain-like neural dynamics for behavioral control develop through reinforcement learning](https://www.biorxiv.org/content/10.1101/2024.10.04.616712v4.abstract?%3Fcollection=) |
 | 2/23 | Ziyi | Practice dissertation talk | |
 | 3/2 | Ganchao | [Domingo-Enrich et al., 2024](https://openreview.net/forum?id=wfU2CdgmWt&referrer=%5Bthe+profile+of+Ricky+T.+Q.+Chen%5D%28%2Fprofile%3Fid%3D%7ERicky_T._Q._Chen1%29)| variance reduced velocity (flow) matching loss for **optimal control** |
 | 3/9 | Miles | Practice dissertation talk| |
