@@ -23,7 +23,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 1/19 | Nobody | MLK Jr. Day| |
 | 1/26 | Nobody | Snow day! | |
 | 2/2 | Nobody | ANOTHER snow day! yippee! | |
-| 2/9 | David | | |
+| 2/9 | David | | [Sensory expectations shape neural population dynamics in motor circuits](https://www.nature.com/articles/s41586-025-09690-9)|
 | 2/16 | Miles | Codol et al. 2025 | [Brain-like neural dynamics for behavioral control develop through reinforcement learning](https://www.biorxiv.org/content/10.1101/2024.10.04.616712v4.abstract?%3Fcollection=) |
 | 2/23 | Ziyi | Practice dissertation talk | |
 | 3/2 | Ganchao | [Domingo-Enrich et al., 2024](https://openreview.net/forum?id=wfU2CdgmWt&referrer=%5Bthe+profile+of+Ricky+T.+Q.+Chen%5D%28%2Fprofile%3Fid%3D%7ERicky_T._Q._Chen1%29)| variance reduced velocity (flow) matching loss for **optimal control** |
