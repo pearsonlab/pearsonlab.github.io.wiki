@@ -26,7 +26,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 2/9 | David | | |
 | 2/16 | Miles | | |
 | 2/23 | Ziyi | Practice dissertation talk | |
-| 3/2 | Ganchao | | |
+| 3/2 | Ganchao | [Domingo-Enrich et al., 2024](https://openreview.net/forum?id=wfU2CdgmWt&referrer=%5Bthe+profile+of+Ricky+T.+Q.+Chen%5D%28%2Fprofile%3Fid%3D%7ERicky_T._Q._Chen1%29)| variance reduced velocity (flow) matching loss for **optimal control** |
 | 3/9 | Miles | Practice dissertation talk| |
 | 3/16 | Nobody | CoSyNe | |
 | 3/23 | Shiyang | | |
