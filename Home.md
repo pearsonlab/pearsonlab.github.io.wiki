@@ -3,7 +3,7 @@ Welcome to the P[&lambda;]ab wiki!
 # Motor Control papers of interest
 - ~~[Brain-like neural dynamics for behavioral control develop through reinforcement learning](https://www.biorxiv.org/content/10.1101/2024.10.04.616712v4.abstract?%3Fcollection=)~~
 - ~~[A model of neural population dynamics for flexible sensorimotor control](https://www.biorxiv.org/content/10.1101/2025.05.15.654192v2.abstract?%3Fcollection=)~~
-- [Sensory expectations shape neural population dynamics in motor circuits](https://www.nature.com/articles/s41586-025-09690-9)
+- ~~[Sensory expectations shape neural population dynamics in motor circuits](https://www.nature.com/articles/s41586-025-09690-9)~~
 - [Compositional neural dynamics during reaching](https://www.biorxiv.org/content/10.1101/2025.09.04.674069v1.abstract)
 - Kaufman Lab papers:
   - [Neural activity profiles reveal overlapping, intermingled subpopulations spanning area borders in mouse sensorimotor cortex](https://www.biorxiv.org/content/10.1101/2025.10.02.680044v1.abstract)
