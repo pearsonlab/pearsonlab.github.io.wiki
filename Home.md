@@ -34,7 +34,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 4/6 | tbd | | |
 | 4/13 | Caitlin | Prelim practice talk | |
 | 4/20 | tbd | | |
-| 4/27 |tbd| | |
+| 4/27 |Caitlin| Barzon et al. 2026 |[Control of cortical population activity with patterned microstimulation](https://www.biorxiv.org/content/10.64898/2026.03.02.709018v1.full) |
 | 5/4 |tbd | | |
 
 Current lab:
