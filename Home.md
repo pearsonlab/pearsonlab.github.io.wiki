@@ -30,7 +30,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 3/9 | Miles | Practice dissertation talk| |
 | 3/16 | Nobody | CoSyNe | |
 | 3/23 | Shiyang | | |
-| 3/30 | tbd | | |
+| 3/30 (**meet in lab**)| tbd | | |
 | 4/6 | tbd | | |
 | 4/13 | Caitlin | Prelim practice talk | |
 | 4/20 | tbd | | |
