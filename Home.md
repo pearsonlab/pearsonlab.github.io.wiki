@@ -45,7 +45,7 @@ Current lab:
 - Trevor
 - Miles 
 - Ganchao
-- Kobi
+- Xinyu
 
 # Lab meeting schedule Fall 2025
 
