@@ -29,8 +29,8 @@ Welcome to the P[&lambda;]ab wiki!
 | 3/2 | Ganchao | [Domingo-Enrich et al., 2024](https://openreview.net/forum?id=wfU2CdgmWt&referrer=%5Bthe+profile+of+Ricky+T.+Q.+Chen%5D%28%2Fprofile%3Fid%3D%7ERicky_T._Q._Chen1%29)| variance reduced velocity (flow) matching loss for **optimal control** |
 | 3/9 | Miles | Practice dissertation talk| |
 | 3/16 | Nobody | CoSyNe | |
-| 3/23 | Shiyang | Greenstreet et al. 2026|[Why motor learning involves multiple systems: an algorithmic perspective](https://www.biorxiv.org/content/10.64898/2025.12.19.695526v2) |
-| 3/30 (**meet in lab**)| tbd | | |
+| 3/23 | Nobody| Greenstreet et al. 2026|[Why motor learning involves multiple systems: an algorithmic perspective](https://www.biorxiv.org/content/10.64898/2025.12.19.695526v2) |
+| 3/30 (**meet in lab**)| Shiyang | Greenstreet et al. 2026|[Why motor learning involves multiple systems: an algorithmic perspective](https://www.biorxiv.org/content/10.64898/2025.12.19.695526v2) |
 | 4/6 | tbd | | |
 | 4/13 | Caitlin | Prelim practice talk | |
 | 4/20 | tbd | | |
