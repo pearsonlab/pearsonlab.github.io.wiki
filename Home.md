@@ -33,7 +33,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 3/30 (**meet in lab**)| Shiyang | Greenstreet et al. 2026|[Why motor learning involves multiple systems: an algorithmic perspective](https://www.biorxiv.org/content/10.64898/2025.12.19.695526v2) |
 | 4/6 | David | something | |
 | 4/13 | Caitlin | Prelim practice talk | |
-| 4/20 | tbd | | |
+| 4/20 | Miles | tbd | |
 | 4/27 |Caitlin| Barzon et al. 2026 |[Control of cortical population activity with patterned microstimulation](https://www.biorxiv.org/content/10.64898/2026.03.02.709018v1.full) |
 | 5/4 |tbd | | |
 
