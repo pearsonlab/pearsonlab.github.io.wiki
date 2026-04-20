@@ -33,7 +33,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 3/30 (**meet in lab**)| Shiyang | Greenstreet et al. 2026|[Why motor learning involves multiple systems: an algorithmic perspective](https://www.biorxiv.org/content/10.64898/2025.12.19.695526v2) |
 | 4/6 | David | Ogino, Kitazono and Oizumi (2026) | [Designing optimal perturbation inputs for system identification in neuroscience](https://www.biorxiv.org/content/10.1101/2025.03.02.641008v4.abstract?%3Fcollection=) |
 | **4/17** (Friday, 101L) | Caitlin | Practice prelim | |
-| 4/20 | Miles | Grier et al. 2025 | [Mouse sensorimotor cortex reflects complex kinematic details during reaching and grasping](https://www.biorxiv.org/content/10.1101/2025.02.19.639049v1.abstract)|
+| 4/20 | Miles | Grier et al. 2026 | [Mouse sensorimotor cortex reflects complex kinematic details during reaching and grasping](https://elifesciences.org/articles/106270)|
 | 4/27 |Caitlin| Barzon et al. 2026 |[Control of cortical population activity with patterned microstimulation](https://www.biorxiv.org/content/10.64898/2026.03.02.709018v1.full) |
 | 5/4 |tbd | | |
 
