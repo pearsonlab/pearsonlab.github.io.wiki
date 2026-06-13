@@ -3,7 +3,7 @@
 | Name(s)                     | Physical Location | CPUs                 | GPUs              | Current User(s)    | Other Notes |
 | ----                        | ---------         |  -----               | -----             | -----              | -----       | 
 |blacksword / ccn-pearson-1   | Bryan 101         | 16-core i7-5960X     | GTX TITAN X       | --                  |    Not currently operational.         |
-|mjolnir / ccn-pearson-2      | Bryan 101         |  8-core i7-6700K     | Titan X, GTX 1080 | Pranjal (Training)           |             |
+|mjolnir / ccn-pearson-2      | Bryan 101         |  8-core i7-6700K     | Titan X, GTX 1080 |            |             |
 |gungnir / ccn-pearson-3      | Bryan 101         |  8-core i7-7700K     | GTX 1080 Ti       | Miles          |             |
 |nb-pearson-vorpal            | Bryan 101         | 14-core i9-7940X     | Titan Xp          | David     |             |
 |yawarakai-te / ccn-pearson-5 | Bryan 101         | 14-core i9-7940X     | GTX 1080 Ti       |  John, Miles       |             |
