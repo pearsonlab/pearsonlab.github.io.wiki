@@ -1,5 +1,25 @@
 Welcome to the P[&lambda;]ab wiki!
 
+# Lab meeting schedule Fall 2026
+
+| Date | Presenter | Authors & Paper | Blurb |
+| ---- | --------- | ----- | ----- |
+| 9/21 |  | No lab meeting | Yom Kippur |
+| 9/28 | Kendall | | |
+| 10/05 | Shiyang | | |
+| 10/12 | Caitlin | | |
+| 10/19 | John | | |
+| 10/26 | David | | |
+| 11/2 | Ganchao | | |
+| 11/9 | Kendall | | |
+| 11/16 | Shiyang | | |
+| 11/23 | Caitlin | | |
+| 11/30 | John | | |
+| 12/7 | David | | |
+| 12/14 | Ganchao | | |
+| 12/21 | all | | Semester recap, planning |
+
+
 # Motor Control papers of interest
 - ~~[Brain-like neural dynamics for behavioral control develop through reinforcement learning](https://www.biorxiv.org/content/10.1101/2024.10.04.616712v4.abstract?%3Fcollection=)~~
 - ~~[A model of neural population dynamics for flexible sensorimotor control](https://www.biorxiv.org/content/10.1101/2025.05.15.654192v2.abstract?%3Fcollection=)~~
