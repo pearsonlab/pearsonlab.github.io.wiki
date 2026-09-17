@@ -8,7 +8,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 9/28 | Kendall | | |
 | 10/05 | Shiyang | | |
 | 10/12 | Caitlin | | |
-| 10/19 | John | | |
+| 10/19 | No lab meeting | Andreas Tolias | Llinás lecture uptown |
 | 10/26 | David | | |
 | 11/2 | Ganchao | | |
 | 11/9 | Kendall | | |
