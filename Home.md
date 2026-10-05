@@ -11,9 +11,9 @@ Welcome to the P[&lambda;]ab wiki!
 | 10/19 | No lab meeting | Andreas Tolias | Llinás lecture uptown |
 | 10/26 | David | | |
 | 11/2 | Ganchao | | |
-| 11/9 | Kendall | | |
+| 11/9 | Caitlin | | |
 | 11/16 | Shiyang | | |
-| 11/23 | Caitlin | | |
+| 11/23 | Kendall | | |
 | 11/30 | John | | |
 | 12/7 | David | | |
 | 12/14 | Ganchao | | |
