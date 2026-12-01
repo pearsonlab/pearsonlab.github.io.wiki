@@ -16,7 +16,7 @@ Welcome to the P[&lambda;]ab wiki!
 | 11/23 | Kendall | | |
 | 11/30 | John | | |
 | 12/7 | David | | |
-| 12/14 | Ganchao | | |
+| 12/14 | Andrew Bahle (Langone) | | |
 | 12/21 | all | | Semester recap, planning |
 
 
